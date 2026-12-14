@@ -1,6 +1,8 @@
 # ideation
 
-Exploring problem spaces for a startup. Each space gets its own folder holding an overview and dated research reports.
+Exploring problem spaces for a startup. Each space gets an overview and dated research reports; concrete ideas get their own current records.
+
+The shared process is **domain → buyer/problem → specific idea → experiment → evidence → decision**. See [FRAMEWORK.md](FRAMEWORK.md) for the source-backed method, scoring rules and evidence standards. Domain potential, difficulty of entry and founder fit are assessed separately from an individual idea's viability.
 
 ## Spaces
 
@@ -11,29 +13,37 @@ Exploring problem spaces for a startup. Each space gets its own folder holding a
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | not started | — |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | not started | — |
 | 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | not started | — |
-| 6 | [Audio AI](spaces/audio-ai/) | not started | — |
+| 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
+
+These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Audio AI has an imported research baseline and eight unvetted angles; no formal domain assessment, customer validation or idea scoring has been completed.
 
 ## Layout
 
 ```
 spaces/<slug>/
-  README.md                         overview: thesis, scope, questions, candidate ideas, report list
-  reports/YYYY-MM-DD-<topic>.md     one file per piece of research
+  README.md                         living overview, current assessment, candidates, report links
+  reports/YYYY-MM-DD-<topic>.md     dated research, domain evaluations, interviews and experiments
+  ideas/<idea-slug>.md              living buyer/problem/product record and scorecard, when concrete
+  sources/                         original material and source register, when needed
 templates/
   space-readme.md                   starting point for a new space
-  report.md                         starting point for a report
-  idea-scorecard.md                 rubric for comparing candidate ideas
-DECISIONS.md                        binding decisions (shortlist, park, reject) with revisit triggers
+  report.md                         general research report
+  domain-evaluation.md              domain potential, entry challenges, founder fit, opportunities
+  idea-scorecard.md                 specific idea, evidence, confidence and next tests
+  experiment.md                     hypothesis, method, thresholds and results
+FRAMEWORK.md                         shared evaluation method and primary references
+DECISIONS.md                         approved decisions with evidence and revisit triggers
 ```
 
 ## Workflow
 
-1. Pick a space; set its status to `exploring` here and in its README.
-2. Copy `templates/report.md` to `spaces/<slug>/reports/YYYY-MM-DD-<topic>.md` and fill it in.
-3. Link the report from the space README and update **Latest report** above.
-4. Score candidate ideas with `templates/idea-scorecard.md`.
-5. Record shortlist / park / reject calls in `DECISIONS.md`.
+1. Pick a space; set its status to `exploring` here and in its README. Record business ambition and founder constraints, leaving unknowns explicit.
+2. Use `templates/domain-evaluation.md` for a dated domain assessment; use `templates/report.md` for supporting research. Identify concrete buyer/problem opportunities.
+3. Link each report from the space README and update **Latest report** above. Keep originals and provenance under `sources/` when importing material.
+4. When an idea has a specific buyer and workflow, create `ideas/<idea-slug>.md` from `templates/idea-scorecard.md`. Track assessment, evidence and confidence separately; unknowns stay unknown.
+5. Use `templates/experiment.md` to test a critical assumption. Set thresholds before running it, save the dated result in `reports/`, and update the idea record with a link.
+6. Compare evidence and propose the next action. Add shortlist / park / reject calls to `DECISIONS.md` only after the user's approval.
 
-New space: copy `templates/space-readme.md` to `spaces/<slug>/README.md`, create `spaces/<slug>/reports/`, add a row above.
+New space: copy `templates/space-readme.md` to `spaces/<slug>/README.md`, create `spaces/<slug>/reports/`, add a row above. Add `ideas/` and `sources/` when there is content for them.
