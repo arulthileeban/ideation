@@ -27,12 +27,14 @@ Use the [domain evaluation template](templates/domain-evaluation.md). Compare do
 | Lens | Questions | Output |
 | --- | --- | --- |
 | Opportunity potential | Which workflows have costly problems and existing spend? What has changed? Is there a plausible reachable market and expansion path? | Low / medium / high / unknown, with evidence |
-| Challenge of capturing value | How hard are customer access, adoption, competition, delivery, regulation, rights and capital requirements? | Low / medium / high / unknown, with evidence; high means harder |
+| Entry difficulty | How hard are customer access, adoption, competition, delivery, regulation, rights and capital requirements? | Low / medium / high / unknown, with evidence; high means harder |
 | Fit for us | What experience, relationships, insight, resources and sustained interest do we bring? | Weak / moderate / strong / unknown, based on actual founder information |
 
 Keep these judgments separate. An attractive domain can be difficult to enter; a broad domain can contain promising and poor segments. Identify concrete buyer/problem opportunities rather than assigning one startup score to an entire technology category.
 
 Before comparing, record the business ambition and constraints: venture-scale, profitable independent business, or undecided; available time, capital, geography, skills and customer access. Unprovided founder preferences stay unknown. Market attractiveness depends on the objective.
+
+Estimate reachable market potential from buyers × plausible annual spend, with ranges and explicit assumptions. Keep the initial segment separate from possible expansion; total industry spend is not addressable revenue.
 
 **Deliverable:** A dated domain-evaluation report containing the market map, promising buyer/problem segments, critical unknowns and the cheapest next research step. Its conclusion recommends where to learn next, not a binding portfolio decision.
 
@@ -46,26 +48,38 @@ Create `spaces/<domain>/ideas/<idea-slug>.md` from the [idea scorecard](template
 
 ## 3. Assess the idea: can this become a business?
 
-The idea scorecard covers pain/frequency; buyer/budget; product advantage; acquisition/distribution; economics; feasibility/delivery; repeat demand/expansion; and founder advantage. Reference the domain report for market potential and timing. Assess the specific initial segment and product here, including alternatives such as internal tools, manual work and doing nothing.
+Reference the domain report for market potential and timing. Assess the specific initial segment and product here, including alternatives such as internal tools, manual work and doing nothing. These anchors define a strongly favorable assessment:
+
+| Criterion | What a 5 requires |
+| --- | --- |
+| Pain and frequency | A repeated, important problem with a documented cost and active workaround |
+| Buyer and budget | A reachable decision maker with budget and a demonstrated purchase path |
+| Product advantage | A narrow product delivers a meaningful improvement over actual alternatives |
+| Acquisition and distribution | A repeatable way to reach and convert the initial segment at workable cost |
+| Economics | Willingness to pay and delivery costs support positive contribution economics under realistic use |
+| Feasibility and delivery | The team can meet reliability, integration and permission constraints within available resources |
+| Repeat demand and expansion | Continued use, renewal or repeat purchase, with a credible route to expansion |
+| Founder advantage | Relevant insight, access, credibility and execution ability are demonstrated |
 
 For each dimension record:
 
 - **Assessment:** `U` for unknown, or 1–5 where 1 is unfavorable, 3 is credible but mixed, and 5 is strongly favorable. Explain the assessment against the row's criteria.
 - **Evidence:** A dated source/report link and whether it is desk research, a customer account, observed behavior, or paid use.
 - **Confidence:** Low / medium / high, with a reason covering relevance, sample, source quality and contradictory results.
-- **Next test:** What would most change the assessment?
 
 Unknown is different from bad. A reported customer problem can support pain without proving willingness to buy our product. A technical demo supports feasibility, not demand. Several articles repeating one announcement count as one underlying source.
 
-The optional `/40` total is a discussion aid only when all eight dimensions have assessments. Show evidence coverage and confidence beside it. Do not impute unknowns as 3, combine domain and idea totals, rank partially scored ideas, or treat a sum as a probability of success. A failed critical assumption can outweigh favorable scores elsewhere.
+Use the individual assessments to identify one critical risk and the next useful test. Do not sum scores or treat them as probabilities of success. Do not impute unknowns as 3 or rank partially assessed ideas by a total. A failed critical assumption can outweigh favorable scores elsewhere. Leave economics and retention unknown until relevant evidence exists; add detail as the idea matures.
 
 ## 4. Test the riskiest assumptions
 
 Use the [experiment template](templates/experiment.md). Choose a consequential uncertainty for which evidence is weak. State the hypothesis, method, target participant/cohort, support and contradiction thresholds, time/cost limit, and interpretation before observing results.
 
+Define the measurement, denominator and observation period. Explain recruitment and sample limitations when relevant; record changes to the design and their timing. Use `not run` until execution, then `supported`, `contradicted` or `inconclusive` for the outcome.
+
 Test customer demand, the ability to deliver, and whether economics can work as relevant. Interviews, workflow observations, manual services, prototypes and paid trials answer different questions. Choose the smallest suitable test; numerical thresholds are specific to the hypothesis, not universal startup rules.
 
-Record `supported`, `contradicted` or `inconclusive` for the tested hypothesis, with limitations. Passing one test does not validate the whole business. Link results to the idea page and update the assessment without rewriting historical reports.
+Record observations and evidence links with dates, including deviations and limitations. Passing one test does not validate the whole business. Link results to the idea page and update the assessment without rewriting historical reports.
 
 ## 5. Compare and decide
 
@@ -94,6 +108,8 @@ Research stages describe the work and evidence, not automatic approvals. Portfol
 | [DECISIONS.md](DECISIONS.md) | Approved portfolio decisions | Append approved decisions |
 
 This file defines the ongoing evaluation process across all domains. The seven Audio AI topic reports are a research baseline; eight candidate angles remain unvetted, with buyer validation and scoring still to do.
+
+Templates contain fields to fill in; this framework holds the instructions and scoring definitions. Use the structure suited to the work, leaving unknown fields blank or marked unknown. In evidence tables, give source links and dates, distinguish statements from observed behavior, and label hypotheses, estimates and source limitations.
 
 ## Evidence: methods consulted
 

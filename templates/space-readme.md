@@ -4,14 +4,10 @@
 
 **Status:** not started
 
-## Current evaluation
+## Assessments
 
-- **Framework:** repository `FRAMEWORK.md`
-- **Business ambition / founder constraints:** undecided / unknown
 - **Latest domain assessment:** not assessed
-- **Potential / challenge / founder fit:** unknown / unknown / unknown
-- **Concrete idea records:** none yet; create `ideas/<idea-slug>.md` when buyer and workflow are defined
-- **Next research step:**
+- **Idea records:** none yet
 
 ## Thesis
 
@@ -37,9 +33,13 @@ _One or two sentences: what is changing, and the opportunity it opens. TBD._
 
 ## Candidate ideas
 
-| Idea / angle | Buyer and workflow | Research stage | Assessment / confidence | Next test |
-|--------------|--------------------|----------------|-------------------------|-----------|
+| Idea / angle | Buyer and workflow | Record / research stage |
+|--------------|--------------------|-------------------------|
 
 ## Reports
 
 _None yet._
+
+## Next action
+
+_The next concrete research step._

@@ -8,14 +8,11 @@
 
 The supplied ecosystem draft is organized into seven dated reports. Reports remain drafts: imported statements are attributed, checked primary evidence has explicit dates and limits, and forecasts and candidate ideas remain judgments and hypotheses.
 
-## Current evaluation
+## Assessments
 
-- **Method:** [Shared domain and idea evaluation framework](../../FRAMEWORK.md)
-- **Business ambition / founder constraints:** undecided / unknown
-- **Latest domain assessment:** not yet assessed using the shared framework
-- **Potential / challenge / founder fit:** unknown / unknown / unknown
-- **Idea records and experiments:** none yet; the eight angles below remain unvetted
-- **Next step:** map the most promising buyer/problem segments in a [dated domain evaluation](../../templates/domain-evaluation.md), then define a narrow idea and test its critical assumptions
+- **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
+- **Latest domain assessment:** not yet assessed
+- **Idea records:** none yet; the eight angles below remain unvetted
 
 ## Thesis
 
@@ -53,16 +50,16 @@ These are unvetted research angles. The reports expand them into hypotheses; no 
 
 ## Candidate ideas
 
-| Idea | One-liner | Score | Status |
-|------|-----------|-------|--------|
-| Voice-agent evaluation and observability | Replay calls and measure recognition, interruptions, tools, latency and completed tasks across providers. | Not scored | Unvetted |
-| Voice-rights operating system | Manage identity, consent scopes, licensing, logs, revocation and provenance. | Not scored | Unvetted |
-| Domain/language audio data foundry | Collect consented, rights-cleared recordings and expert annotations for a narrow domain. | Not scored | Unvetted |
-| Realtime anti-spoof / transaction gateway | Add identity, liveness and risk checks before valuable voice actions. | Not scored | Unvetted |
-| Edge acoustic intelligence | Run compact event detection, recognition and enhancement on constrained devices. | Not scored | Unvetted |
-| Enterprise audio retrieval | Search recordings while retaining speakers, timing, tone and non-speech events. | Not scored | Unvetted |
-| Realtime conversation infrastructure | Route between providers with shared context, cost/latency controls and failover. | Not scored | Unvetted |
-| Licensed generative-music infrastructure | Manage catalog/stem permissions and royalty allocation for AI transformations. | Not scored | Unvetted |
+| Idea | Proposed product |
+|------|------------------|
+| Voice-agent evaluation and observability | Replay calls and measure recognition, interruptions, tools, latency and completed tasks across providers. |
+| Voice-rights operating system | Manage identity, consent scopes, licensing, logs, revocation and provenance. |
+| Domain/language audio data foundry | Collect consented, rights-cleared recordings and expert annotations for a narrow domain. |
+| Realtime anti-spoof / transaction gateway | Add identity, liveness and risk checks before valuable voice actions. |
+| Edge acoustic intelligence | Run compact event detection, recognition and enhancement on constrained devices. |
+| Enterprise audio retrieval | Search recordings while retaining speakers, timing, tone and non-speech events. |
+| Realtime conversation infrastructure | Route between providers with shared context, cost/latency controls and failover. |
+| Licensed generative-music infrastructure | Manage catalog/stem permissions and royalty allocation for AI transformations. |
 
 Buyer, defensibility and risk hypotheses are preserved in the [opportunities report](reports/2026-12-14-opportunities-and-forecasts.md). Use the [idea scorecard](../../templates/idea-scorecard.md) after collecting evidence.
 
@@ -80,8 +77,6 @@ Suggested reading order follows the table. All reports are dated **2026-12-14** 
 | [Rights, consent and authenticity](reports/2026-12-14-rights-consent-and-authenticity.md) | Legal references, identity consent, provenance and deepfake defenses |
 | [Opportunities and forecasts](reports/2026-12-14-opportunities-and-forecasts.md) | Unsolved problems, eight startup hypotheses and 2027–2029 forecasts |
 
-## Next research
+## Next action
 
-1. Resolve the [source-verification backlog](sources/README.md#verification-backlog), beginning with claims used to justify a candidate.
-2. Interview buyers about repeated failures, current spend, procurement and access to representative recordings.
-3. Test a narrow workflow against a documented baseline and score ideas using the evidence collected.
+Write a [domain evaluation](../../templates/domain-evaluation.md) comparing buyer/problem segments, verifying the source claims used to justify the most promising opportunities.
