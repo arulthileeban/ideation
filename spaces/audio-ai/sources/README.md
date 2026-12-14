@@ -55,4 +55,4 @@ All 20 entries from the supplied bibliography are retained below. A related refe
 - Full legal text and current jurisdiction-specific applicability; direct EU/FCC access did not succeed during the limited checks.
 - Buyer pain, willingness to pay, competitor differentiation and unit economics for every candidate idea.
 
-[Space overview](../README.md) · [File plan](../PLAN.md)
+[Space overview](../README.md)

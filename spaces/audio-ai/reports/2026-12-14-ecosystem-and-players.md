@@ -118,4 +118,4 @@ The primary checks below support only their named claims. OpenAI’s live GPT-Re
 - Which buyers can we reach without competing directly with platform distribution?
 - Which vendor capabilities and transactions remain current after source verification?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

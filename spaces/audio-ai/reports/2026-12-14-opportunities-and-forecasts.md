@@ -97,4 +97,4 @@ The opportunity table and forecast confidence levels are the supplied author’s
 - Which scarce asset could we accumulate through an initial product?
 - What interview or prototype result would invalidate each candidate?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

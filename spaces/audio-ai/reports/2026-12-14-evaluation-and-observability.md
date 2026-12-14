@@ -66,4 +66,4 @@ The benchmark taxonomy and proposed agent dimensions are imported evaluation gui
 - Who owns the budget for failed calls, and which failure classes cost the most?
 - What consented replay corpus and human scoring process would reflect the chosen workflow?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

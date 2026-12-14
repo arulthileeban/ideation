@@ -93,7 +93,7 @@ Research stages describe the work and evidence, not automatic approvals. Portfol
 | `templates/` | Reusable space, report, domain, idea and experiment formats | Shared process |
 | [DECISIONS.md](DECISIONS.md) | Approved portfolio decisions | Append approved decisions |
 
-The Audio AI `PLAN.md` documents the completed content import. This file defines the ongoing evaluation process across all domains. The seven Audio AI topic reports are a research baseline; eight candidate angles remain unvetted, with buyer validation and scoring still to do.
+This file defines the ongoing evaluation process across all domains. The seven Audio AI topic reports are a research baseline; eight candidate angles remain unvetted, with buyer validation and scoring still to do.
 
 ## Evidence: methods consulted
 

@@ -111,4 +111,4 @@ The diagrams reconstruct the flattened source diagrams; they are conceptual mode
 - Which use cases need acoustic context beyond a transcript?
 - What privacy, offline and latency constraints would make hybrid or edge serving necessary?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

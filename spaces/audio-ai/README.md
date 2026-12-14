@@ -4,7 +4,7 @@
 
 **Status:** exploring
 
-**Research baseline:** [December 14, 2026 file plan](PLAN.md) · [Source register](sources/README.md) · [Original supplied text](sources/2026-12-14-audio-ai-ecosystem.txt)
+**Research baseline (2026-12-14):** [Source register](sources/README.md) · [Original supplied text](sources/2026-12-14-audio-ai-ecosystem.txt)
 
 The supplied ecosystem draft is organized into seven dated reports. Reports remain drafts: imported statements are attributed, checked primary evidence has explicit dates and limits, and forecasts and candidate ideas remain judgments and hypotheses.
 
@@ -16,8 +16,6 @@ The supplied ecosystem draft is organized into seven dated reports. Reports rema
 - **Potential / challenge / founder fit:** unknown / unknown / unknown
 - **Idea records and experiments:** none yet; the eight angles below remain unvetted
 - **Next step:** map the most promising buyer/problem segments in a [dated domain evaluation](../../templates/domain-evaluation.md), then define a narrow idea and test its critical assumptions
-
-The [file plan](PLAN.md) records the completed content split. The shared framework governs ongoing evaluation across spaces.
 
 ## Thesis
 

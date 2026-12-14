@@ -79,4 +79,4 @@ AudioCraft’s checked repository lists MIT code and CC-BY-NC 4.0 model weights.
 - Which available resources permit the intended commercial workflow?
 - Do local-language, noisy or domain-specific recordings change model rankings?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

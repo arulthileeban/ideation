@@ -76,4 +76,4 @@ The consent flow is proposed product design. The Copyright Office recommendation
 - What jurisdiction, channel and transaction-specific rules apply to a selected customer workflow?
 - How should a product enforce expiry or revocation while preserving necessary audit evidence?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)

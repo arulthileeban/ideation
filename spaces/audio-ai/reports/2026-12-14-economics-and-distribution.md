@@ -70,4 +70,4 @@ The Deepgram source confirms an acquisition announcement on 2026-10-29 and its s
 - What is cost per successful completed task at realistic concurrency and retry rates?
 - Which integrations, data access or distribution could a new entrant own?
 
-[Space overview](../README.md) · [File plan](../PLAN.md) · [Source register](../sources/README.md)
+[Space overview](../README.md) · [Source register](../sources/README.md)
