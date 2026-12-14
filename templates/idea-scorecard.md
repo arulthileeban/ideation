@@ -1,17 +1,31 @@
-# Idea scorecard
+# <Idea> — scorecard
 
-Score each criterion 1–5. Every score needs a one-line reason pointing at evidence (a report, a source, a conversation).
+- **Updated:** YYYY-MM-DD
+- **Research stage:** unvetted
+- **Portfolio status:** exploring
+- **Domain assessment:** <link or not assessed>
 
-| Criterion | What a 5 looks like | Score | Reason / evidence |
-|-----------|---------------------|-------|-------------------|
-| Pain | Urgent, frequent, costly; buyers already spend money or hours on workarounds | | |
-| Buyer | Clear buyer with budget and authority; short path to a purchase decision | | |
-| Market | Large or fast-growing; room for a venture-scale outcome | | |
-| Why now | A recent shift (tech, cost, regulation, behaviour) makes this newly possible | | |
-| Competition | Clear gap or angle incumbents can't or won't serve | | |
-| Wedge & distribution | Narrow first product with a known, cheap way to reach first customers | | |
-| Founder fit | Our skills, network or insight give an unfair edge | | |
-| Feasibility | Buildable to a useful v1 by a small team in months, not years | | |
-| **Total** | | /40 | |
+## Buyer, problem and product
 
-**Kill criteria:** _list anything that would rule this idea out regardless of score._
+For **[user/buyer]**, **[recurring problem]** causes **[cost]** during **[workflow]**. Today they use **[alternative]**. We propose **[product]**, reached through **[channel]**, priced as **[business model]**.
+
+## Assessment
+
+| Criterion | Assessment | Evidence / date | Confidence |
+| --- | --- | --- | --- |
+| Pain and frequency | U | | |
+| Buyer and budget | U | | |
+| Product advantage | U | | |
+| Acquisition and distribution | U | | |
+| Economics | U | | |
+| Feasibility and delivery | U | | |
+| Repeat demand and expansion | U | | |
+| Founder advantage | U | | |
+
+## Critical risk
+
+<The most important uncertainty or condition that could rule out the idea.>
+
+## Next test
+
+<What to test next and why; link to the experiment or latest result.>

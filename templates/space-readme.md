@@ -4,6 +4,11 @@
 
 **Status:** not started
 
+## Assessments
+
+- **Latest domain assessment:** not assessed
+- **Idea records:** none yet
+
 ## Thesis
 
 _One or two sentences: what is changing, and the opportunity it opens. TBD._
@@ -16,7 +21,7 @@ _One or two sentences: what is changing, and the opportunity it opens. TBD._
 
 ## Initial angles (unvetted)
 
-- 
+-
 
 ## Key questions
 
@@ -28,9 +33,13 @@ _One or two sentences: what is changing, and the opportunity it opens. TBD._
 
 ## Candidate ideas
 
-| Idea | One-liner | Score | Status |
-|------|-----------|-------|--------|
+| Idea / angle | Buyer and workflow | Record / research stage |
+|--------------|--------------------|-------------------------|
 
 ## Reports
 
 _None yet._
+
+## Next action
+
+_The next concrete research step._

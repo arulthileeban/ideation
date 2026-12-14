@@ -2,7 +2,7 @@
 
 - **Space:** <slug>
 - **Date:** YYYY-MM-DD
-- **Type:** market scan | competitor map | customer discovery | technical deep dive | idea evaluation
+- **Type:** market scan | competitor map | customer discovery | technical deep dive | idea evaluation | domain evaluation | experiment
 - **Status:** draft | final
 
 ## Summary
@@ -17,13 +17,11 @@ _What this report set out to answer._
 
 ## Evidence
 
-_Sources with links and dates. Mark estimates and opinions as such._
-
-| Claim | Source | Date |
-|-------|--------|------|
+| Claim | Source | Source / checked date | Evidence type / limitations |
+|-------|--------|-----------------------|-----------------------------|
 
 ## Implications
 
-_What this changes for the space's thesis or candidate ideas._
+_What changes, and what should we investigate next?_
 
 ## Open questions
