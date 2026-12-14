@@ -12,7 +12,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | not started | — |
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | not started | — |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | not started | — |
-| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | not started | — |
+| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-14 — Why no smart-home comeback](spaces/physical-ai-iot/reports/2026-12-14-why-no-smart-home-comeback.md) |
 | 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
@@ -24,6 +24,7 @@ These are portfolio statuses. Research stages such as problem discovery, testing
 ```
 spaces/<slug>/
   README.md                         living overview, current assessment, candidates, report links
+  research-prompt.md                deep-research prompt for Claude on the web, when used
   reports/YYYY-MM-DD-<topic>.md     dated research, domain evaluations, interviews and experiments
   ideas/<idea-slug>.md              living buyer/problem/product record and scorecard, when concrete
   sources/                         original material and source register, when needed

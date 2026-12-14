@@ -2,7 +2,7 @@
 
 > Original prompt: "Smart Homes/IoT/Physical AI"
 
-**Status:** not started
+**Status:** exploring
 
 ## Thesis
 
@@ -36,4 +36,4 @@ _TBD._
 
 ## Reports
 
-_None yet._
+- [2026-12-14 — Smart homes after LLMs: why there was no comeback, and where a startup can still win](reports/2026-12-14-why-no-smart-home-comeback.md) (market scan, draft; from [research-prompt.md](research-prompt.md))
