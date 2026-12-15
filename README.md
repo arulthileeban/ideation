@@ -12,12 +12,24 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | not started | — |
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | not started | — |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | not started | — |
-| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-14 — Why no smart-home comeback](spaces/physical-ai-iot/reports/2026-12-14-why-no-smart-home-comeback.md) |
-| 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
+| 5 | [IoT + smart homes](spaces/iot-smart-homes/) | exploring | [2026-12-15 — Domain evaluation](spaces/iot-smart-homes/reports/2026-12-15-domain-evaluation.md) |
+| 6 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-15 — Domain evaluation](spaces/physical-ai/reports/2026-12-15-domain-evaluation.md) |
+| 7 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
 
 These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Audio AI has an imported research baseline and eight unvetted angles; no formal domain assessment, customer validation or idea scoring has been completed.
+
+IoT + smart homes and Physical AI have separate desk-research domain assessments dated 2026-12-15. Their opportunities remain unvetted; customer demand, founder fit and unit economics are not validated. The original 2026-12-14 smart-home report is preserved in the IoT space as a historical draft.
+
+### Boundary between the two physical-world spaces
+
+| Space | Organizing question | Examples |
+| --- | --- | --- |
+| [IoT + smart homes](spaces/iot-smart-homes/) | How do connected devices sense, communicate and operate reliably? | Home/building automation, energy control, leak monitoring, commissioning and device operations |
+| [Physical AI](spaces/physical-ai/) | How do learned systems perceive, plan and perform physical tasks? | Robot manipulation, autonomous inspection, robot evaluation, deployment and intervention workflows |
+
+Home robots belong in Physical AI. Sensor networks and home assistants belong in IoT + smart homes. Shared topics such as edge inference, telemetry and safety are assigned by the buyer's workflow and cross-linked; they are not separate evidence of two markets.
 
 ## Layout
 

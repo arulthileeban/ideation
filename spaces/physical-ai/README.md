@@ -1,0 +1,63 @@
+# Physical AI
+
+> Original prompt: "Smart Homes/IoT/Physical AI". Separated from [IoT + smart homes](../iot-smart-homes/) at the user's request on 2026-12-15.
+
+**Status:** exploring
+
+## Assessments
+
+- **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
+- **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
+- **Idea records:** [Manipulation regression acceptance](ideas/manipulation-regression-acceptance.md) (unvetted; all viability dimensions unknown)
+- **Research stage:** unvetted opportunities; customer discovery and pilots have not been run
+- **Founder ambition, constraints and fit:** unknown
+
+## Thesis
+
+**Working hypothesis:** Search around a recurring physical task and the cost of deploying it reliably. Robot learning may create opportunities in evaluation, data and operations, but a useful product must improve completed work, intervention burden or engineering time. See the [domain assessment](reports/2026-12-15-domain-evaluation.md) for capability evidence and its limits.
+
+## Scope
+
+- **In:** Industrial and service robotics; manipulation; autonomous inspection and navigation; home robots; robot learning; demonstration data; simulation; evaluation; teleoperation; deployment and fleet operations.
+- **Out:** Connected sensors, home assistants, device commissioning and home/building automation; those belong in [IoT + smart homes](../iot-smart-homes/).
+- **Overlaps with:** [IoT + smart homes](../iot-smart-homes/) (edge inference, telemetry and device operations); [Audio AI](../audio-ai/) (robot speech and acoustic perception); [Interfaces for AI](../ai-interfaces/) (operator control and human intervention).
+
+A home robot belongs here because the task involves perception and physical action. Its thermostat or lighting integrations can be researched in the IoT space when those are the buyer's problem.
+
+## Initial angles (unvetted)
+
+- Turning robot failure and intervention logs into regression tests
+- Deployment acceptance and repeatable site/task evaluation
+- Demonstration and exception-data workflows for a narrow task
+- Operations tools for one service-robot fleet and its human supervisors
+- Narrow autonomous inspection where an operator can quantify the present cost
+
+## Key questions
+
+- Which task has paid repeat use, and what is still a demo, pilot or announced deployment?
+- What are task success, recovery rate, intervention minutes and cost per completed job?
+- Who owns the failure workflow and can approve access to synchronized data?
+- Why would an OEM or operator buy rather than use internal tools, open source or an existing platform?
+- How much integration and on-site labor does each customer require?
+- What evidence would justify a software product, a service business or a new hardware platform?
+
+## Candidate ideas
+
+All candidates remain hypotheses. The dated assessment compares buyer workflows, competition, delivery costs and conditions that would rule them out; it does not approve a portfolio choice.
+
+| Idea / angle | Proposed buyer and workflow | Record / research stage |
+| --- | --- | --- |
+| Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, first suggested discovery target |
+| Material-handling exception diagnosis | OEM support/operations lead; investigating recurring stops | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
+| Repeated-cell commissioning evidence | Integrator delivery director; preparing comparable cell acceptance and sign-off | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
+| Inspection-to-maintenance workflow | Plant reliability manager; turning robot inspection evidence into reviewed work orders | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
+
+## Reports
+
+- [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; current assessment and next discovery tests)
+
+The [historical smart-home report](../iot-smart-homes/reports/2026-12-14-why-no-smart-home-comeback.md) belongs to the IoT space and is retained as context, not as verified evidence for robotics readiness. See the [current research brief](research-prompt.md).
+
+## Next action
+
+Run the assessment's discovery with a deployment or autonomy team. Reconstruct recent failures and the existing response workflow, then test a narrow improvement against a measured baseline. Founder access and available resources remain open inputs.
