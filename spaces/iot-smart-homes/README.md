@@ -9,6 +9,7 @@
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
 - **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
 - **Latest research synthesis:** [2026-12-15 — Five-pass review](reports/2026-12-15-five-pass-synthesis.md), with [18 primitives](reports/2026-12-15-primitives-and-architecture.md) and a [competitive landscape](reports/2026-12-15-competitive-landscape.md)
+- **Latest problem evidence:** [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) — 50 linked sources and 13 reported-problem groups, with [shared search/source provenance](../../research/README.md)
 - **Idea records:** [Connected-equipment support diagnosis](ideas/connected-equipment-support-diagnosis.md) (unvetted; all viability dimensions unknown)
 - **Research stage:** unvetted opportunities; customer discovery and pilots have not been run
 - **Founder ambition, constraints and fit:** unknown
@@ -57,6 +58,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) (draft; consulting guides, cases, forums/issues and support notices; distinguishes reported, mitigated and unverified needs)
 - [2026-12-15 — Five-pass research synthesis](reports/2026-12-15-five-pass-synthesis.md) (draft; start here for changed conclusions, iteration record and residual gaps)
 - [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; interfaces, readiness, protocols, lifecycle, failure tests and build/buy tradeoffs)
 - [2026-12-15 — Competitive landscape](reports/2026-12-15-competitive-landscape.md) (draft; 35 representative offerings, access/commercial models, direct substitutes and evidence limits)
@@ -68,3 +70,5 @@ The historical draft contains claims requiring qualification and correction. Use
 ## Next action
 
 Follow the [synthesis's revised investigation](reports/2026-12-15-five-pass-synthesis.md): reconstruct recent incidents with one buyer type and compare the best applicable configured incumbent before proposing a new product. Establish usable evidence, an incremental requirement and retained economic value. Founder access and available resources remain open inputs.
+
+Use the [problem report's discovery tracks](reports/2026-12-15-existing-problems-and-evidence.md) to choose a concrete incident workflow to observe. Its public examples are evidence for questions to ask, not proof the same issue remains unresolved for the next buyer.
