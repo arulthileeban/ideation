@@ -8,6 +8,7 @@
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
 - **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
+- **Latest research synthesis:** [2026-12-15 — Five-pass review](reports/2026-12-15-five-pass-synthesis.md), with [18 primitives](reports/2026-12-15-primitives-and-architecture.md) and a [competitive landscape](reports/2026-12-15-competitive-landscape.md)
 - **Idea records:** [Connected-equipment support diagnosis](ideas/connected-equipment-support-diagnosis.md) (unvetted; all viability dimensions unknown)
 - **Research stage:** unvetted opportunities; customer discovery and pilots have not been run
 - **Founder ambition, constraints and fit:** unknown
@@ -15,6 +16,8 @@
 ## Thesis
 
 **Working hypothesis:** Search for a buyer who pays to install, maintain or operate connected devices and can measure the cost of failures. AI may help diagnose incidents and coordinate work, but the product must also handle device access, reliability and service costs. See the [domain assessment](reports/2026-12-15-domain-evaluation.md) for evidence and competing explanations.
+
+**Updated interpretation:** The [deeper competitor review](reports/2026-12-15-five-pass-synthesis.md) weakens generic support diagnosis and commissioning as differentiated products. Treat the earlier suggestions as conditional discovery routes: first establish an incremental requirement beyond the buyer's configured device, installer and service systems.
 
 ## Scope
 
@@ -47,18 +50,21 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 | Idea / angle | Proposed buyer and workflow | Record / research stage |
 | --- | --- | --- |
-| Connected-equipment support diagnosis | Small OEM head of support; turning a ticket and device history into a reviewed diagnostic packet | [Living scorecard](ideas/connected-equipment-support-diagnosis.md); unvetted, first suggested discovery target |
+| Connected-equipment support diagnosis | Small OEM head of support; turning a ticket and device history into a reviewed diagnostic packet | [Living scorecard](ideas/connected-equipment-support-diagnosis.md); unvetted, conditional on a gap beyond configured incumbents |
 | Multifamily leak-response operations | Property operations/risk leader; alert routing, response escalation and repair closeout | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Commissioning and handover assurance | Installation company owner; verifying one supported device package before handover | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | DER participation assurance | Battery installer or program operator; enrollment, connectivity and payment exceptions | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 
 ## Reports
 
-- [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; current assessment and next discovery tests)
+- [2026-12-15 — Five-pass research synthesis](reports/2026-12-15-five-pass-synthesis.md) (draft; start here for changed conclusions, iteration record and residual gaps)
+- [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; interfaces, readiness, protocols, lifecycle, failure tests and build/buy tradeoffs)
+- [2026-12-15 — Competitive landscape](reports/2026-12-15-competitive-landscape.md) (draft; 35 representative offerings, access/commercial models, direct substitutes and evidence limits)
+- [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; initial domain screen and proposed discovery tests)
 - [2026-12-14 — Smart homes after LLMs: why there was no comeback, and where a startup can still win](reports/2026-12-14-why-no-smart-home-comeback.md) (historical draft; preserved unchanged from the combined space, with its [original prompt](sources/2026-12-14-original-combined-research-prompt.md))
 
 The historical draft contains claims requiring qualification and correction. Use the new assessment's dated evidence and limitations for current conclusions. See [source provenance](sources/README.md) and the [current research brief](research-prompt.md).
 
 ## Next action
 
-Run the assessment's proposed discovery with one buyer type. Request recent support or installation cases and establish a cost baseline before building a general device agent. Founder access and available resources remain open inputs.
+Follow the [synthesis's revised investigation](reports/2026-12-15-five-pass-synthesis.md): reconstruct recent incidents with one buyer type and compare the best applicable configured incumbent before proposing a new product. Establish usable evidence, an incremental requirement and retained economic value. Founder access and available resources remain open inputs.

@@ -8,6 +8,7 @@
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
 - **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
+- **Latest research synthesis:** [2026-12-15 — Five-pass review](reports/2026-12-15-five-pass-synthesis.md), with [16 primitives](reports/2026-12-15-primitives-and-architecture.md) and [34 core competitive profiles](reports/2026-12-15-competitive-landscape.md) plus five adjacent-sector contexts
 - **Idea records:** [Manipulation regression acceptance](ideas/manipulation-regression-acceptance.md) (unvetted; all viability dimensions unknown)
 - **Research stage:** unvetted opportunities; customer discovery and pilots have not been run
 - **Founder ambition, constraints and fit:** unknown
@@ -15,6 +16,8 @@
 ## Thesis
 
 **Working hypothesis:** Search around a recurring physical task and the cost of deploying it reliably. Robot learning may create opportunities in evaluation, data and operations, but a useful product must improve completed work, intervention burden or engineering time. See the [domain assessment](reports/2026-12-15-domain-evaluation.md) for capability evidence and its limits.
+
+**Updated interpretation:** The [deeper competitor review](reports/2026-12-15-five-pass-synthesis.md) finds direct overlap with generic incident-to-regression tooling. The earlier acceptance idea remains a conditional discovery route; a task-specific unmet requirement, physical trial access and an advantage beyond configured existing tools must be established.
 
 ## Scope
 
@@ -47,17 +50,20 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 | Idea / angle | Proposed buyer and workflow | Record / research stage |
 | --- | --- | --- |
-| Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, first suggested discovery target |
+| Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, generic product insufficiently differentiated |
 | Material-handling exception diagnosis | OEM support/operations lead; investigating recurring stops | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Repeated-cell commissioning evidence | Integrator delivery director; preparing comparable cell acceptance and sign-off | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Inspection-to-maintenance workflow | Plant reliability manager; turning robot inspection evidence into reviewed work orders | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 
 ## Reports
 
-- [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; current assessment and next discovery tests)
+- [2026-12-15 — Five-pass research synthesis](reports/2026-12-15-five-pass-synthesis.md) (draft; start here for changed conclusions, iteration record and residual gaps)
+- [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; execution/learning loops, interfaces, readiness, tests, rights and build/buy tradeoffs)
+- [2026-12-15 — Competitive landscape](reports/2026-12-15-competitive-landscape.md) (draft; direct tools, open enablers, integrated platforms and task-delivery alternatives)
+- [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; initial domain screen and proposed discovery tests)
 
 The [historical smart-home report](../iot-smart-homes/reports/2026-12-14-why-no-smart-home-comeback.md) belongs to the IoT space and is retained as context, not as verified evidence for robotics readiness. See the [current research brief](research-prompt.md).
 
 ## Next action
 
-Run the assessment's discovery with a deployment or autonomy team. Reconstruct recent failures and the existing response workflow, then test a narrow improvement against a measured baseline. Founder access and available resources remain open inputs.
+Follow the [synthesis's revised investigation](reports/2026-12-15-five-pass-synthesis.md): reconstruct a release decision with a deployed robotics team and its existing test stack. Establish a consequential requirement the configured alternatives cannot meet economically before testing a new product. Founder access and available resources remain open inputs.

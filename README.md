@@ -12,15 +12,15 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | not started | — |
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | not started | — |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | not started | — |
-| 5 | [IoT + smart homes](spaces/iot-smart-homes/) | exploring | [2026-12-15 — Domain evaluation](spaces/iot-smart-homes/reports/2026-12-15-domain-evaluation.md) |
-| 6 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-15 — Domain evaluation](spaces/physical-ai/reports/2026-12-15-domain-evaluation.md) |
+| 5 | [IoT + smart homes](spaces/iot-smart-homes/) | exploring | [2026-12-15 — Five-pass research synthesis](spaces/iot-smart-homes/reports/2026-12-15-five-pass-synthesis.md) |
+| 6 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-15 — Five-pass research synthesis](spaces/physical-ai/reports/2026-12-15-five-pass-synthesis.md) |
 | 7 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
 
 These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Audio AI has an imported research baseline and eight unvetted angles; no formal domain assessment, customer validation or idea scoring has been completed.
 
-IoT + smart homes and Physical AI have separate desk-research domain assessments dated 2026-12-15. Their opportunities remain unvetted; customer demand, founder fit and unit economics are not validated. The original 2026-12-14 smart-home report is preserved in the IoT space as a historical draft.
+IoT + smart homes and Physical AI have separate desk-research domain assessments, primitive/architecture deep dives, competitive landscapes and research syntheses dated 2026-12-15. Read each synthesis first for the review record and how the deeper competition changes the earlier recommendations. Coverage is systematic and representative, with residual gaps documented. Their opportunities remain unvetted; customer demand, founder fit and unit economics are not validated. The original 2026-12-14 smart-home report is preserved in the IoT space as a historical draft.
 
 ### Boundary between the two physical-world spaces
 
