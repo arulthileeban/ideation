@@ -4,7 +4,7 @@
 - **Research stage:** unvetted
 - **Portfolio status:** exploring
 - **Domain assessment:** [2026-12-15 — Physical AI](../reports/2026-12-15-domain-evaluation.md)
-- **Competitive refresh:** [Primitives](../reports/2026-12-15-primitives-and-architecture.md), [competitors](../reports/2026-12-15-competitive-landscape.md) and [five-pass synthesis](../reports/2026-12-15-five-pass-synthesis.md)
+- **Competitive refresh:** [Primitives](../reports/2026-12-15-primitives-and-architecture.md) and [competitors](../reports/2026-12-15-competitive-landscape.md)
 
 ## Buyer, problem and product
 
