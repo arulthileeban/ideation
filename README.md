@@ -8,10 +8,10 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
-| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | not started | — |
-| 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | not started | — |
-| 3 | [AI-based security for applications](spaces/ai-appsec/) | not started | — |
-| 4 | [Interfaces for AI](spaces/ai-interfaces/) | not started | — |
+| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | exploring | [2026-12-16 — Self-reshaping software domain evaluation](spaces/dynamic-software-workflows/reports/2026-12-16-self-reshaping-software-domain-evaluation.md) |
+| 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | exploring | [2026-12-15 — Data distance domain evaluation](spaces/ai-attack-data-protection/reports/2026-12-15-data-distance-domain-evaluation.md) |
+| 3 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec domain evaluation](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation.md) |
+| 4 | [Interfaces for AI](spaces/ai-interfaces/) | exploring | [2026-12-16 — Beyond chat and screens domain evaluation](spaces/ai-interfaces/reports/2026-12-16-beyond-chat-and-screens-domain-evaluation.md) |
 | 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-14 — Why no smart-home comeback](spaces/physical-ai-iot/reports/2026-12-14-why-no-smart-home-comeback.md) |
 | 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
 

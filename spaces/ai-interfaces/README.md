@@ -2,24 +2,25 @@
 
 > Original prompt: "Interfaces for AI"
 
-**Status:** not started
+**Status:** exploring
 
 ## Thesis
 
-_TBD. To decide first: interfaces for people working with AI, interfaces for AI agents working with software, or both._
+**Working hypotheses (to test):** Chat is the default AI interface because it was easy to ship, not because it fits most tasks. Phones and laptops are the wrong form factor for AI that is always available. And AI can't act on people's behalf because software isn't agent-ready, which caps what any new interface or device can deliver.
 
 ## Scope
 
-- **In:**
-- **Out:**
-- **Overlaps with:** [Dynamic software workflows](../dynamic-software-workflows/) (agents operating software), [Audio AI](../audio-ai/) (voice as interface)
+- **In:** How people interact with AI beyond chat (generated UI, canvases, embedded AI, voice and multimodal, ambient and proactive AI); new AI devices and form factors; agent-readiness of software as a possible hidden blocker.
+- **Out:** Tools for supervising and approving agents; per-user generated apps and overlays (covered in [dynamic software workflows](../dynamic-software-workflows/)); the speech-technology stack (covered in [audio AI](../audio-ai/)).
+- **Buyer:** open; research to rank. Horizontal vs vertical: compare both.
+- **Overlaps with:** [Dynamic software workflows](../dynamic-software-workflows/) (generated UI, computer-use agents), [Audio AI](../audio-ai/) (voice as interface), [Smart homes / IoT / physical AI](../physical-ai-iot/) (smart speakers' stall)
 
 ## Initial angles (unvetted)
 
-- Beyond chat: generated UI, voice and ambient interfaces for AI products
-- Review and approval surfaces for humans supervising agents
-- Making existing software usable by agents (agent-ready APIs, tool protocols, browsers built for agents)
-- Interfaces for trust: showing what an AI did, why, and how to undo it
+- Task-shaped interfaces that replace chat for specific kinds of work
+- Ambient, proactive AI that acts on context without being asked
+- AI wearables for hands-busy workers (field service, warehouses, healthcare)
+- Making everyday services agent-ready so non-screen interfaces can complete real tasks
 
 ## Key questions
 
@@ -36,4 +37,4 @@ _TBD. To decide first: interfaces for people working with AI, interfaces for AI 
 
 ## Reports
 
-_None yet._
+- [2026-12-16 — Beyond chat and screens: where AI interfaces and AI devices can support a startup](reports/2026-12-16-beyond-chat-and-screens-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

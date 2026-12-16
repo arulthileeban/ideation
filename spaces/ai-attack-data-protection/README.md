@@ -2,7 +2,7 @@
 
 > Original prompt: "Data protection against AI based cyber security attacks"
 
-**Status:** not started
+**Status:** exploring
 
 ## Thesis
 
@@ -36,4 +36,4 @@ _TBD. Focus: defending data when attackers use AI to work faster, cheaper and at
 
 ## Reports
 
-_None yet._
+- [2026-12-15 — Keeping data at a distance from apps and agents: domain evaluation](reports/2026-12-15-data-distance-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))
