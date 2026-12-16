@@ -29,11 +29,11 @@ Additional Physical AI and robotics material is being consolidated here:
 
 ## Scope
 
-- **In:** Industrial and service robotics; manipulation; autonomous inspection and navigation; home robots; robot learning; demonstration data; simulation; evaluation; teleoperation; deployment and fleet operations.
-- **Out:** Connected sensors, home assistants, device commissioning and home/building automation; those belong in [IoT + smart homes](../../archive/iot-smart-homes/).
+- **In:** Industrial and service robotics; manipulation; autonomous inspection and navigation; home robots; robot learning; demonstration data; simulation; evaluation; teleoperation; deployment and fleet operations. Since 2026-12-16, also AI-interpreted sensing gadgets for consumer and business buyers: devices and retrofits that perceive the physical world and interpret it for a person or payer, even if they never act (for example expert-in-a-box sensors, appliance and meter readers, safety guards, care and pet monitors).
+- **Out:** Connectivity, protocols, hubs, device commissioning and home/building automation rules; those stay with the archived [IoT + smart homes](../../archive/iot-smart-homes/) space.
 - **Overlaps with:** [IoT + smart homes](../../archive/iot-smart-homes/) (edge inference, telemetry and device operations); [Audio AI](../../archive/audio-ai/) (robot speech and acoustic perception); [Interfaces for AI](../../archive/ai-interfaces/) (operator control and human intervention).
 
-A home robot belongs here because the task involves perception and physical action. Its thermostat or lighting integrations can be researched in the IoT space when those are the buyer's problem.
+A home robot belongs here because the task involves perception and physical action. A sensing gadget belongs here when its value is interpreting the physical world (scope widened at the user's request on 2026-12-16). Thermostat or lighting integrations, networks and automation rules stay with the IoT space.
 
 ## Initial angles (unvetted)
 
@@ -42,6 +42,7 @@ A home robot belongs here because the task involves perception and physical acti
 - Demonstration and exception-data workflows for a narrow task
 - Operations tools for one service-robot fleet and its human supervisors
 - Narrow autonomous inspection where an operator can quantify the present cost
+- AI-interpreted sensing gadgets paid for by the party that loses money (insurers, care payers); see the [2026-12-16 ideation report](reports/2026-12-16-what-the-gadget-scan-missed.md)
 
 ## Key questions
 
@@ -65,6 +66,8 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-16 — What the gadget scan missed](reports/2026-12-16-what-the-gadget-scan-missed.md) (draft; speculative consumer ideation across six lenses, 39 concepts ranked by opinion; [ideation notes](sources/2026-12-16-gadget-revival-ideation-notes/))
+- [2026-12-16 — Gadgets ahead of their time](reports/2026-12-16-gadgets-ahead-of-their-time.md) (draft; market scan of 76 gadget families from 1996–2026, which modern AI could revive, scored on an unvalidated rubric; [research notes](sources/2026-12-16-gadgets-ai-could-revive-research-notes/))
 - [2026-12-16 — Smart-home and home-robotics context](../../archive/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream assessment under the former combined scope, retained in IoT + smart homes)
 - [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) (draft; consulting guides, deployment cases, forums/issues and support evidence; separates historical fixes and current constraints)
 - [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; execution/learning loops, interfaces, readiness, tests, rights and build/buy tradeoffs)

@@ -15,6 +15,13 @@ Binding record of calls on spaces and ideas. Newest first. A Rejected or Parked 
 
 ## Log
 
+### D-003 — Widen Physical AI to AI-interpreted sensing gadgets (2026-12-16)
+- **Status:** Accepted
+- **Decision:** Physical AI now includes gadgets and retrofits that perceive and interpret the physical world for a consumer or business buyer, even if they never act physically. Connectivity, hubs, commissioning and home/building automation stay with the archived IoT + smart homes space, which remains parked under D-002.
+- **Why:** The 2026-12-16 ideation found most promising consumer concepts sense and interpret rather than act; keeping them out would drop the strongest payer-backed openings.
+- **Evidence:** [What the gadget scan missed](spaces/physical-ai/reports/2026-12-16-what-the-gadget-scan-missed.md); [Gadgets ahead of their time](spaces/physical-ai/reports/2026-12-16-gadgets-ahead-of-their-time.md)
+- **Revisit only if:** sensing concepts crowd out physical-action work, or Krizhan and Arul reopen IoT + smart homes.
+
 ### D-002 — Archive five spaces; keep App security and Physical AI active (2026-12-16)
 - **Status:** Parked
 - **Decision:** Park Dynamic software workflows, Data protection against AI-based cyber attacks, Interfaces for AI, IoT + smart homes and Audio AI; move them to `archive/`. Keep AI-based security for applications and Physical AI active.

@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-15 — Existing problems and evidence](spaces/physical-ai/reports/2026-12-15-existing-problems-and-evidence.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-16 — What the gadget scan missed](spaces/physical-ai/reports/2026-12-16-what-the-gadget-scan-missed.md) |
 
 ### Archived
 
@@ -38,9 +38,9 @@ The newer problem reports draw on a [shared 100-source evidence corpus](research
 | Space | Organizing question | Examples |
 | --- | --- | --- |
 | [IoT + smart homes](archive/iot-smart-homes/) | How do connected devices sense, communicate and operate reliably? | Home/building automation, energy control, leak monitoring, commissioning and device operations |
-| [Physical AI](spaces/physical-ai/) | How do learned systems perceive, plan and perform physical tasks? | Robot manipulation, autonomous inspection, robot evaluation, deployment and intervention workflows |
+| [Physical AI](spaces/physical-ai/) | How do learned systems perceive and interpret the physical world, and plan and perform physical tasks? | Robot manipulation, autonomous inspection, robot evaluation, deployment and intervention workflows; AI-interpreted sensing gadgets such as safety guards, expert-in-a-box sensors and care or pet monitors |
 
-Home robots belong in Physical AI. Sensor networks and home assistants belong in IoT + smart homes. Shared topics such as edge inference, telemetry and safety are assigned by the buyer's workflow and cross-linked; they are not separate evidence of two markets.
+Home robots and, since 2026-12-16, AI-interpreted sensing gadgets belong in Physical AI. Connectivity, commissioning and home/building automation stay with the archived IoT + smart homes space. Shared topics such as edge inference, telemetry and safety are assigned by the buyer's workflow and cross-linked; they are not separate evidence of two markets.
 
 ## Layout
 
