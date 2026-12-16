@@ -38,4 +38,5 @@
 
 ## Reports
 
+- [2026-12-16 — Post-AI application security, validated: move fix work off app teams, shrink exposure, and make access control structural](reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the report below)
 - [2026-12-16 — After AI offense: application security's bottleneck moves from finding bugs to fixing and removing them](reports/2026-12-16-post-ai-appsec-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

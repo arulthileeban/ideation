@@ -37,4 +37,5 @@
 
 ## Reports
 
+- [2026-12-16 — Software that reshapes itself per user: validated domain evaluation](reports/2026-12-16-self-reshaping-software-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the report below)
 - [2026-12-16 — Software that reshapes itself per user: platform lock, overlays and AI-native platforms](reports/2026-12-16-self-reshaping-software-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

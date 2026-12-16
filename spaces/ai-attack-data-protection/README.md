@@ -36,4 +36,5 @@ _TBD. Focus: defending data when attackers use AI to work faster, cheaper and at
 
 ## Reports
 
+- [2026-12-16 — Keeping data at a distance from apps and agents: validated domain evaluation](reports/2026-12-16-data-distance-domain-evaluation-validated.md) (domain evaluation, draft; checks the 2026-12-15 report against primary sources and supersedes it)
 - [2026-12-15 — Keeping data at a distance from apps and agents: domain evaluation](reports/2026-12-15-data-distance-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

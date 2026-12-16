@@ -37,4 +37,5 @@
 
 ## Reports
 
+- [2026-12-16 — Beyond chat and screens, validated: where AI interfaces and AI devices can support a startup](reports/2026-12-16-beyond-chat-and-screens-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the report below)
 - [2026-12-16 — Beyond chat and screens: where AI interfaces and AI devices can support a startup](reports/2026-12-16-beyond-chat-and-screens-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

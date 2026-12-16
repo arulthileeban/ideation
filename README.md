@@ -8,16 +8,16 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
-| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | exploring | [2026-12-16 — Self-reshaping software domain evaluation](spaces/dynamic-software-workflows/reports/2026-12-16-self-reshaping-software-domain-evaluation.md) |
-| 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | exploring | [2026-12-15 — Data distance domain evaluation](spaces/ai-attack-data-protection/reports/2026-12-15-data-distance-domain-evaluation.md) |
-| 3 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec domain evaluation](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation.md) |
-| 4 | [Interfaces for AI](spaces/ai-interfaces/) | exploring | [2026-12-16 — Beyond chat and screens domain evaluation](spaces/ai-interfaces/reports/2026-12-16-beyond-chat-and-screens-domain-evaluation.md) |
-| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-14 — Why no smart-home comeback](spaces/physical-ai-iot/reports/2026-12-14-why-no-smart-home-comeback.md) |
-| 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-14 — Ecosystem and players](spaces/audio-ai/reports/2026-12-14-ecosystem-and-players.md) |
+| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | exploring | [2026-12-16 — Self-reshaping software, validated](spaces/dynamic-software-workflows/reports/2026-12-16-self-reshaping-software-domain-evaluation-validated.md) |
+| 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | exploring | [2026-12-16 — Data distance, validated](spaces/ai-attack-data-protection/reports/2026-12-16-data-distance-domain-evaluation-validated.md) |
+| 3 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
+| 4 | [Interfaces for AI](spaces/ai-interfaces/) | exploring | [2026-12-16 — Beyond chat and screens, validated](spaces/ai-interfaces/reports/2026-12-16-beyond-chat-and-screens-domain-evaluation-validated.md) |
+| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-16 — Smart home, validated](spaces/physical-ai-iot/reports/2026-12-16-smart-home-domain-evaluation-validated.md) |
+| 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-16 — Audio AI domain evaluation](spaces/audio-ai/reports/2026-12-16-audio-ai-domain-evaluation.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
 
-These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Audio AI has an imported research baseline and eight unvetted angles; no formal domain assessment, customer validation or idea scoring has been completed.
+These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Every space has a dated domain evaluation (draft) whose key claims were checked against primary sources on 2026-12-16. No customer validation or idea scoring has been completed yet.
 
 ## Layout
 

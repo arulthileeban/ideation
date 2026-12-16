@@ -36,4 +36,5 @@ _TBD._
 
 ## Reports
 
+- [2026-12-16 — Smart homes and physical AI: validated domain evaluation](reports/2026-12-16-smart-home-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the 2026-12-14 scan)
 - [2026-12-14 — Smart homes after LLMs: why there was no comeback, and where a startup can still win](reports/2026-12-14-why-no-smart-home-comeback.md) (market scan, draft; from [research-prompt.md](research-prompt.md))
