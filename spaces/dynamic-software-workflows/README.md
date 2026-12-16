@@ -37,5 +37,6 @@
 
 ## Reports
 
+- [2026-12-16 — Frontline Android agents need OEM deals, not a fork](reports/2026-12-16-managed-android-fork-vs-agent-app.md) (technical deep dive, draft; AI-open Android fork vs privileged agent app on managed devices; notes in [sources/](sources/2026-12-16-managed-android-fork-research-notes/))
 - [2026-12-16 — Software that reshapes itself per user: validated domain evaluation](reports/2026-12-16-self-reshaping-software-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the report below)
 - [2026-12-16 — Software that reshapes itself per user: platform lock, overlays and AI-native platforms](reports/2026-12-16-self-reshaping-software-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))

@@ -8,7 +8,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
-| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | exploring | [2026-12-16 — Self-reshaping software, validated](spaces/dynamic-software-workflows/reports/2026-12-16-self-reshaping-software-domain-evaluation-validated.md) |
+| 1 | [Dynamic software workflows](spaces/dynamic-software-workflows/) | exploring | [2026-12-16 — Android fork vs agent app](spaces/dynamic-software-workflows/reports/2026-12-16-managed-android-fork-vs-agent-app.md) |
 | 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | exploring | [2026-12-16 — Data distance, validated](spaces/ai-attack-data-protection/reports/2026-12-16-data-distance-domain-evaluation-validated.md) |
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | exploring | [2026-12-16 — Beyond chat and screens, validated](spaces/ai-interfaces/reports/2026-12-16-beyond-chat-and-screens-domain-evaluation-validated.md) |
