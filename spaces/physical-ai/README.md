@@ -4,6 +4,13 @@
 
 **Status:** exploring
 
+## Working documents
+
+Additional Physical AI and robotics material is being consolidated here:
+
+- [Physical AI + robotics notes (Google Docs)](https://docs.google.com/document/d/1xSGjObplg0RqTjNMSiwg4Q8TSyeR3lgIT9PbacrvL00/edit?tab=t.0)
+- [Physical AI + robotics spreadsheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1HFNSJhTYCVmszfInZIzX1CcxlUzVP6ErLp8_U4Kq8mo/edit?gid=0#gid=0)
+
 ## Assessments
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
