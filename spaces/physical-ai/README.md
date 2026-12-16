@@ -66,6 +66,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-16 — Gadget idea sprint](reports/2026-12-16-gadget-idea-sprint.md) (draft; speculative seven-lens sprint, 218 ideas, 30 convergences, combined top 10 across both ideation reports; [sprint notes](sources/2026-12-16-gadget-idea-sprint-notes/))
 - [2026-12-16 — What the gadget scan missed](reports/2026-12-16-what-the-gadget-scan-missed.md) (draft; speculative consumer ideation across six lenses, 39 concepts ranked by opinion; [ideation notes](sources/2026-12-16-gadget-revival-ideation-notes/))
 - [2026-12-16 — Gadgets ahead of their time](reports/2026-12-16-gadgets-ahead-of-their-time.md) (draft; market scan of 76 gadget families from 1996–2026, which modern AI could revive, scored on an unvalidated rubric; [research notes](sources/2026-12-16-gadgets-ai-could-revive-research-notes/))
 - [2026-12-16 — Smart-home and home-robotics context](../../archive/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream assessment under the former combined scope, retained in IoT + smart homes)

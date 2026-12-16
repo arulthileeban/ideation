@@ -1,0 +1,102 @@
+# Idea sprint: small operators ("an employee you can buy")
+
+**Date:** 2026-12-16
+**Status:** loose, unvetted generation. Every idea is speculative. Weirdness and plausibility scores are opinions. Facts tagged "(memory)" are unchecked recall, and numbers marked "~" or "?" are guesses.
+**Lens:** small businesses and institutions with no staff, or no expert, for a recurring physical chore or check, a costly mistake, or a no-show shift. Buyers include restaurants, shops, services, trades, farms, marinas, clinics and community groups.
+**Guardrails applied:** no covert surveillance of people and no monitoring of employees. Cameras point at things (plates, pallets, boats, kennels, dough), not at staff, and nothing scores or tracks a worker.
+
+## Sparks (5 web searches, 2026-12-16; used only for examples)
+
+| Search | What it sparked | Links |
+|---|---|---|
+| Laundromat folding robots | Dyna Robotics reportedly runs towel and linen folding at laundromats and raised ~$120M (Sep 2025). Weave's Isaac 0 home folder costs ~$8k or ~$450/mo. Gobano reportedly runs at ~68% of a human's throughput. | [Cents blog](https://www.trycents.com/our-2-cents/laundry-folding-robots), [PopSci](https://popsci.com/technology/robots-folding-towels), [Robot Report](https://www.therobotreport.com/laundry-robots-home-automation/) |
+| Dishwashing robots and the dishwasher shortage | Dishcraft (2019) scrubbed dishes and ran a linen-service-style dish rental. Armstrong Robotics raised ~$12M for dishwashing. A 2023 trade piece says a missing dishwasher can stop a table-service restaurant from operating. | [IEEE Spectrum](https://spectrum.ieee.org/dishcraft-robotics-takes-over-dishwashing-from-humans), [Robot Report](https://www.therobotreport.com/armstrong-robotics-creating-general-purpose-kitchen-robots-starting-dishwashing/), [Issuu (2023 trade piece)](https://issuu.com/repubnews/docs/wknd-20230126/s/18280930) |
+| Boats sinking at the dock | BoatUS reports ~69% of sinkings happen at the dock or mooring, most often from a slow failure below the waterline. Insurers challenge dock sinkings. | [BoatUS](https://www.boatus.com/expert-advice/expert-advice-archive/2014/april/keeping-your-boat-afloat), [The Log](https://www.thelog.com/?p=21150) |
+| Vet clinics without overnight staff | Many general practices leave inpatients unattended overnight, with intermittent checks by the duty vet. One trade article says camera systems can help. | [dvm360](https://dvm360.com/view/when-pets-are-here-nobodys-home), [Veterinary Practice](https://www.veterinary-practice.com/?p=54424), [ACT guidance](https://www.cityservices.act.gov.au/__data/assets/pdf_file/0010/1998163/After-hours-hospitalisation-of-patients-Aug-2023.pdf) |
+| Children left in daycare vans | Wisconsin requires a child-check alarm in childcare vehicles. Florida bills (2019–2024) and a 2026 New Jersey bill propose the same. | [Wisconsin DCF](https://dcf.wisconsin.gov/manuals/cc-cert-manual/Module_7_Monitoring/28.1-vehicle-alarm.htm), [NJ S1963](https://pub.njleg.gov/Bills/2026/S2000/1963_I1.HTM), [Arkansas](https://dese.ade.arkansas.gov/Offices/office-of-early-childhood/forms--documents/-child-care-licensing--alarms) |
+
+## A. Idea table (30)
+
+W = weirdness, P = plausibility, both 1–5 (opinion).
+
+| # | Operator | Name | One-line pitch | Lineage | Buyer → payer | Why now | W | P |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Sit-down restaurant | **Call-Out** | A robot temp agency: when the dishwasher calls out at 4 p.m., a van drops a pre-mapped dish-pit robot by 6. | Dishcraft (2019); human temp agencies | Owner → owner, per shift | Manipulation models handle mixed tableware; dish-pit labour is the hardest shift to fill | 4 | 2 |
+| 2 | Restaurant | **Rat Map** | Overnight thermal and acoustic pods give a morning rodent and roach heat map, with the likely entry point, before the inspector visits. | Anticimex SMART / Rentokil PestConnect traps (2010s, memory) | Owner → owner; insurer (closure cover) | Cheap thermal sensors and on-device vision; the kitchen is empty at night, so no people are filmed | 2 | 4 |
+| 3 | Restaurant | **Pass Check** | A camera at the pass checks each plate against its ticket modifications ("no nuts", "GF bun") and holds any allergy plate that doesn't match. | new (QSR vision such as Agot, memory) | Owner → owner; liability insurer | Vision-language models read a ticket and a plate without training per dish; checks food, never the cook | 2 | 3 |
+| 4 | Bakery | **Night Proof** | A camera over the proofer racks measures dough rise and steers the retarder so batches peak at the time the baker sets, letting the baker arrive at 5, not 3. | June Oven camera oven (2015, memory); programmable retarder-proofers | Owner-baker → owner | Volume and surface vision from a $30 camera; bakers' hours drive burnout | 2 | 4 |
+| 5 | Florist | **Bloom Clock** | A cooler camera predicts when each bucket of stems will open and peak, and says what to sell, mark down or hold for Saturday's wedding. | RipeSense pear-ripeness sticker (NZ, ~2004, memory) | Florist → florist | Time-lapse vision models; shrink on fresh flowers ~?% | 3 | 3 |
+| 6 | Corner shop | **Cooler Order** | A stick-on camera at the back of the drinks cooler counts facings, writes the distributor order and flags near-expiry dairy. | Bossa Nova shelf robots (Walmart dropped them 2020, memory); Smarter FridgeCam (2016, memory) | Owner → owner; a brand or distributor may subsidise | Vision models read SKUs from odd angles cheaply | 2 | 4 |
+| 7 | Food truck | **Wheels-Up** | A walk-around camera check before driving: awning in, propane off, window latched, fridge shut, shore power unplugged. | new | Owner → owner; truck insurer | Phone-class vision; driving off with the awning out is a costly, dumb mistake (memory, anecdotal) | 2 | 4 |
+| 8 | Food bank / pantry | **Date Sorter** | A camera at the sorting table reads best-before dates, recall lots and dented cans on donations; volunteers just follow a light. | new | Food bank → grants; regional network | Date OCR plus recall-feed matching; volunteer turnout varies | 2 | 3 |
+| 9 | Independent hardware store | **Old Guy at the Counter** | Drop a mystery bolt, fitting or washer in a lit tray; it names the thread, size and material and lights the right bin. | OSHbot at Orchard Supply (2014, memory); thread-checker boards | Store → store; co-op (Ace, Do it Best) bundle | Calibrated cameras plus vision models; the expert counter staff are retiring | 3 | 4 |
+| 10 | Laundromat (wash and fold) | **Fold Night** | A folding robot works through the wash-and-fold backlog overnight in an unattended store, ready to bag at open. | Laundroid (Seven Dreamers, bankrupt 2019, memory); FoldiMate | Owner → owner, per lb or lease | Dyna, Weave and Gobano now fold in the field (search). Mixed clothing is still hard. | 2 | 3 |
+| 11 | Absentee-owned laundromat | **Machine Ears** | Clip-on vibration, sound, water and smoke sensors on every washer and dryer (no cameras) predict bearing failures and catch floods, lint fires and a jammed change machine. | LaundryView (2000s, memory) | Owner → owner | Audio and vibration models on cheap MCUs; owners run several stores remotely | 1 | 4 |
+| 12 | Salon | **Formula Eye** | A handheld camera and colour sensor reads the client's roots, grey % and old colour bands, proposes a formula and doses it on a scale. | L'Oréal Coloright / Colorsonic (CES ~2020–21, memory); Vish and SalonScale | Owner or booth renter → same; brand subsidy | Colour vision plus formula LLMs; a corrective redo costs ~$? in free chair time | 2 | 3 |
+| 13 | Car wash | **Damage Alibi** | An entrance arch takes 360° photos of every car and answers "your wash scratched my car" claims with before-and-after shots. | UVeye / ProovStation for dealers (memory) | Owner → owner; insurer | Cheap multi-camera arrays and change detection; photographs cars matched to the ticket time, not people | 1 | 5 |
+| 14 | 24-hour gym | **Rerack** | An overnight mobile robot puts dumbbells and plates back on the racks and wipes benches in an unstaffed gym. | new (tidy-up demos such as Toyota HSR, memory) | Owner → owner | Mobile manipulators and grasping foundation models | 4 | 2 |
+| 15 | Daycare | **Nap Radar** | Ceiling mm-wave radar over each crib (no camera) watches breathing and face-down position and chimes the room. | BabySense under-mattress monitor (1990s, memory); Owlet | Centre → centre; parent fee | Cheap 60 GHz radar chips; senses babies only and keeps no staff log | 2 | 3 |
+| 16 | Daycare, church or school van | **Last Seat** | A roof radar retrofit detects any child still aboard after ignition-off and escalates: chime, horn, then a call to the director. | Child Check-Mate button systems (2000s, memory); Vayyar in-cabin radar | Operator → operator; state mandates (WI rule, NJ bill) | In-cabin radar is now in cars, but vans and fleets need a retrofit | 1 | 5 |
+| 17 | School / PTO | **Lost & Found Kiosk** | A bin that photographs each found item, reads name labels, texts the parent and donates whatever is unclaimed after 30 days. | new | PTO → PTO | Label OCR and item vision; costs ~$? a year in replacement jackets | 3 | 4 |
+| 18 | School nurse | **Nit Comb** | A camera comb tells live lice from nits and dandruff, which cuts needless send-homes. | Robi Comb electric lice comb (2000s, memory) | Nurse or district → district; parents | Microscopy-grade phone optics plus vision models | 4 | 3 |
+| 19 | Plumbing, HVAC or electrical shop | **Van Shelf** | Cameras on the van shelving know which parts are aboard, warn before leaving that today's jobs need a part that isn't, and write the supply-house order. | Milwaukee ONE-KEY tool tracking (2016, memory) | Shop owner → owner | Shelf vision plus job-ticket LLMs; a second trip to the supply house costs ~1–2 h (guess); tracks parts, never the tech | 2 | 4 |
+| 20 | Small landlord | **Chirp Patrol** | A pole-mounted tester triggers each smoke or CO alarm, reads its date label and logs per-unit expiry for the compliance file. | Testifire detector tester (memory) | Landlord or PM → landlord | Label OCR plus a cheap actuator; annual checks are a chore with legal exposure | 3 | 3 |
+| 21 | Small multifamily / HOA | **Bin Mule** | A tug robot takes the building's wheelie bins to the curb on collection night and brings them back. | SmartCan (Rezzi, CES 2020, memory) | Landlord → landlord; replaces a ~$?/mo valet-trash service | Sidewalk-robot navigation stacks; local rules vary | 4 | 2 |
+| 22 | Small warehouse / 3PL | **Dock Witness** | A dock-door camera photographs every pallet's wrap, corners and labels in and out, and builds the freight-damage claim packet. | new (dock cameras) | Owner → owner; recovers claim money | Vision plus document LLMs for carrier claim forms; frames pallets, not workers, and is never used for productivity | 1 | 4 |
+| 23 | Goat or sheep farm | **Kidding Call** | A barn camera spots labour onset or a stuck birth and calls the farmer at 2 a.m. | Moocall calving tail sensor (2014, memory) | Farmer → farmer | Animal-pose models; nights in the barn during kidding season | 2 | 4 |
+| 24 | Beekeeper | **Queen Ear** | A microphone in the hive lid hears queenlessness and pre-swarm piping; an entrance camera adds Asian hornet alerts. | Arnia hive monitors (2010s), ApisProtect (memory, status ?), VespAI (Exeter, ~2024, memory) | Sideliner or commercial keeper → keeper | Audio models on cheap chips; hive checks cost a drive per yard | 3 | 3 |
+| 25 | Vineyard or marina | **Robo-Falcon** | A falcon-shaped drone patrols at dawn to haze starlings off ripening grapes or gulls off boats, with no contact. | Robird (Clear Flight Solutions, 2010s, memory) | Grower or marina → same | Autonomous drone flight; must follow drone and protected-bird rules | 4 | 2 |
+| 26 | Marina | **Waterline Patrol** | Each night, a dock rail camera or small surface drone measures every boat's freeboard against its baseline and calls before a slow leak sinks it. | new (bilge alarms such as Siren Marine, memory) | Marina → marina plus a per-slip owner add-on; insurer | Most sinkings happen at the dock (search); cheap vision and edge compute | 3 | 4 |
+| 27 | Vet clinic | **Ward Watch** | Kennel-front cameras and microphones over overnight inpatients catch distress, vomiting, chewed lines and pump alarms, and wake the on-call vet with a clip. | new (pet cams such as Furbo, 2016, memory) | Clinic → client pays an overnight-monitoring line item | Animal-behaviour vision; many clinics leave inpatients unattended (search) | 2 | 4 |
+| 28 | Dentist | **Shade Match** | A phone clip with calibrated light reads tooth shade and translucency so fewer crowns are remade. | VITA Easyshade spectrophotometer (2000s, memory) | Practice → practice; dental lab | Calibrated phone imaging; a remake costs ~$? in lab fees and chair time | 1 | 4 |
+| 29 | Small church | **Empty Booth** | A PTZ camera and auto-mixer runs the Sunday livestream and sound from the order of service when the AV volunteer doesn't show. | Soloshot auto-tracking camera (2013, memory) | Church → church | Speaker tracking plus LLM run-of-show; volunteers often fail to show | 2 | 4 |
+| 30 | Bowling alley | **Pinsetter Medic** | Listens to old free-fall pinsetters, predicts jams and breakdowns and walks a part-time mechanic through the fix. | new (string pinsetters, memory) | Owner → owner | Acoustic anomaly models; pinsetter mechanics are a dying trade (memory) | 4 | 3 |
+
+**Cut for space (one line each):** *Restock Eye* (a supply-closet camera for Airbnb hosts that tells the cleaner what to bring; Amazon Dash lineage), *Play Ref* (dog-daycare camera that flags play tipping into a fight), *Lifeguard Lite* (drowning detection for unguarded hotel and HOA pools; Poseidon lineage, crowded), *Head Count Coop* (a coop door that counts hens in before closing), *Shelf Reader* (a library cart that reads spines and flags misshelved books; AuRoSS lineage), *Chair Herd* (self-arranging hall chairs; Nissan Intelligent Parking Chair 2016 lineage), *Filter Tell* (furnace-filter sensor per rental unit; 3M Filtrete Smart 2017 lineage), *Soft-Serve Whisperer* (soft-serve machine helper; Kytch lineage, too close to Glance), *Cellar Ear* (stuck-fermentation detector for small breweries; Plaato lineage).
+
+## B. Top 5
+
+**1. Waterline Patrol (marina).**
+- **How it works:** At 2 a.m. and 2 p.m., a camera on a dock rail, or a kayak-size surface drone, runs the fairways and measures each boat's freeboard and trim against its own baseline. It also flags rain-filled cockpits, parted lines and popped fenders. A sustained drop beyond tide, tank and rain noise sends a photo to the dockmaster and the owner.
+- **First customer:** a 150–300-slip marina or yacht club with absentee owners and wet winter storage.
+- **Price guess:** ~$1.5–3k/mo per marina, or ~$10–15 per slip per month, with an insurer co-pay later.
+- **2-week test:** walk the docks twice a day with a phone on a gimbal pole, hand-log freeboard on 50 boats and measure the daily noise. Then ask the dockmaster how the last 3 sinkings were found.
+- **What kills it:** freeboard noise hides a slow leak, or marinas decline because "we watched and missed it" makes them liable.
+
+**2. Ward Watch (vet clinic).**
+- **How it works:** A camera, thermal sensor and microphone face each recovery kennel. Models flag respiratory effort, vomiting, seizure, an e-collar off or a chewed line, a slipped bandage, pacing and IV pump alarms. The on-call vet gets a 20-second clip and decides whether to drive in, and the morning brings a night summary for the record.
+- **First customer:** a 2–4-vet general practice that closes at 7 p.m. and is ~30–60 min from the nearest ER.
+- **Price guess:** ~$300–600 hardware per kennel bank plus ~$200–400/mo. The clinic bills ~$40–80 per night as "overnight monitoring" (guess).
+- **2-week test:** put 4 consumer pet cams on recovery kennels at one clinic. A tech labels events from the footage each morning. Run a vision model on the clips and count the hits and the false alarms per night.
+- **What kills it:** vets would rather not know, because knowing means a 3 a.m. drive and new liability; false alarms; or boards then treat camera monitoring as the minimum standard.
+
+**3. Night Proof (bakery).**
+- **How it works:** A camera over each proofer rack tracks dough volume, dome and surface. A relay on the retarder-proofer, or its own schedule, adjusts temperature so each recipe peaks at the set "ready at 5:15" time, learning each recipe's curve. It warns when a batch is running toward over-proof, and an oven camera for bake colour is an optional add-on.
+- **First customer:** a 1–3-location artisan bakery doing croissants and sourdough, where the owner is the head baker.
+- **Price guess:** ~$1.5–3k retrofit plus ~$50–100/mo.
+- **2-week test:** run time-lapse cameras over the proofers at 2 bakeries while the baker logs "ready" by poke test. Check whether the volume curve predicts that call within ±15 min, and whether they would come in later if it did.
+- **What kills it:** proofer controls can't be safely retrofitted; bakers trust the poke; or the owner still comes in early for shaping, so the saved hour isn't worth money.
+
+**4. Old Guy at the Counter (independent hardware store).**
+- **How it works:** a lit, calibrated tray with two cameras and a built-in thread gauge. The customer drops in a bolt, fitting, washer or anchor, and it names the type, thread pitch, length and material. It matches that to the store's own SKU photos and lights the bin, or suggests the nearest substitute.
+- **First customer:** a co-op hardware store with a big fastener and plumbing-fittings aisle and a retiring "fastener guy".
+- **Price guess:** ~$2–4k per unit or ~$150/mo; a co-op could bundle it across stores.
+- **2-week test:** at one store, staff photograph and label the ~200 mystery parts customers bring in. Score a vision model plus simple measurement on them, and count the counter-minutes per day spent on "what is this?"
+- **What kills it:** rusty or worn threads defeat accuracy; staff answer in 30 seconds anyway; or the co-op ships a free phone-app version.
+
+**5. Call-Out (restaurant dish pit, robot temp agency).**
+- **How it works:** a city fleet of wheeled dish-pit robots that scrape, sort and rack into the restaurant's existing machine, then unload it. Each member restaurant gets a one-time mapping visit. On a call-out, the owner taps an app and a van drops a robot within ~2 h, and it leaves at close.
+- **First customer:** a dense cluster of ~20 sit-down restaurants in one neighbourhood.
+- **Price guess:** ~$25–40 per robot-hour, priced near a human temp plus a premium, and ~$100/mo for priority.
+- **2-week test:** no robot yet. Run a human on-call dishwasher service for 20 restaurants to measure call-out frequency and willingness to pay. Separately, time a teleoperated arm working one real dish pit.
+- **What kills it:** every dish pit is different, so per-site setup is costly; the robot is too slow for a Friday rush; or the fleet sits idle on most nights.
+
+## C. Wild cards
+
+- **Night Mall:** a strip-mall landlord leases one shared mobile manipulator and bills it to tenants as a common-area-maintenance charge. Overnight it rotates through the storefronts: the restaurant dish pit at 11, the walkways at 1, the bakery proofer check at 3, folding at the laundromat at 4. Tenants book robot-hours like a shared kitchen; keys, insurance and a robot crossing the parking lot at night are the comedy.
+- **Organ Mouse:** a small climbing robot lives in a church's pipe-organ chamber. Between Sundays it tunes reeds by ear, finds ciphers and dead notes and logs humidity, for parishes whose nearest organ tuner is ~? hours away.
+- **Hive Census:** beekeepers rent their hives out as a pollution and pesticide sensing network. AI reads pollen traps, dead-bee counts and wax samples, and municipalities, water utilities or ag regulators pay per hive-month, so the keeper's second crop is data. Lineage: research on bees as biomonitors (memory).
+
+## D. Pattern
+
+Through this lens, small operators rarely buy a robot that does the main job. They buy a gadget for the gap when nobody is there (3 a.m., the weekend, the shift someone called out of), paid for by whoever eats the loss. It is valued as much for the timestamped record it leaves (the sinking, the scratch claim, the overnight patient) as for the alert itself.

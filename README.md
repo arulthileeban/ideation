@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-16 — What the gadget scan missed](spaces/physical-ai/reports/2026-12-16-what-the-gadget-scan-missed.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-16 — Gadget idea sprint](spaces/physical-ai/reports/2026-12-16-gadget-idea-sprint.md) |
 
 ### Archived
 
