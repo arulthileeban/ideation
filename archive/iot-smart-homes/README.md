@@ -1,8 +1,8 @@
 # IoT + smart homes
 
-> Original prompt: "Smart Homes/IoT/Physical AI". Separated into IoT + smart homes and [Physical AI](../physical-ai/) at the user's request on 2026-12-15.
+> Original prompt: "Smart Homes/IoT/Physical AI". Separated into IoT + smart homes and [Physical AI](../../spaces/physical-ai/) at the user's request on 2026-12-15.
 
-**Status:** exploring
+**Status:** parked (archived 2026-12-16)
 
 ## Assessments
 
@@ -23,8 +23,8 @@
 ## Scope
 
 - **In:** Connected sensors and actuators; home/building automation; commissioning and interoperability; Matter/Thread; edge inference; device fleet support; property operations; energy management; ambient monitoring.
-- **Out:** Learned robotic manipulation, navigation and autonomous physical task execution; those belong in [Physical AI](../physical-ai/), including home robots.
-- **Overlaps with:** [Physical AI](../physical-ai/) (edge compute, telemetry and deployment); [Audio AI](../audio-ai/) (voice control and ambient sensing); [Interfaces for AI](../ai-interfaces/) (human control and permissions).
+- **Out:** Learned robotic manipulation, navigation and autonomous physical task execution; those belong in [Physical AI](../../spaces/physical-ai/), including home robots.
+- **Overlaps with:** [Physical AI](../../spaces/physical-ai/) (edge compute, telemetry and deployment); [Audio AI](../audio-ai/) (voice control and ambient sensing); [Interfaces for AI](../ai-interfaces/) (human control and permissions).
 
 Shared technology is assigned by the buyer and workflow. A connected leak sensor and maintenance work order are IoT; a robot that finds and repairs a leak is Physical AI.
 

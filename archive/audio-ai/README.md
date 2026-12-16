@@ -2,7 +2,7 @@
 
 > Original prompt: "Audio AI"
 
-**Status:** exploring
+**Status:** parked (archived 2026-12-16)
 
 **Research baseline (2026-12-14):** [Source register](sources/README.md) · [Original supplied text](sources/2026-12-14-audio-ai-ecosystem.txt)
 
@@ -22,7 +22,7 @@ The supplied ecosystem draft is organized into seven dated reports. Reports rema
 
 - **In:** Speech recognition and synthesis; realtime agents and translation; audio understanding and enhancement; music and sound generation; models, datasets and deployment; evaluation, rights, consent and authenticity.
 - **Out:** Building a general audio foundation model before identifying a buyer problem; market-share estimates without comparable evidence; selecting or scoring ideas before customer discovery.
-- **Overlaps with:** [Data protection against AI-based cyber attacks](../ai-attack-data-protection/) (voice deepfakes), [Interfaces for AI](../ai-interfaces/) (voice as interface), [IoT + smart homes](../iot-smart-homes/) (voice control and ambient sensing), [Physical AI](../physical-ai/) (speech interfaces for robots)
+- **Overlaps with:** [Data protection against AI-based cyber attacks](../ai-attack-data-protection/) (voice deepfakes), [Interfaces for AI](../ai-interfaces/) (voice as interface), [IoT + smart homes](../iot-smart-homes/) (voice control and ambient sensing), [Physical AI](../../spaces/physical-ai/) (speech interfaces for robots)
 
 ## Initial angles (unvetted)
 

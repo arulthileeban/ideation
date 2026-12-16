@@ -4,7 +4,7 @@
 - **Date:** 2026-12-15
 - **Type:** market scan
 - **Status:** draft; public-source problem research, not customer interviews or product validation
-- **Companion:** [Physical AI problem report](../../physical-ai/reports/2026-12-15-existing-problems-and-evidence.md)
+- **Companion:** [Physical AI problem report](../../../spaces/physical-ai/reports/2026-12-15-existing-problems-and-evidence.md)
 - **Source register:** [Shared evidence and search provenance](../../../research/2026-12-15-problem-evidence.json)
 
 ## Summary

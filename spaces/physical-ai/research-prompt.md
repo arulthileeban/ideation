@@ -4,7 +4,7 @@ Evaluate startup opportunities in learned systems that perceive, plan and act th
 
 ## Scope
 
-Include industrial and service robotics, manipulation, autonomous inspection and movement, home robots, robot learning, demonstration data, simulation, evaluation, teleoperation, deployment and fleet operations. Put connected sensors, home assistants and home/building automation in [IoT + smart homes](../iot-smart-homes/). Classify shared infrastructure by its buyer and workflow.
+Include industrial and service robotics, manipulation, autonomous inspection and movement, home robots, robot learning, demonstration data, simulation, evaluation, teleoperation, deployment and fleet operations. Put connected sensors, home assistants and home/building automation in [IoT + smart homes](../../archive/iot-smart-homes/). Classify shared infrastructure by its buyer and workflow.
 
 ## Questions
 

@@ -26,7 +26,7 @@
 
 For this repository, **physical AI** means learned perception, planning or control used through an embodied machine: robot manipulation, navigation, mobile inspection, autonomous equipment and the infrastructure needed to develop or operate them. A humanoid is one possible body, not the definition of the market.
 
-[IoT + smart homes](../../iot-smart-homes/) covers connected-device sensing, home/building automation, interoperability and operations using installed actuators. A thermostat agent belongs there; a robot that physically handles laundry belongs here. Sensors, edge compute and remote operations overlap. Assign a project by its main buyer workflow and execution risk, and cross-link it rather than maintaining duplicate research.
+[IoT + smart homes](../../../archive/iot-smart-homes/) covers connected-device sensing, home/building automation, interoperability and operations using installed actuators. A thermostat agent belongs there; a robot that physically handles laundry belongs here. Sensors, edge compute and remote operations overlap. Assign a project by its main buyer workflow and execution risk, and cross-link it rather than maintaining duplicate research.
 
 ## What is real, and what is still a hypothesis?
 

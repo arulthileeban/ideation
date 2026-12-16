@@ -1,6 +1,6 @@
 # Physical AI
 
-> Original prompt: "Smart Homes/IoT/Physical AI". Separated from [IoT + smart homes](../iot-smart-homes/) at the user's request on 2026-12-15.
+> Original prompt: "Smart Homes/IoT/Physical AI". Separated from [IoT + smart homes](../../archive/iot-smart-homes/) at the user's request on 2026-12-15.
 
 **Status:** exploring
 
@@ -30,8 +30,8 @@ Additional Physical AI and robotics material is being consolidated here:
 ## Scope
 
 - **In:** Industrial and service robotics; manipulation; autonomous inspection and navigation; home robots; robot learning; demonstration data; simulation; evaluation; teleoperation; deployment and fleet operations.
-- **Out:** Connected sensors, home assistants, device commissioning and home/building automation; those belong in [IoT + smart homes](../iot-smart-homes/).
-- **Overlaps with:** [IoT + smart homes](../iot-smart-homes/) (edge inference, telemetry and device operations); [Audio AI](../audio-ai/) (robot speech and acoustic perception); [Interfaces for AI](../ai-interfaces/) (operator control and human intervention).
+- **Out:** Connected sensors, home assistants, device commissioning and home/building automation; those belong in [IoT + smart homes](../../archive/iot-smart-homes/).
+- **Overlaps with:** [IoT + smart homes](../../archive/iot-smart-homes/) (edge inference, telemetry and device operations); [Audio AI](../../archive/audio-ai/) (robot speech and acoustic perception); [Interfaces for AI](../../archive/ai-interfaces/) (operator control and human intervention).
 
 A home robot belongs here because the task involves perception and physical action. Its thermostat or lighting integrations can be researched in the IoT space when those are the buyer's problem.
 
@@ -65,13 +65,13 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
-- [2026-12-16 — Smart-home and home-robotics context](../iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream assessment under the former combined scope, retained in IoT + smart homes)
+- [2026-12-16 — Smart-home and home-robotics context](../../archive/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream assessment under the former combined scope, retained in IoT + smart homes)
 - [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) (draft; consulting guides, deployment cases, forums/issues and support evidence; separates historical fixes and current constraints)
 - [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; execution/learning loops, interfaces, readiness, tests, rights and build/buy tradeoffs)
 - [2026-12-15 — Competitive landscape](reports/2026-12-15-competitive-landscape.md) (draft; direct tools, open enablers, integrated platforms and task-delivery alternatives)
 - [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; initial domain screen and proposed discovery tests)
 
-The [historical smart-home report](../iot-smart-homes/reports/2026-12-14-why-no-smart-home-comeback.md) belongs to the IoT space and is retained as context, not as verified evidence for robotics readiness. See the [current research brief](research-prompt.md).
+The [historical smart-home report](../../archive/iot-smart-homes/reports/2026-12-14-why-no-smart-home-comeback.md) belongs to the IoT space and is retained as context, not as verified evidence for robotics readiness. See the [current research brief](research-prompt.md).
 
 ## Next action
 

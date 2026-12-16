@@ -2,7 +2,7 @@
 
 > Original prompt: "Data protection against AI based cyber security attacks"
 
-**Status:** exploring
+**Status:** parked (archived 2026-12-16)
 
 ## Thesis
 
@@ -12,7 +12,7 @@ _TBD. Focus: defending data when attackers use AI to work faster, cheaper and at
 
 - **In:**
 - **Out:**
-- **Overlaps with:** [AI-based security for applications](../ai-appsec/) (shared buyer: security teams), [Audio AI](../audio-ai/) (voice deepfakes)
+- **Overlaps with:** [AI-based security for applications](../../spaces/ai-appsec/) (shared buyer: security teams), [Audio AI](../audio-ai/) (voice deepfakes)
 
 ## Initial angles (unvetted)
 

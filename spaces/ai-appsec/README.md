@@ -11,9 +11,9 @@
 ## Scope
 
 - **In:** AI used to secure ordinary applications, across the whole lifecycle (no stage narrowed yet); paradigm shifts that change the attacker–defender asymmetry.
-- **Out:** Securing AI apps and agents themselves (prompt injection, agent permissions), except as a weakness of AI attackers; data-layer controls (covered in [data protection](../ai-attack-data-protection/)).
+- **Out:** Securing AI apps and agents themselves (prompt injection, agent permissions), except as a weakness of AI attackers; data-layer controls (covered in [data protection](../../archive/ai-attack-data-protection/)).
 - **Buyer:** open; research to rank. Horizontal vs vertical: compare both.
-- **Overlaps with:** [Data protection against AI-based cyber attacks](../ai-attack-data-protection/) (shared buyer: security teams), [Dynamic software workflows](../dynamic-software-workflows/) (security of self-modifying software)
+- **Overlaps with:** [Data protection against AI-based cyber attacks](../../archive/ai-attack-data-protection/) (shared buyer: security teams), [Dynamic software workflows](../../archive/dynamic-software-workflows/) (security of self-modifying software)
 
 ## Initial angles (unvetted)
 

@@ -4,7 +4,7 @@ Evaluate startup opportunities in connected devices and home/building operations
 
 ## Scope
 
-Include sensors and actuators, device connectivity, Matter/Thread, commissioning, fleet health, edge inference, home energy, property operations and ambient monitoring. Cover the operational IoT stack as well as consumer homes. Put embodied robotics, learned manipulation and autonomous movement in [Physical AI](../physical-ai/).
+Include sensors and actuators, device connectivity, Matter/Thread, commissioning, fleet health, edge inference, home energy, property operations and ambient monitoring. Cover the operational IoT stack as well as consumer homes. Put embodied robotics, learned manipulation and autonomous movement in [Physical AI](../../spaces/physical-ai/).
 
 ## Questions
 

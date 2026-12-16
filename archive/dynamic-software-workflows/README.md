@@ -2,7 +2,7 @@
 
 > Original prompt: "Dynamic Software workflows"
 
-**Status:** exploring
+**Status:** parked (archived 2026-12-16)
 
 ## Thesis
 
@@ -13,7 +13,7 @@
 - **In:** Software that reshapes itself per user or task (generated features, UI and small tools); software that improves itself from how it's used; overlays that extend apps without the vendor; AI-native platforms where apps are generated per user. All platforms, with mobile as the suspected tightest lock.
 - **Out:** AI-built business automations replacing Zapier/RPA/BPM; software-development workflows (CI/CD, coding agents). SDKs sold to app vendors are out of focus unless evidence strongly favors them.
 - **Buyer:** open; research to rank consumers, power users, small businesses and enterprise IT. Horizontal vs vertical: compare both.
-- **Overlaps with:** [Interfaces for AI](../ai-interfaces/) (computer-use agents operating apps), [AI-based security for applications](../ai-appsec/) (security of self-modifying software)
+- **Overlaps with:** [Interfaces for AI](../ai-interfaces/) (computer-use agents operating apps), [AI-based security for applications](../../spaces/ai-appsec/) (security of self-modifying software)
 
 ## Initial angles (unvetted)
 

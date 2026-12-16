@@ -28,7 +28,7 @@
 
 This space covers connected sensors, actuators, home/building automation, edge gateways, device operations, monitoring and home energy. General IoT matters here: a connected pump or cold-chain logger has a support and lifecycle workflow even if it has no voice assistant. These are proposed customer categories, not evidence of demand.
 
-The working distinction from [physical AI](../../physical-ai/) is the problem being sold. Maintaining connectivity, state, permissions and existing control interfaces belongs here. Learned perception, motion planning or manipulation through an embodied machine belongs there. A home robot belongs in physical AI; its telemetry pipeline can overlap both spaces. Conventional automation need not use AI to be valuable.
+The working distinction from [physical AI](../../../spaces/physical-ai/) is the problem being sold. Maintaining connectivity, state, permissions and existing control interfaces belongs here. Learned perception, motion planning or manipulation through an embodied machine belongs there. A home robot belongs in physical AI; its telemetry pipeline can overlap both spaces. Conventional automation need not use AI to be valuable.
 
 ## What changed, and what AI contributes
 

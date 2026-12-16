@@ -5,7 +5,7 @@
 - **Type:** technical deep dive
 - **Status:** draft; desk research, no implementation or customer validation
 - **Companion:** [Competitive landscape](2026-12-15-competitive-landscape.md)
-- **Scope:** Connected devices, homes, buildings and equipment operations; embodied robotics is in [Physical AI](../../physical-ai/). Founder constraints remain unknown.
+- **Scope:** Connected devices, homes, buildings and equipment operations; embodied robotics is in [Physical AI](../../../spaces/physical-ai/). Founder constraints remain unknown.
 
 ## Summary
 

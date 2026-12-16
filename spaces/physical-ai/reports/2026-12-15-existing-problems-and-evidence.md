@@ -4,7 +4,7 @@
 - **Date:** 2026-12-15
 - **Type:** market scan
 - **Status:** draft; public-source problem research, not customer interviews, a field trial or a product comparison
-- **Companion:** [IoT + smart homes problem report](../../iot-smart-homes/reports/2026-12-15-existing-problems-and-evidence.md)
+- **Companion:** [IoT + smart homes problem report](../../../archive/iot-smart-homes/reports/2026-12-15-existing-problems-and-evidence.md)
 - **Source register:** [Shared evidence and search provenance](../../../research/2026-12-15-problem-evidence.json)
 
 ## Summary

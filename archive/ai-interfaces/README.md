@@ -2,7 +2,7 @@
 
 > Original prompt: "Interfaces for AI"
 
-**Status:** exploring
+**Status:** parked (archived 2026-12-16)
 
 ## Thesis
 
@@ -13,7 +13,7 @@
 - **In:** How people interact with AI beyond chat (generated UI, canvases, embedded AI, voice and multimodal, ambient and proactive AI); new AI devices and form factors; agent-readiness of software as a possible hidden blocker.
 - **Out:** Tools for supervising and approving agents; per-user generated apps and overlays (covered in [dynamic software workflows](../dynamic-software-workflows/)); the speech-technology stack (covered in [audio AI](../audio-ai/)).
 - **Buyer:** open; research to rank. Horizontal vs vertical: compare both.
-- **Overlaps with:** [Dynamic software workflows](../dynamic-software-workflows/) (generated UI, computer-use agents), [Audio AI](../audio-ai/) (voice as interface), [IoT + smart homes](../iot-smart-homes/) (smart-home interfaces), [Physical AI](../physical-ai/) (robot/operator interfaces)
+- **Overlaps with:** [Dynamic software workflows](../dynamic-software-workflows/) (generated UI, computer-use agents), [Audio AI](../audio-ai/) (voice as interface), [IoT + smart homes](../iot-smart-homes/) (smart-home interfaces), [Physical AI](../../spaces/physical-ai/) (robot/operator interfaces)
 
 ## Initial angles (unvetted)
 

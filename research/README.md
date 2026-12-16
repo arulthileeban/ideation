@@ -4,7 +4,7 @@ Cross-space studies keep their source register and search provenance here. Findi
 
 ## 2026-12-15 — Existing problems in IoT + smart homes and Physical AI
 
-- [IoT + smart homes problem report](../spaces/iot-smart-homes/reports/2026-12-15-existing-problems-and-evidence.md)
+- [IoT + smart homes problem report](../archive/iot-smart-homes/reports/2026-12-15-existing-problems-and-evidence.md)
 - [Physical AI problem report](../spaces/physical-ai/reports/2026-12-15-existing-problems-and-evidence.md)
 - [Structured evidence and search register](2026-12-15-problem-evidence.json)
 
