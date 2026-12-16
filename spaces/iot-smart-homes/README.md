@@ -7,7 +7,7 @@
 ## Assessments
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
-- **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
+- **Latest domain assessment:** [2026-12-16 — Smart-home assessment, validated](reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream report authored under the former combined scope)
 - **Latest research synthesis:** [2026-12-15 — Five-pass review](reports/2026-12-15-five-pass-synthesis.md), with [18 primitives](reports/2026-12-15-primitives-and-architecture.md) and a [competitive landscape](reports/2026-12-15-competitive-landscape.md)
 - **Latest problem evidence:** [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) — 50 linked sources and 13 reported-problem groups, with [shared search/source provenance](../../research/README.md)
 - **Idea records:** [Connected-equipment support diagnosis](ideas/connected-equipment-support-diagnosis.md) (unvetted; all viability dimensions unknown)
@@ -58,6 +58,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-16 — Smart homes and physical AI: validated domain evaluation](reports/2026-12-16-smart-home-domain-evaluation-validated.md) (draft; upstream assessment preserved unchanged from the former combined space)
 - [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) (draft; consulting guides, cases, forums/issues and support notices; distinguishes reported, mitigated and unverified needs)
 - [2026-12-15 — Five-pass research synthesis](reports/2026-12-15-five-pass-synthesis.md) (draft; start here for changed conclusions, iteration record and residual gaps)
 - [2026-12-15 — Primitives and architecture](reports/2026-12-15-primitives-and-architecture.md) (draft; interfaces, readiness, protocols, lifecycle, failure tests and build/buy tradeoffs)

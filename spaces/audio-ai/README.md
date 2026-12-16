@@ -11,7 +11,7 @@ The supplied ecosystem draft is organized into seven dated reports. Reports rema
 ## Assessments
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
-- **Latest domain assessment:** not yet assessed
+- **Latest domain assessment:** [2026-12-16 — Audio AI domain evaluation](reports/2026-12-16-audio-ai-domain-evaluation.md) (draft: Potential medium, Entry difficulty high, Founder fit unknown)
 - **Idea records:** none yet; the eight angles below remain unvetted
 
 ## Thesis
@@ -65,10 +65,11 @@ Buyer, defensibility and risk hypotheses are preserved in the [opportunities rep
 
 ## Reports
 
-Suggested reading order follows the table. All reports are dated **2026-12-14** and have **draft** status.
+Suggested reading order follows the table. The domain evaluation is dated **2026-12-16**; the seven topic reports are dated **2026-12-14**. All have **draft** status.
 
 | Report | Contents |
 | --- | --- |
+| [Domain evaluation (2026-12-16)](reports/2026-12-16-audio-ai-domain-evaluation.md) | Validation of 30 load-bearing claims, comparison of the eight angles, four strongest buyer/problem opportunities, and Potential / Entry-difficulty ratings |
 | [Ecosystem and players](reports/2026-12-14-ecosystem-and-players.md) | Executive summary, stack map, player inventory and capability/distribution assessment |
 | [Technical primitives and value chain](reports/2026-12-14-technical-primitives-and-value-chain.md) | Representations, codecs, training, serving, transport, orchestration and MLOps |
 | [Products, models and datasets](reports/2026-12-14-products-models-and-datasets.md) | Product areas, open resources and licensing distinctions |
@@ -79,4 +80,4 @@ Suggested reading order follows the table. All reports are dated **2026-12-14** 
 
 ## Next action
 
-Write a [domain evaluation](../../templates/domain-evaluation.md) comparing buyer/problem segments, verifying the source claims used to justify the most promising opportunities.
+Run 10–12 problem interviews split between (a) CX/QA engineering leads at regulated companies running production voice agents and (b) fraud or contact-center leads at mid-size financial institutions that used Amazon Connect Voice ID. Ask about recent incidents, their cost, current workarounds and spend. Create `ideas/` records only if at least 3 of about 6 interviewees in a segment describe a costly incident in the last six months and name current spend. See the [domain evaluation](reports/2026-12-16-audio-ai-domain-evaluation.md).

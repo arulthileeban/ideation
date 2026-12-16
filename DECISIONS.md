@@ -15,4 +15,9 @@ Binding record of calls on spaces and ideas. Newest first. A Rejected or Parked 
 
 ## Log
 
-_No decisions yet._
+### D-001 — Park the AI-open Android fork for managed frontline devices (2026-12-16)
+- **Status:** Parked
+- **Decision:** Do not build an AI-open Android fork (custom AOSP build with our agent as the privileged system assistant) for managed frontline devices. Pursue a privileged agent app deployed through MDM with device-maker tools (Zebra MX first, then Samsung Knox), with a certified build that a device maker preloads as the upgrade path.
+- **Why:** What only a fork adds is narrow next to what Zebra MX already grants: background automation on a hidden display, an always-on wake word, an IT-locked assistant, a continuous screen feed, and calling other apps' AppFunctions. A fork loses Play Integrity, Android Enterprise, Intune's normal compliance path and the Android Enterprise Recommended badge. It still needs a device maker to sign its images, and it needs an estimated 10–25 engineers.
+- **Evidence:** [Frontline Android agents need OEM deals, not a fork](spaces/dynamic-software-workflows/reports/2026-12-16-managed-android-fork-vs-agent-app.md); [research notes](spaces/dynamic-software-workflows/sources/2026-12-16-managed-android-fork-research-notes/)
+- **Revisit only if:** a device maker or customer funds a line without Google services, or pilots show buyers pay for background automation or the wake word while Google keeps its agent allowlists closed in Android 17 or 18.
