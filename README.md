@@ -12,12 +12,28 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | 2 | [Data protection against AI-based cyber attacks](spaces/ai-attack-data-protection/) | exploring | [2026-12-16 — Data distance, validated](spaces/ai-attack-data-protection/reports/2026-12-16-data-distance-domain-evaluation-validated.md) |
 | 3 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
 | 4 | [Interfaces for AI](spaces/ai-interfaces/) | exploring | [2026-12-16 — Beyond chat and screens, validated](spaces/ai-interfaces/reports/2026-12-16-beyond-chat-and-screens-domain-evaluation-validated.md) |
-| 5 | [Smart homes / IoT / physical AI](spaces/physical-ai-iot/) | exploring | [2026-12-16 — Smart home, validated](spaces/physical-ai-iot/reports/2026-12-16-smart-home-domain-evaluation-validated.md) |
-| 6 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-16 — Audio AI domain evaluation](spaces/audio-ai/reports/2026-12-16-audio-ai-domain-evaluation.md) |
+| 5 | [IoT + smart homes](spaces/iot-smart-homes/) | exploring | [2026-12-16 — Smart home, validated](spaces/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md) |
+| 6 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-15 — Existing problems and evidence](spaces/physical-ai/reports/2026-12-15-existing-problems-and-evidence.md) |
+| 7 | [Audio AI](spaces/audio-ai/) | exploring | [2026-12-16 — Audio AI domain evaluation](spaces/audio-ai/reports/2026-12-16-audio-ai-domain-evaluation.md) |
 
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
 
-These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Every space has a dated domain evaluation (draft) whose key claims were checked against primary sources on 2026-12-16. No customer validation or idea scoring has been completed yet.
+These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Domain evaluations are dated drafts with explicit evidence and limitations; no customer validation has been completed, and idea records remain unvetted.
+
+IoT + smart homes and Physical AI have separate desk-research domain assessments, primitive/architecture deep dives and competitive landscapes dated 2026-12-15. The competitive landscapes and living idea records explain how the deeper competition changes the earlier recommendations. Coverage is systematic and representative, with residual gaps documented. Their opportunities remain unvetted; customer demand, founder fit and unit economics are not validated. The original 2026-12-14 smart-home report is preserved in the IoT space as a historical draft.
+
+The upstream [2026-12-16 smart-home assessment](spaces/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md), authored under the former combined scope, is preserved in the IoT space alongside the separate analyses. The other software and Audio AI spaces also include the new 2026-12-16 assessments shown above.
+
+The newer problem reports draw on a [shared 100-source evidence corpus](research/README.md): 50 sources and 13 reported-problem groups per space. References include consulting/research guidance, named case accounts, forums, issue trackers and support/lifecycle notices. Resolved examples, vendor claims, source-access limits and independent-evidence limits are explicit; public problem evidence does not validate demand for a new product.
+
+### Boundary between the two physical-world spaces
+
+| Space | Organizing question | Examples |
+| --- | --- | --- |
+| [IoT + smart homes](spaces/iot-smart-homes/) | How do connected devices sense, communicate and operate reliably? | Home/building automation, energy control, leak monitoring, commissioning and device operations |
+| [Physical AI](spaces/physical-ai/) | How do learned systems perceive, plan and perform physical tasks? | Robot manipulation, autonomous inspection, robot evaluation, deployment and intervention workflows |
+
+Home robots belong in Physical AI. Sensor networks and home assistants belong in IoT + smart homes. Shared topics such as edge inference, telemetry and safety are assigned by the buyer's workflow and cross-linked; they are not separate evidence of two markets.
 
 ## Layout
 
@@ -36,6 +52,7 @@ templates/
   experiment.md                     hypothesis, method, thresholds and results
 FRAMEWORK.md                         shared evaluation method and primary references
 DECISIONS.md                         approved decisions with evidence and revisit triggers
+research/                            shared source registers and search provenance for cross-space studies
 ```
 
 ## Workflow

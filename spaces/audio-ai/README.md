@@ -22,7 +22,7 @@ The supplied ecosystem draft is organized into seven dated reports. Reports rema
 
 - **In:** Speech recognition and synthesis; realtime agents and translation; audio understanding and enhancement; music and sound generation; models, datasets and deployment; evaluation, rights, consent and authenticity.
 - **Out:** Building a general audio foundation model before identifying a buyer problem; market-share estimates without comparable evidence; selecting or scoring ideas before customer discovery.
-- **Overlaps with:** [Data protection against AI-based cyber attacks](../ai-attack-data-protection/) (voice deepfakes), [Interfaces for AI](../ai-interfaces/) (voice as interface), [Smart homes / IoT / physical AI](../physical-ai-iot/) (voice control)
+- **Overlaps with:** [Data protection against AI-based cyber attacks](../ai-attack-data-protection/) (voice deepfakes), [Interfaces for AI](../ai-interfaces/) (voice as interface), [IoT + smart homes](../iot-smart-homes/) (voice control and ambient sensing), [Physical AI](../physical-ai/) (speech interfaces for robots)
 
 ## Initial angles (unvetted)
 
