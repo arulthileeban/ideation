@@ -66,6 +66,8 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-17 — YC physical AI scan](reports/2026-12-17-yc-physical-ai-scan.md) (draft; competitor map of 167 physical AI companies in six YC batches, W25–F26 minus W26 and Spring 2026; overlap with our top 20 and 14 idea seeds; [YC notes](sources/2026-12-17-yc-physical-ai-notes/))
+- [2026-12-17 — Viability and cap ranking](reports/2026-12-17-viability-and-cap-ranking.md) (draft; desk ranking of ~43 candidates from the three 2026-12-16 reports by viability /10 × cap band; top 20 all M band, led by business loss-prevention sensing; [scoring worksheet](sources/2026-12-17-viability-and-cap-ranking-notes/scoring.md))
 - [2026-12-16 — Gadget idea sprint](reports/2026-12-16-gadget-idea-sprint.md) (draft; speculative seven-lens sprint, 218 ideas, 30 convergences, combined top 10 across both ideation reports; [sprint notes](sources/2026-12-16-gadget-idea-sprint-notes/))
 - [2026-12-16 — What the gadget scan missed](reports/2026-12-16-what-the-gadget-scan-missed.md) (draft; speculative consumer ideation across six lenses, 39 concepts ranked by opinion; [ideation notes](sources/2026-12-16-gadget-revival-ideation-notes/))
 - [2026-12-16 — Gadgets ahead of their time](reports/2026-12-16-gadgets-ahead-of-their-time.md) (draft; market scan of 76 gadget families from 1996–2026, which modern AI could revive, scored on an unvalidated rubric; [research notes](sources/2026-12-16-gadgets-ai-could-revive-research-notes/))

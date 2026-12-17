@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-16 — Gadget idea sprint](spaces/physical-ai/reports/2026-12-16-gadget-idea-sprint.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-17 — YC physical AI scan](spaces/physical-ai/reports/2026-12-17-yc-physical-ai-scan.md) |
 
 ### Archived
 
@@ -59,6 +59,7 @@ templates/
   idea-scorecard.md                 specific idea, evidence, confidence and next tests
   experiment.md                     hypothesis, method, thresholds and results
 FRAMEWORK.md                         shared evaluation method and primary references
+POTENTIAL-IDEAS.md                   running list of ideas the team thinks have real potential
 DECISIONS.md                         approved decisions with evidence and revisit triggers
 research/                            shared source registers and search provenance for cross-space studies
 ```
