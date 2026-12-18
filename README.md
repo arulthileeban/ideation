@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-17 — YC physical AI scan](spaces/physical-ai/reports/2026-12-17-yc-physical-ai-scan.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-18 — Financing information requirements](spaces/physical-ai/reports/finance/2026-12-18-financing-information-requirements.md) |
 
 ### Archived
 
@@ -49,6 +49,7 @@ spaces/<slug>/
   README.md                         living overview, current assessment, candidates, report links
   research-prompt.md                deep-research prompt for Claude on the web, when used
   reports/YYYY-MM-DD-<topic>.md     dated research, domain evaluations, interviews and experiments
+  reports/finance/                 grouped finance reports, when relevant
   ideas/<idea-slug>.md              living buyer/problem/product record and scorecard, when concrete
   sources/                         original material and source register, when needed
 archive/<slug>/                     archived spaces, same layout as spaces/
