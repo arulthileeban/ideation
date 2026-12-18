@@ -66,6 +66,10 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+Finance research is grouped in [reports/finance/](reports/finance/README.md).
+
+- [2026-12-18 — Financing information requirements](reports/finance/2026-12-18-financing-information-requirements.md) (draft; what customers, producers, integrators and RaaS operators provide for credit review, funding and ongoing reporting; published requests versus suggested data packages)
+- [2026-12-18 — Robotics financing value chain](reports/finance/2026-12-18-robotics-financing-value-chain.md) (draft; producer-to-customer funding, established financiers and challengers, RaaS risk allocation, YC's “Wall Street for the Physical Buildout” and unvetted opportunity/discovery routes; [research notes](sources/2026-12-18-robotics-financing-notes/))
 - [2026-12-17 — YC physical AI scan](reports/2026-12-17-yc-physical-ai-scan.md) (draft; competitor map of 167 physical AI companies in six YC batches, W25–F26 minus W26 and Spring 2026; overlap with our top 20 and 14 idea seeds; [YC notes](sources/2026-12-17-yc-physical-ai-notes/))
 - [2026-12-17 — Viability and cap ranking](reports/2026-12-17-viability-and-cap-ranking.md) (draft; desk ranking of ~43 candidates from the three 2026-12-16 reports by viability /10 × cap band; top 20 all M band, led by business loss-prevention sensing; [scoring worksheet](sources/2026-12-17-viability-and-cap-ranking-notes/scoring.md))
 - [2026-12-16 — Gadget idea sprint](reports/2026-12-16-gadget-idea-sprint.md) (draft; speculative seven-lens sprint, 218 ideas, 30 convergences, combined top 10 across both ideation reports; [sprint notes](sources/2026-12-16-gadget-idea-sprint-notes/))
