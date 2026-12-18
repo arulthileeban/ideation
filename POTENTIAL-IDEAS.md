@@ -7,6 +7,7 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
 | # | Idea | Space | Added | Idea record |
 |---|---|---|---|---|
 | 1 | [Loss evidence layer for commercial insurers](#1-loss-evidence-layer-for-commercial-insurers) | [Physical AI](spaces/physical-ai/) | 2026-12-17 | Not yet |
+| 2 | [Counter verdict for any product](#2-counter-verdict-for-any-product) | [Physical AI](spaces/physical-ai/) | 2026-12-18 | Not yet |
 
 ## 1. Loss evidence layer for commercial insurers
 
@@ -36,3 +37,32 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
 - **Next test (proposed):**
   - Five calls with commercial loss-control or claims managers at insurers and claims firms: which peril's evidence would they pay for, and how do they pay for loss prevention today.
   - A sized deep dive on the payers, what they already buy, and non-YC competitors.
+
+## 2. Counter verdict for any product
+
+- **Added:** 2026-12-18
+- **Space:** [Physical AI](spaces/physical-ai/)
+- **Pitch:** A counter station (camera, scale, maybe a microphone for tap tests) and models that give a fast, recorded verdict on any item changing hands: is it what it claims to be, what condition is it in, what has happened to it, and what is it worth. The same job appears at many counters:
+  - pawn and consignment shops;
+  - retail returns desks;
+  - trade-ins;
+  - rental check-in;
+  - warranty and insurance claims;
+  - marketplace authentication;
+  - refurbishers grading e-waste.
+- **Buyer (hypothesis):** [B] whoever loses money on a wrong call at the counter. Pawn and consignment shops are the first wedge to test, because they see many categories and set a payout on every verdict (opinion).
+- **Why it has potential:**
+  - All three models (Claude, Gemini, GPT) reached this job independently in the cross-model round, though the prompt partly named pawnshops (X6 in the [cross-model idea round](spaces/physical-ai/reports/2026-12-18-cross-model-idea-round.md)).
+  - Earlier narrow versions scored small because each covered one niche: Legit Loupe for resellers and Old Guy at the Counter for hardware stores ([viability and cap ranking](spaces/physical-ai/reports/2026-12-17-viability-and-cap-ranking.md)). The general job spans many counters (opinion, not sized).
+  - It pairs with the strongest cross-model signal, the custody record (X1): the record is the "before" snapshot and the verdict is the "after". Together they make a condition record that follows an item from sale to return, resale, pawn and insurance claim, which also links to idea 1.
+- **Main risks:**
+  - "Any product" needs category-specific ground truth, so starting with every category at once is likely to fail.
+  - Category specialists already exist, for example in luxury authentication, phone trade-in kiosks, car-damage claims and returns processing (from memory, unverified).
+  - Liability for wrong verdicts, and stolen goods at pawn counters.
+- **Unknowns:**
+  - Which counter loses the most money to wrong calls.
+  - Whether shops pay per verdict, by subscription, or only with a guarantee.
+  - Volumes and market size (not estimated).
+- **Next test (proposed):**
+  - Desk research on who pays at each counter, the existing specialists, and pawn, returns and trade-in volumes (started 2026-12-18).
+  - Five calls with pawn and consignment shop owners about their last costly wrong call.
