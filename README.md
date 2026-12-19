@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-19 — Sovereign drone gaps](spaces/physical-ai/reports/2026-12-19-sovereign-drone-gaps.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-19 — Product Hunt physical AI scan](spaces/physical-ai/reports/2026-12-19-product-hunt-physical-ai-scan.md) |
 
 ### Archived
 
