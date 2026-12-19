@@ -66,6 +66,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
+- [2026-12-19 — Sovereign drone gaps](reports/2026-12-19-sovereign-drone-gaps.md) (draft; imported desk research on allied drone supply-chain dependencies; nine entry gaps for a small entrant ranked by opinion, led by civil counter-UAS, thermal modules and China-free cells; many claims single-source or unlinked; [original document](sources/2026-12-19-sovereign-drone-gaps-notes/original-report.md))
 - [2026-12-18 — Counter verdict market scan](reports/2026-12-18-counter-verdict-market-scan.md) (draft; market scan for potential idea 2 across pawn, consignment, returns, trade-in, refurbishment, rental, authentication and claims counters; photo pricing is taken, a measured and guaranteed handover verdict is open; [research notes](sources/2026-12-18-counter-verdict-research-notes/))
 - [2026-12-18 — Cross-model idea round](reports/2026-12-18-cross-model-idea-round.md) (draft; speculative; same seven lenses run through Gemini and GPT and compared with Claude, 1,119 raw ideas, 25 cross-model convergences, 25-item watchlist; Gemini and GPT outputs in the [round notes](sources/2026-12-18-no-evidence-idea-round-notes/))
 - [2026-12-18 — No-evidence idea round](reports/2026-12-18-no-evidence-idea-round.md) (draft; speculative; seven provocation lenses, 447 raw ideas, 19 convergences, top 15 picked by a light unsummed filter; [round notes](sources/2026-12-18-no-evidence-idea-round-notes/))
