@@ -64,5 +64,5 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
   - Whether shops pay per verdict, by subscription, or only with a guarantee.
   - Volumes and market size (not estimated).
 - **Next test (proposed):**
-  - Desk research on who pays at each counter, the existing specialists, and pawn, returns and trade-in volumes (started 2026-12-18).
+  - Desk research on who pays at each counter, the existing specialists, and pawn, returns and trade-in volumes (done 2026-12-18: [counter verdict market scan](spaces/physical-ai/reports/2026-12-18-counter-verdict-market-scan.md)).
   - Five calls with pawn and consignment shop owners about their last costly wrong call.
