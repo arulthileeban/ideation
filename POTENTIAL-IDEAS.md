@@ -15,12 +15,20 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
 - **Added:** 2026-12-17
 - **Space:** [Physical AI](spaces/physical-ai/)
 - **Pitch:** One system that turns cheap sensors and the cameras a commercial site already has into the loss record insurers and claims firms need. Each module covers one peril:
-  - drying logs for water damage;
+  - water, the proposed opening peril (see below): cause and onset verdicts, subrogation evidence, a responded-in-time record and drying logs;
   - spill-notice logs for slip-and-fall claims;
   - battery-charging guards for fire;
   - walk-in cooler failure warnings for spoilage;
   - dock condition records for freight claims.
-- **Buyer (hypothesis):** [B] commercial property and casualty insurers, managing general agents and claims firms, who pay for the system. Insured sites (restorers, grocers, restaurants, shippers) are where it is installed.
+- **Buyer (hypothesis):** [B] commercial property and casualty insurers, managing general agents and claims firms, who pay for the system. Insured sites (restorers, grocers, restaurants, shippers, apartment buildings, condos, construction sites) are where it is installed. For water, the first buyers to test are claims managers and programme MGAs that insure apartment buildings or builders' risk (opinion).
+- **Opening peril: water (added 2026-12-20, from the [water-loss expansion report](spaces/physical-ai/reports/2026-12-20-water-loss-expansion.md)):**
+  - **The gap is the cause and onset verdict, not prevention.** Whether a leak was sudden or gradual seepage is the most disputed question in non-flood water claims. Water reportedly has the highest homeowners denial rate, about 10%, and experts call dating a leak "extremely difficult" once repairs start (report L12, L13). No one was found selling a signed, time-stamped record of cause and onset.
+  - **Product:** a signed record of cause, onset, severity, mitigation and whether the evidence is complete, sold per claim. It reads the insured's existing sensor feeds (for example SmartRent, Kairos, Brickeye) where they exist, and a sensing-only box where they do not. Automatic shutoff, hubs and commissioning stay out of scope under D-002 (report §4).
+  - **Revenue added to the verdict:**
+    - subrogation evidence: the failed part, its serial number and the failure time, which carriers often lack (report L27–L29);
+    - a responded-in-time record for device-conditioned cover. Insight Risk already halves a US$250k builders'-risk water deductible when alerts are answered in time (report L25).
+  - **Why the payer cares more each year:** deductibles are moving water losses onto owners, so where and when a leak started decides who pays. Examples: multifamily deductibles up to US$150k (Fannie Mae), builders' risk US$150k–2M, and condo master deductibles of US$25k–50k, often charged to the unit where the leak started (report L05, L07, L08).
+  - **Size:** about US$0.5–1.25B a year in the US for water alone (report L30; estimate, low confidence).
 - **Why it has potential:**
   - Five of our top 20 produce evidence of a loss for the same kind of payer: Damp Log (#1), Equipment Ears (#2), Slip Log (#3), Dock Witness (#5) and Charge Guard (#19) ([viability and cap ranking](spaces/physical-ai/reports/2026-12-17-viability-and-cap-ranking.md)). As separate gadgets each was estimated at $100M–1B a year (estimate). One buyer paying for several modules could reach a bigger market (opinion, not sized).
   - YC companies Synara and Verdun already sell AI-plus-human monitoring of existing cameras with loss guarantees of $20–25K. That shows the guarantee model sells ([YC scan](spaces/physical-ai/reports/2026-12-17-yc-physical-ai-scan.md), Y70, Y71).
@@ -29,15 +37,20 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
 - **Main risks:**
   - Insurer sales cycles are slow, and insurers have treated devices as perks rather than paying for them (ranking report).
   - Each peril already has single-product vendors, for example SeeChange, icetana and Dragonfruit for spills (ranking report, V14).
-  - Evidence cuts both ways: a spill log can prove the store knew about the hazard.
-  - A first peril is needed to get in; the bundle cannot be the opening offer.
+  - Evidence cuts both ways: a spill log can prove the store knew about the hazard, and a 30-day trickle in a flow log proves gradual seepage against the insured. The carrier still decides coverage, so a third-party verdict is advisory evidence only (water report L13).
+  - A first peril is needed to get in; the bundle cannot be the opening offer. Water is the proposed first peril (2026-12-20).
+  - Crawford's Escape of Water has run the water loop for carriers since 2019, with people validating alerts. It is the nearest rival and possibly a channel. LeakBot's Claims Mitigation Report covers the mains side (water report L35, L36).
+  - Restorer tools are closed to sensor-based drying logs: Encircle markets against them and Verisk's ecosystem lists no leak sensors. Damp Log needs a carrier that accepts remote drying logs before it can sell (water report L37, L39).
 - **Unknowns:**
   - Whether the insurer or the insured site pays.
   - Whether evidence changes claim outcomes or premiums enough to fund the product.
-  - Market size (not estimated).
+  - Whether carriers will accept a third-party onset record as evidence, or use it only as input for their own adjusters.
+  - Whether operators will share sensor logs that can also prove gradual seepage against them.
+  - What share of water denials and disputes comes from gradual-seepage exclusions (no figure found).
+  - Market size: water only, about US$0.5–1.25B a year in the US (estimate); other perils not estimated.
 - **Next test (proposed):**
-  - Five calls with commercial loss-control or claims managers at insurers and claims firms: which peril's evidence would they pay for, and how do they pay for loss prevention today.
-  - A sized deep dive on the payers, what they already buy, and non-YC competitors.
+  - Five calls with claims managers and programme MGAs that insure apartment buildings or builders' risk, plus two with subrogation counsel: would they pay per claim for an onset and cause record built from the insured's existing sensors? This narrows the original five loss-control calls to water (2026-12-20).
+  - A sized deep dive on the payers, what they already buy, and non-YC competitors (done for water 2026-12-20: [water-loss expansion report](spaces/physical-ai/reports/2026-12-20-water-loss-expansion.md); other perils still open).
 
 ## 2. Counter verdict for any product
 

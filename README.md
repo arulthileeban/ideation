@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-20 — Decision-model hunt (rounds 1–3)](spaces/physical-ai/reports/2026-12-20-decision-hunt.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-20 — Water and leak loss: expansion](spaces/physical-ai/reports/2026-12-20-water-loss-expansion.md) |
 
 ### Archived
 
