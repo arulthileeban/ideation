@@ -8,8 +8,8 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
-| 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-16 — Post-AI appsec, validated](spaces/ai-appsec/reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-19 — Vet: air-gapped OT alert triage](spaces/physical-ai/reports/2026-12-19-vet-air-gapped-ot-triage.md) |
+| 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: SBOM and VEX triage](spaces/ai-appsec/reports/2026-12-20-vet-sbom-vex-triage.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-20 — Gemini Kev opportunities](spaces/physical-ai/reports/2026-12-20-gemini-kev-opportunities.md) |
 
 ### Archived
 

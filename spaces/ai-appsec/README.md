@@ -38,5 +38,6 @@
 
 ## Reports
 
+- [2026-12-20 — Vet: SBOM and VEX triage on a local decision model](reports/2026-12-20-vet-sbom-vex-triage.md) (idea vetting, draft; Gemini pick 6 from the [physical-ai Kev opportunities scan](../physical-ai/reports/2026-12-20-gemini-kev-opportunities.md); does not survive: call graphs and shipped AI agents such as Red Hat Exploit Intelligence already make the call, and text inputs leave out the code that decides it; [notes](sources/2026-12-20-vet-sbom-vex-triage-notes/notes.md))
 - [2026-12-16 — Post-AI application security, validated: move fix work off app teams, shrink exposure, and make access control structural](reports/2026-12-16-post-ai-appsec-domain-evaluation-validated.md) (domain evaluation, draft; validates and supersedes the report below)
 - [2026-12-16 — After AI offense: application security's bottleneck moves from finding bugs to fixing and removing them](reports/2026-12-16-post-ai-appsec-domain-evaluation.md) (domain evaluation, draft; from [research-prompt.md](research-prompt.md))
