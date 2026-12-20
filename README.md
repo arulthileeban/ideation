@@ -60,6 +60,7 @@ templates/
   experiment.md                     hypothesis, method, thresholds and results
 FRAMEWORK.md                         shared evaluation method and primary references
 POTENTIAL-IDEAS.md                   running list of ideas the team thinks have real potential
+DISCARDED-IDEAS.md                   catalogue of every idea considered and set aside, with stage and reason
 DECISIONS.md                         approved decisions with evidence and revisit triggers
 research/                            shared source registers and search provenance for cross-space studies
 ```
