@@ -15,6 +15,19 @@ Binding record of calls on spaces and ideas. Newest first. A Rejected or Parked 
 
 ## Log
 
+### D-004 — Park the consumer product-safety incident register (2026-12-20)
+- **Status:** Parked
+- **Decision:** Record the consumer product-safety incident register as found but parked. This is the only survivor of the three-round decision-model hunt. It would score own-site reviews and retailer-forwarded incident notices for US durable-goods brands of about US$50M–1B, and keep a reviewed register against the CPSA §15(b) clocks. Do not add it to POTENTIAL-IDEAS, and do not widen scope for it.
+- **Why:**
+  - It is text-only, so it sits outside Physical AI as defined in D-003.
+  - The red team estimates a US ceiling of US$6M–24M a year, and CPSC plans for about 600 firms filing Section 15(b) reports a year.
+  - It is squeezed from both ends: Axion at large brands, and US$49–999-a-month register apps in cosmetics and supplements.
+- **Evidence:** [Decision-model hunt](spaces/physical-ai/reports/2026-12-20-decision-hunt.md); [vetting](spaces/physical-ai/reports/2026-12-20-vet-product-safety-incident-gate.md); [red team](spaces/physical-ai/reports/2026-12-20-redteam-product-safety-incident-gate.md)
+- **Revisit only if:** a paid back-test passes. The test is five brands in that segment at US$5,000 each, on 12 months of own-site reviews and retailer-forwarded incidents. It passes if all three hold:
+  - at least 2 of the 5 pay;
+  - counsel at both paying brands approves a dated register;
+  - each back-test surfaces at least one item the safety team says it should have reviewed and did not.
+
 ### D-003 — Widen Physical AI to AI-interpreted sensing gadgets (2026-12-16)
 - **Status:** Accepted
 - **Decision:** Physical AI now includes gadgets and retrofits that perceive and interpret the physical world for a consumer or business buyer, even if they never act physically. Connectivity, hubs, commissioning and home/building automation stay with the archived IoT + smart homes space, which remains parked under D-002.
