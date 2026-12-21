@@ -26,6 +26,10 @@ For **[user/buyer]**, **[recurring problem]** causes **[cost]** during **[workfl
 
 <The most important uncertainty or condition that could rule out the idea.>
 
+## Assumption map
+
+<Link the canonical living register, or maintain it here using the repository's `templates/assumption-map.md`. Name the critical assumption IDs for this offer; keep evidence strength separate from whether the evidence supports the claim.>
+
 ## Next test
 
 <What to test next and why; link to the experiment or latest result.>

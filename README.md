@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-20 — Water and leak loss: expansion](spaces/physical-ai/reports/2026-12-20-water-loss-expansion.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-21 — Robotics assumption-map review and test plan](spaces/physical-ai/reports/2026-12-21-robotics-assumption-map-review.md) |
 
 ### Archived
 
@@ -50,6 +50,7 @@ spaces/<slug>/
   research-prompt.md                deep-research prompt for Claude on the web, when used
   reports/YYYY-MM-DD-<topic>.md     dated research, domain evaluations, interviews and experiments
   ideas/<idea-slug>.md              living buyer/problem/product record and scorecard, when concrete
+  assumptions/<topic>.md            optional living assumption map, evidence and test links
   sources/                         original material and source register, when needed
 archive/<slug>/                     archived spaces, same layout as spaces/
 templates/
@@ -58,6 +59,7 @@ templates/
   domain-evaluation.md              domain potential, entry challenges, founder fit, opportunities
   idea-scorecard.md                 specific idea, evidence, confidence and next tests
   experiment.md                     hypothesis, method, thresholds and results
+  assumption-map.md                 current claims, importance, evidence, conclusions and history
 FRAMEWORK.md                         shared evaluation method and primary references
 POTENTIAL-IDEAS.md                   running list of ideas the team thinks have real potential
 DISCARDED-IDEAS.md                   catalogue of every idea considered and set aside, with stage and reason
