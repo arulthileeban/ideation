@@ -1,0 +1,124 @@
+for evaluating:  robot assessment readiness + financing + deployment services + operational maintenance + supply chain startup ideas, i want to make a Assumption Mapping map. what are assumptions that i can test and/or need right for initial assumption mapping map. maybe there might be three maps (one for assessment readiness/maintenance, financing and supply chain)
+I created three assumption maps with 30 startup hypotheses, 24 priority experiments and 9 evidence-backed industry observations.
+
+Robotics_Assumption_Maps.html
+ — Editable maps. Add assumptions, record evidence, change priorities and download your updated copy.
+Robotics_Assumption_Maps.pdf
+ — Printable maps, interview questions, experiments and decision criteria.
+1. How to structure your assumption maps
+I used the Strategyzer framework, prioritizing assumptions by importance and available evidence. 
+
+Stronger evidence	Little or no evidence
+High importance	Verify with target customers	Test immediately
+Low importance	Keep for context	Defer until later
+The top-right quadrant should drive your customer discovery.
+
+2. The most important assumptions to test
+Map A — Readiness, deployment and maintenance
+Assumption	How to test
+Integrators absorb preventable installation costs.	Review 10 previous deployments and associated expenses.
+Site problems can be detected remotely before installation.	Blindly review historical site surveys against actual failures.
+Customers will pay for independent readiness assessments.	Offer a $1,000 manual assessment to 10 qualified companies.
+Resolving deployment bottlenecks advances production dates.	Reconstruct five delayed deployments and their dependencies.
+Existing maintenance contracts leave meaningful gaps.	Review 20 maintenance work orders and vendor agreements.
+Operators will purchase recurring third-party maintenance.	Sell a 30-day maintenance pilot and request renewal.
+Map B — Financing and valuation
+Assumption	How to test
+Financing delays result from information that you can provide.	Review 10 delayed funding or payment milestones.
+Lenders accept third-party verification.	Present sample documentation to three funding partners.
+Uncertain robot resale value restricts financing.	Interview five equipment credit managers about recent decisions.
+Reliable residual values can be established.	Obtain independent dealer bids for five comparable robots.
+Better valuation changes financing terms.	Replay historical underwriting decisions with additional evidence.
+Financing economics survive defaults and depreciation.	Stress-test representative transactions with zero resale proceeds.
+Map C — Supply chain
+Assumption	How to test
+Component shortages materially delay robot production.	Review 15 delayed purchase orders across five companies.
+You can source identical approved components faster.	Compete against procurement teams on five live requests.
+Alternative components can be qualified without redesign.	Replay five historical substitution requests.
+Qualification costs don't eliminate sourcing savings.	Include engineering, testing and approval time in comparisons.
+Manufacturers can recover money from obsolete inventory.	Review 10 engineering changes and associated purchase commitments.
+Customers will pay for sourcing or inventory recovery.	Offer a fixed-fee manual service to five qualified buyers.
+3. What I would test first
+Priority	Opportunity	Biggest potential dealbreaker
+1	Site readiness assessment	The integrator passes all additional costs to the customer.
+2	Supply chain sourcing and inventory recovery	Engineering approval or existing procurement processes eliminate your advantage.
+3	Financing and valuation	Borrower creditworthiness determines the decision regardless of robot valuation.
+I'd start by interviewing systems integrators, because a single company can potentially provide evidence across all three maps.
+
+Ask for their last delayed installation, delayed customer payment, unexpected maintenance incident and delayed component order. Reconstruct what happened, who paid, and what could have changed the outcome.
+
+The most important shared assumption is that you can capture enough of the economic value you create to sustain a profitable business.
+
+The experiment thresholds are proposed starting criteria, not validated industry benchmarks. I assumed a U.S.-focused startup beginning with manual services before investing in software, inventory or lending capital.
+
+I verified the PDF and tested the editable map's underlying logic. Browser restrictions prevented a full visual test of the HTML version.
+
+
+Robotics_Assumption_Maps.html
+
+Robotics_Assumption_Maps.pdf
+is this how assumption mapping works? images show quadrant and is how to test helps move stuff between quadrants?
+Yes. Assumption mapping is a prioritization framework for deciding what to validate next. Testing is what generates the evidence that allows you to move assumptions between quadrants.
+
+The version I created combines two Strategyzer frameworks — Assumption Mapping and Test Cards. 
+
+1. How the quadrants work
+Have evidence	Little or no evidence
+High importance	🟢 Supported assumptions	🔴 Test immediately
+Low importance	⚪ Monitor	🟡 Test later
+Y-axis — Importance. If this assumption is wrong, does the business fail?
+X-axis — Evidence. How much credible evidence do you have?
+Initially, most of your startup assumptions should probably be in the top-right quadrant.
+
+2. How assumptions move
+Let's take your robotics readiness startup.
+
+Assumption: Integrators will pay $1,000 for a pre-installation readiness assessment.
+
+Initially, this belongs in the top-right quadrant.
+
+Experiment	Result	Movement
+Interview 10 integrators	Eight acknowledge deployment delays	Remains top-right
+Review historical invoices	Five demonstrate expensive return visits	Some supporting evidence, but payment remains unproven
+Offer a $1,000 assessment	Three purchase it	Moves toward top-left
+Deliver assessments	Two customers purchase again	Stronger top-left position
+Alternatively, nobody purchases	Evidence against the assumption	Reject or reformulate it
+These are hypothetical results.
+
+Completing an experiment doesn't automatically validate an assumption. The result determines what happens next.
+
+3. What happens when an assumption fails?
+Identify critical assumption
+Design experiment
+Collect evidence
+What did you learn?
+Move toward evidence
+Design a stronger test
+Reject or revise assumption
+Reconsider business model
+Test next critical assumption
+Supported
+Inconclusive
+Contradicted
+Vertical movement happens when you learn that an assumption is more or less important to your business model than previously believed.
+
+4. How I would improve your current maps
+The existing maps use the correct basic framework, but I would refine them in three ways.
+
+Continuous positioning. Allow assumptions to move gradually across both axes instead of having only four fixed positions.
+Separate evidence strength from validation. Strong evidence can disprove an assumption.
+Separate experiment tracking. Maintain a history of experiments, results, evidence and decisions for each assumption.
+The current HTML lets you change importance and evidence status by clicking a card. It automatically moves the card between quadrants.
+
+5. Your actual objective
+For each of your three startup ideas, I would initially identify assumptions across four categories.
+
+Category	Fundamental question
+Desirability	Do customers actually want this?
+Feasibility	Can we deliver this successfully?
+Viability	Can we make money delivering it?
+Adaptability	Can this business survive competition and market changes?
+Then run experiments against the most critical, least supported assumptions across all three businesses.
+
+Your goal is to eliminate bad startup ideas as cheaply and quickly as possible while accumulating evidence for the promising ones.
+

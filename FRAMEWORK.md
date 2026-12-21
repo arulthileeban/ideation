@@ -1,6 +1,6 @@
 # Startup domain and idea evaluation
 
-- **Updated:** 2026-12-14
+- **Updated:** 2026-12-21
 - **Purpose:** Decide what to investigate next, then gather evidence before committing to a business.
 - **Basis:** Adapted from the practitioner methods linked in Evidence. The stages, rubric and file conventions are our synthesis, not a validated formula for predicting startup success.
 
@@ -73,6 +73,20 @@ Use the individual assessments to identify one critical risk and the next useful
 
 ## 4. Test the riskiest assumptions
 
+For a specific offer with several uncertainties, use the [assumption-map template](templates/assumption-map.md). Keep the current register on the idea page or in `spaces/<domain>/assumptions/<topic>.md`, linked from that page. This living register is the canonical map; dated reports preserve snapshots and explain changes. A market scan need not create a map before it identifies a concrete offer.
+
+Give each assumption a stable ID and one falsifiable claim about a defined offer, payer and workflow. Separate different purchases even when one buyer could buy them together. State what fails if the claim is false, and distinguish prerequisites from later expansion assumptions. Never reuse an ID for an unrelated claim; retain the old wording when revising it.
+
+Record importance, evidence strength and conclusion separately:
+
+| Field | Values / interpretation |
+| --- | --- |
+| Importance | `critical`: failure ends or changes this offer; `important`: affects its performance or economics; `later`: not needed for the next decision |
+| Evidence strength | `none`; `indirect`: context or proxy; `direct-limited`: relevant records or behavior in a limited sample; `direct-repeated`: relevant evidence repeated across independent cases. Explain the sample and limits for this claim. |
+| Conclusion | `untested`, `supported`, `contradicted` or `inconclusive`, bounded to the stated segment and test |
+
+A quadrant view places critical, weakly evidenced claims first. Strong contrary evidence also moves a claim toward the evidence side; it does not make the claim true. Published vendor examples remain context unless they directly address the claim. Payment for one service does not validate another, and evidence of a problem does not establish demand. Do not add these fields into a total score.
+
 Use the [experiment template](templates/experiment.md). Choose a consequential uncertainty for which evidence is weak. State the hypothesis, method, target participant/cohort, support and contradiction thresholds, time/cost limit, and interpretation before observing results.
 
 Define the measurement, denominator and observation period. Explain recruitment and sample limitations when relevant; record changes to the design and their timing. Use `not run` until execution, then `supported`, `contradicted` or `inconclusive` for the outcome.
@@ -80,6 +94,8 @@ Define the measurement, denominator and observation period. Explain recruitment 
 Test customer demand, the ability to deliver, and whether economics can work as relevant. Interviews, workflow observations, manual services, prototypes and paid trials answer different questions. Choose the smallest suitable test; numerical thresholds are specific to the hypothesis, not universal startup rules.
 
 Record observations and evidence links with dates, including deviations and limitations. Passing one test does not validate the whole business. Link results to the idea page and update the assessment without rewriting historical reports.
+
+Link each test to its assumption IDs and record the owner, current alternative, access to the required evidence, primary measure and predeclared exclusions. Report raw counts as well as rates. A selected failure sample can test diagnosis but cannot establish prevalence. After a test, append the evidence and before/after conclusion to the register's update history; a dated report records what changed, its limits and the next decision.
 
 ## 5. Compare and decide
 
@@ -103,6 +119,7 @@ Research stages describe the work and evidence, not automatic approvals. Portfol
 | `spaces/<domain>/README.md` | Thesis, scope, current assessment, candidates, report links and next research | Living overview |
 | `spaces/<domain>/reports/YYYY-MM-DD-<topic>.md` | Research, domain assessments, interviews, idea reviews and experiments | Dated snapshots; new findings get a new report |
 | `spaces/<domain>/ideas/<idea-slug>.md` | Specific buyer/problem/product, current scorecard, hypotheses and test links | Living idea record; create when concrete |
+| `spaces/<domain>/assumptions/<topic>.md` | Optional current assumption register for one or related offers; linked from idea pages | Living map with stable IDs, evidence and update history |
 | `spaces/<domain>/sources/` | Originals, provenance and source register when needed | Preserve imported originals; add new sources |
 | `templates/` | Reusable space, report, domain, idea and experiment formats | Shared process |
 | [DECISIONS.md](DECISIONS.md) | Approved portfolio decisions | Append approved decisions |
@@ -113,7 +130,7 @@ Templates contain fields to fill in; this framework holds the instructions and s
 
 ## Evidence: methods consulted
 
-All links checked **2026-12-14**. These are practitioner methods, not empirical guarantees. Descriptions are brief paraphrases; our templates adapt the concepts to this repository.
+Sources were checked on the dates listed below. These are practitioner methods, not empirical guarantees. Descriptions are brief paraphrases; our templates adapt the concepts to this repository.
 
 | Source | Relevant method | Date / access limit |
 | --- | --- | --- |
@@ -122,5 +139,8 @@ All links checked **2026-12-14**. These are practitioner methods, not empirical 
 | [YC: How to Talk to Users](https://www.youtube.com/watch?v=MT4Ig2uqjTc) | Ask about concrete past problems and attempted solutions rather than hypothetical interest. | Published 2019-07-25; official video description/chapters consulted 2026-12-14 |
 | [Strategyzer: Start with critical hypotheses](https://www.strategyzer.com/library/how-to-test-your-idea-start-with-the-most-critical-hypotheses) | Identify assumptions about desirability, feasibility and viability; connect tests and results to them. | Published 2017-05-02; read 2026-12-14 |
 | [Strategyzer: Experiment Library](https://www.strategyzer.com/library/experiment-library) | Choose experiments by uncertainty, cost, duration and evidence required. | Publication date not shown; official overview read 2026-12-14 |
+| [Strategyzer: How assumptions mapping can focus your teams on running experiments that matter](https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter) | Prioritize assumptions by importance and evidence, then select experiments. | Published 2020-08-04; official article read 2026-12-21 |
+| [Strategyzer: Validate your ideas with the Test Card](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card) | State a hypothesis, test, measure and success threshold before running the experiment. | Published 2015-03-05; official article read 2026-12-21 |
+| [Strategyzer: Capture customer insights and actions with the Learning Card](https://www.strategyzer.com/library/capture-customer-insights-and-actions-with-the-learning-card) | Record observations, learning and resulting actions after a test. | Published 2015-03-09; official article read 2026-12-21 |
 | [Sequoia: Writing a Business Plan](https://sequoiacap.com/article/writing-a-business-plan) | Cover problem, solution, timing, market, alternatives, business model and team. | Publication date not shown; official guide read 2026-12-14; a pitching checklist, not proof of demand |
 | [NFX: The 4 Signs of Founder-Market Fit](https://www.nfx.com/post/4-signs-founder-market-fit) | Consider founder motivation, story, personality and experience alongside the market. | James Currier, February 2020; read 2026-12-14 |

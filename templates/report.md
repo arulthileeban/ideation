@@ -24,4 +24,14 @@ _What this report set out to answer._
 
 _What changes, and what should we investigate next?_
 
+## Assumptions changed (when relevant)
+
+_For reports evaluating an offer or experiment, link the living assumption register and preserve this dated snapshot. Omit for a scan that does not assess named assumptions._
+
+- **Living register / snapshot date:** <link> / YYYY-MM-DD
+
+| Assumption ID / offer | Before: evidence strength / conclusion | New evidence / limitations | After: evidence strength / conclusion | Next test / decision |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## Open questions
