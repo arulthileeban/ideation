@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-21 — Robotics assumption-map review and test plan](spaces/physical-ai/reports/2026-12-21-robotics-assumption-map-review.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-21 — Robotics data primer](spaces/physical-ai/reports/robotics-data/2026-12-21-robotics-data-primer.md) |
 
 ### Archived
 
@@ -26,6 +26,8 @@ Archived 2026-12-16 ([D-002](DECISIONS.md)). Folders moved to `archive/` unchang
 Status values: `not started` → `exploring` → `shortlisted` | `parked` | `rejected`.
 
 These are portfolio statuses. Research stages such as problem discovery, testing and pilot are recorded separately. Domain evaluations are dated drafts with explicit evidence and limitations; no customer validation has been completed, and idea records remain unvetted.
+
+The [robotics data folder](spaces/physical-ai/reports/robotics-data/README.md) groups a primer and a [living assumption map](spaces/physical-ai/assumptions/robotics-data.md) for quality assurance, labeling and targeted collection. Published context and reported synthetic results are separated from customer evidence; test planning is deferred. The [robotics services map](spaces/physical-ai/assumptions/robotics-services.md) separately covers readiness, financing and parts.
 
 IoT + smart homes and Physical AI have separate desk-research domain assessments, primitive/architecture deep dives and competitive landscapes dated 2026-12-15. The competitive landscapes and living idea records explain how the deeper competition changes the earlier recommendations. Coverage is systematic and representative, with residual gaps documented. Their opportunities remain unvetted; customer demand, founder fit and unit economics are not validated. The original 2026-12-14 smart-home report is preserved in the IoT space as a historical draft.
 

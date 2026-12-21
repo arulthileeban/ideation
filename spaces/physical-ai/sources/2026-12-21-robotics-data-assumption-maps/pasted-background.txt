@@ -1,0 +1,66 @@
+I would treat robotics data as three separate startup hypotheses, even if they eventually become one company.
+1. Data collection — acquiring robot demonstrations that customers cannot obtain sufficiently themselves.
+2. Data labeling — converting raw recordings into usable training and evaluation data.
+3. Data quality assurance — identifying defective, incomplete, misleading or unusable data before training.
+I've created three assumption maps, 30 hypotheses, 24 priority experiments and nine published industry observations.
+Files
+- Robotics_Data_Assumption_Maps.html — Interactive maps with editable assumptions, experiment cards, evidence tracking and decision history.
+- Robotics_Data_Assumption_Maps.pdf — Eight-page printable version with maps, experiments and decision criteria.
+- robotics_data_tests.py — Three reproducible synthetic experiments.
+1. Most important assumptions to test
+Assumption	Data collection	Labeling	Quality assurance
+Problem	Teams lack specific demonstrations	Existing labels require expensive corrections	Existing checks miss consequential defects
+Urgency	Missing data delays training	Labeling delays experimentation	Defects cause rework or wasted training
+Outsourcing	Customers trust external collectors	External reviewers understand the task	Customers permit independent inspection
+Technical feasibility	We can reproduce required conditions	Reviewers consistently produce accurate labels	We detect issues existing tools miss
+Willingness to pay	Customers fund targeted collection	Customers pay per labeled batch	Customers pay for independent audits
+Economics	Accepted data covers collection costs	Review and correction costs remain manageable	Inspection can be standardized
+Repeatability	New training runs require more data	New batches require labeling	Every delivery requires verification
+These belong primarily in the high importance, low evidence quadrant until you obtain direct evidence.
+2. Hypothesis-based testing frameworks
+I've applied all six approaches in the documents.
+Framework	Collection	Labeling	Quality assurance
+Riskiest Assumption Test	Identify missing scenarios	Establish unmet labeling needs	Find previously missed defects
+Behavioral interviews	Examine last collection request	Examine last manual correction	Examine last rejected batch
+XYZ hypothesis	Measure paid collection commitments	Measure paid labeling commitments	Measure paid audit commitments
+Concierge MVP	Manually coordinate collection	Manually label a batch	Manually audit a batch
+Controlled experiment	Targeted vs. generic demonstrations	Assisted vs. existing labeling	Existing vs. additional checks
+Unit economics	Cost per accepted hour	Cost per correct label	Cost per completed audit
+3. Initial experiments I would actually run
+I've chosen warehouse robotic picking as a common starting use case so that the three opportunities can be compared consistently.
+Business	First experiment	Proposed success threshold
+Quality	Review two previous deliveries at five companies	Two companies confirm a previously missed defect that changes a business decision
+Labeling	Investigate automatic labels and manual corrections at five companies	Three demonstrate recurring corrections, and two use corrected labels in consequential decisions
+Collection	Investigate failed evaluations and existing datasets at five companies	Two demonstrate a specific data shortage tied to an upcoming experiment
+Then test actual willingness to pay
+Service	Experimental offer
+Quality audit of 40 attempts	$900
+Labeling 100 short attempts	$600
+Collection design and setup	$500
+Collection execution	$275 per accepted hour
+These are proposed USD pricing hypotheses, not established market rates.
+
+For each service, approach five qualified budget owners with a written offer.
+- 2+ payments or nonrefundable deposits — proceed to repeatability testing.
+- 1 payment — narrow the customer segment and retest.
+- 0 payments after five complete 30-day decision windows — pause that particular offer.
+For collection, additionally require a funded capture order.
+4. Experiments I already ran
+I extended the earlier robotics data prototype to test three technical and economic assumptions using synthetic examples.
+Experiment	Result	Implication
+Detect defective recordings	16/20 detected	Existing checks missed near-duplicates
+Add original recording identifiers	20/20 detected on replay	Recording provenance could be valuable
+Infer success from identical gripper commands	Only 1/6 was an autonomous success	Commands alone cannot establish outcomes
+Collection economics	3.64 accepted hours required per eight-hour shift	Utilization and rejection rates materially affect profitability
+These are synthetic results. Customer demand, real-world accuracy and physical collection economics remain unvalidated. The interactive board passed simulated functionality checks, though I couldn't visually verify it in a live browser.
+5. Which would I pursue first?
+Given your software background and limited initial robotics domain expertise, my recommended testing order is:
+Priority	Business	Reason
+1	Data quality assurance	You can demonstrate technical value using existing datasets without owning hardware.
+2	Specialized labeling	You can manually deliver a narrow service and progressively automate it.
+3	Targeted collection	Requires more operational capability, equipment access and customer trust.
+There is already evidence of commercial purchasing behavior. Mind Robotics explicitly describes paid data collection pilots, vendor qualification and cost per usable hour. It also describes building internal quality inspection capabilities, which makes willingness to purchase independent QA an especially important assumption to test. Andreessen Horowitz
+
+My broader hypothesis is that quality assurance could be your entry point into the other two businesses. An audit reveals missing labels, inadequate coverage and defective recordings. Those findings could generate subsequent labeling and collection engagements.
+
+That expansion path is itself an assumption worth testing.

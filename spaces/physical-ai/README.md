@@ -10,10 +10,12 @@ Additional Physical AI and robotics material is being consolidated here:
 
 - [Physical AI + robotics notes (Google Docs)](https://docs.google.com/document/d/1xSGjObplg0RqTjNMSiwg4Q8TSyeR3lgIT9PbacrvL00/edit?tab=t.0)
 - [Physical AI + robotics spreadsheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1HFNSJhTYCVmszfInZIzX1CcxlUzVP6ErLp8_U4Kq8mo/edit?gid=0#gid=0)
+- [Robotics data folder and primer](reports/robotics-data/README.md): quality assurance, labeling and targeted collection, with a [current assumption map](assumptions/robotics-data.md); test planning deferred.
 
 ## Assessments
 
 - **Method:** [Shared evaluation framework](../../FRAMEWORK.md)
+- **Current assumption maps:** [Robotics data](assumptions/robotics-data.md) (quality, labeling and collection) and [robotics services](assumptions/robotics-services.md) (readiness, financing and parts); distinct offers, all untested
 - **Latest domain assessment:** [2026-12-15 — Domain evaluation](reports/2026-12-15-domain-evaluation.md) (draft; desk research)
 - **Technical and competitive research:** [16 primitives](reports/2026-12-15-primitives-and-architecture.md) and [34 core competitive profiles](reports/2026-12-15-competitive-landscape.md) plus five adjacent-sector contexts, dated 2026-12-15
 - **Latest problem evidence:** [2026-12-15 — Existing problems and evidence](reports/2026-12-15-existing-problems-and-evidence.md) — 50 linked sources and 13 reported-problem groups, with [shared search/source provenance](../../research/README.md)
@@ -62,12 +64,17 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 | Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, generic product insufficiently differentiated |
 | Material-handling exception diagnosis | OEM support/operations lead; investigating recurring stops | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Repeated-cell commissioning evidence | Integrator delivery director; preparing comparable cell acceptance and sign-off | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
+| Independent robot-data QA | Data operations / batch-acceptance lead; reviewing a delivery or supplier decision beyond existing checks | [Primer and assumption map](reports/robotics-data/README.md); unvetted, access and incremental value unknown |
+| Outcome and event labeling | Robot-learning / evaluation lead; correcting outcomes, assistance and event times before a run | [Assumption map](assumptions/robotics-data.md#outcome-and-event-labeling); unvetted, observability and paid demand unknown |
+| Targeted robot-data collection | Learning / data acquisition lead; filling a specific archive gap before a scheduled experiment | [Assumption map](assumptions/robotics-data.md#targeted-collection); unvetted, setup and capture purchases are distinct assumptions |
 | Inspection-to-maintenance workflow | Plant reliability manager; turning robot inspection evidence into reviewed work orders | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 
 ## Reports
 
 Finance research is grouped in [reports/finance/](reports/finance/README.md).
+Robotics data research is grouped in [reports/robotics-data/](reports/robotics-data/README.md).
 
+- [2026-12-21 — Robotics data primer](reports/robotics-data/2026-12-21-robotics-data-primer.md) (draft; vocabulary, buyer workflows, quality dimensions, alternatives and contribution economics; [living map](assumptions/robotics-data.md) separates 30 imported hypothesis families into 32 claims plus an expansion hypothesis; nine context cards kept separate; [supplied originals](sources/2026-12-21-robotics-data-assumption-maps/README.md))
 - [2026-12-21 — Robotics assumption maps: review and integration](reports/2026-12-21-robotics-assumption-map-review.md) (draft; improves the supplied three maps, separates the offers and tracks 30 untested hypotheses in a [living register](assumptions/robotics-services.md); three initial test cards, not run; connects the finance/readiness reports included in this change set; [supplied originals](sources/2026-12-21-robotics-assumption-maps/README.md))
 - [2026-12-20 — Water and leak loss: expansion](reports/2026-12-20-water-loss-expansion.md) (draft; Gemini pick #2. It expands about 3–4× (estimate) toward the insurer as payer: a cause-and-onset verdict, subrogation evidence and device-conditioned cover. Prevention is crowded, and no one sells the full loop to operators; Crawford and LeakBot run it with people, through insurers. Fits idea 1 as its first peril; shutoff and hubs stay with D-002. [Notes](sources/2026-12-20-water-loss-expansion-notes/))
 - [2026-12-20 — Gemini's top 10 from the discarded ideas](reports/2026-12-20-gemini-top10-discarded.md) (draft; outside-model second opinion on [DISCARDED-IDEAS.md](../../DISCARDED-IDEAS.md); five picks sit in spaces parked by D-002, five are open in active spaces and unvetted; seven were never killed on evidence; [raw output](sources/2026-12-20-gemini-top10-discarded-notes/gemini-output.md))
