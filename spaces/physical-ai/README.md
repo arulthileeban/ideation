@@ -11,6 +11,7 @@ Additional Physical AI and robotics material is being consolidated here:
 - [Physical AI + robotics notes (Google Docs)](https://docs.google.com/document/d/1xSGjObplg0RqTjNMSiwg4Q8TSyeR3lgIT9PbacrvL00/edit?tab=t.0)
 - [Physical AI + robotics spreadsheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1HFNSJhTYCVmszfInZIzX1CcxlUzVP6ErLp8_U4Kq8mo/edit?gid=0#gid=0)
 - [Robotics data folder and primer](reports/robotics-data/README.md): quality assurance, labeling and targeted collection, with a [current assumption map](assumptions/robotics-data.md); test planning deferred.
+- [Robotics services and lifecycle demand](reports/services/README.md): summary of supplied service requests, with the [original spreadsheet](sources/2026-12-21-robotics-lifecycle-requests/Robotics_Lifecycle_Requests.xlsx), including its reusable Sources directory; historical opportunity statuses, unvalidated startup hypotheses.
 
 ## Assessments
 
@@ -73,7 +74,9 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 Finance research is grouped in [reports/finance/](reports/finance/README.md).
 Robotics data research is grouped in [reports/robotics-data/](reports/robotics-data/README.md).
+Robotics services and lifecycle demand are grouped in [reports/services/](reports/services/README.md).
 
+- [2026-12-21 — Robotics lifecycle service requests](reports/services/2026-12-21-robotics-lifecycle-service-requests.md) (draft; imported 270-record, 15-stage demand map and 109-source directory; separates application projects, repeatable services and software hypotheses; preserves the revised site-readiness assessment; [spreadsheet and discussion](sources/2026-12-21-robotics-lifecycle-requests/README.md); December 18 statuses not revalidated)
 - [2026-12-21 — Robotics data primer](reports/robotics-data/2026-12-21-robotics-data-primer.md) (draft; vocabulary, buyer workflows, quality dimensions, alternatives and contribution economics; [living map](assumptions/robotics-data.md) separates 30 imported hypothesis families into 32 claims plus an expansion hypothesis; nine context cards kept separate; [supplied originals](sources/2026-12-21-robotics-data-assumption-maps/README.md))
 - [2026-12-21 — Robotics assumption maps: review and integration](reports/2026-12-21-robotics-assumption-map-review.md) (draft; improves the supplied three maps, separates the offers and tracks 30 untested hypotheses in a [living register](assumptions/robotics-services.md); three initial test cards, not run; connects the finance/readiness reports included in this change set; [supplied originals](sources/2026-12-21-robotics-assumption-maps/README.md))
 - [2026-12-20 — Water and leak loss: expansion](reports/2026-12-20-water-loss-expansion.md) (draft; Gemini pick #2. It expands about 3–4× (estimate) toward the insurer as payer: a cause-and-onset verdict, subrogation evidence and device-conditioned cover. Prevention is crowded, and no one sells the full loop to operators; Crawford and LeakBot run it with people, through insurers. Fits idea 1 as its first peril; shutoff and hubs stay with D-002. [Notes](sources/2026-12-20-water-loss-expansion-notes/))

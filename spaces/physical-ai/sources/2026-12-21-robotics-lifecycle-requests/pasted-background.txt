@@ -1,0 +1,525 @@
+are there any request for services related to robotics (either for use cases or for the manufacturers asking for data), that you can find online?
+Yes. I found 39 publicly posted robotics opportunities and procurement examples across training data, robot deployment, simulation, integration and maintenance.
+
+Some are particularly interesting for validating a robotics startup because the buyers specify exactly what they need, how they'll evaluate it, and sometimes what they'll pay.
+
+The spreadsheet includes 22 data-related entries and 17 robotics service entries, with source links, budgets, deadlines, eligibility and contact instructions. Closed opportunities are marked separately.
+
+1. Robotics companies requesting training data
+Company	What they're asking for	Opportunity
+Dyna Robotics	First-person human videos, robot demonstrations and specialized task data	Founder explicitly invited external vendors to contact datapartnerships@dyna.co. 
+Ergodexa	Approximately 500,000 hours of first-person and teleoperation data, including synchronized sensors	Existing dataset licensing and custom collection. 
+Figure AI	Recordings of real-world activities in factories, restaurants, logistics facilities and homes	Paid contributor program and business partnerships. 
+Sunday Robotics	Household task demonstrations using supplied hardware	$30–$60 per approved data hour. Individual contractors, with several states including NY excluded. 
+Lightwheel	Access to factories, warehouses, farms, workers and ongoing collection operations	Long-term commercial partnerships worldwide. 
+SenServ	Gripper demonstrations, teleoperation, assembly, picking and sorting datasets	Seeking suppliers worldwide with existing commercially licensable data. 
+Byntrava	Stereo recordings of skilled industrial workers	Initial 200–500-hour pilot, potentially scaling to 2,000+ accepted hours weekly. Older listing, availability unconfirmed. 
+Lightwheel, SenServ and Byntrava are intermediaries. Dyna and Figure are direct robot manufacturers.
+
+2. Actual procurement budgets for robotics data
+These are particularly useful for understanding willingness to pay.
+
+Buyer	Requested deliverable	Budget	Status
+Yangzhou Jiangdu Baixing	Operate an entire robotics data collection center, including staffing, annotation and QA	CNY 18.5M	Registration by Dec 24, 2026. 
+Humanoid Robot Shanghai	Outsourced data collection, annotation, auditing and computer vision processing	CNY 4.97M	Registration closed Dec 15. 
+IDEA Shenzhen	Embodied AI data collection services for one year	CNY 2.95M	Contract awarded July 2026. 
+China Mobile Wuxi	6,000 hours of robot teleoperation and 7,000 hours of other physical-world data	CNY 2.69M	Closed Dec 15. 
+Guangzhou Chengtou	10,000 accepted hours of gripper data with three camera views, actions and annotations	CNY 1.5M	Closed Dec 13. 
+GRAIL Genesis	Robotics datasets, collection hardware and evaluation tools	€100K per project	Grant applications due Feb 10, 2027. 
+The Chinese procurement examples are primarily useful as market evidence given their local supplier requirements.
+
+3. Companies and operators requesting robotics services
+These are actual problems organizations are seeking outside help solving.
+
+Buyer	Requested service	Advertised budget or deadline
+University of Louisiana	Restore a used FANUC robot and 12-section conveyor, reprogram and recommission everything	Jan 14, 2027. 
+Seattle Public Utilities	Robotic sewer cleaning, cutting and inspection	$1M annually estimated across vendors. Jan 28, 2027. 
+Austin manufacturing client	Reprogram existing FANUC production line for a different part and validate in simulation	$10K–$20K. 
+S&K Industrial	Robotic kitting cell simulation, collision detection, cycle-time analysis and controls programming	$14–$40/hour. 
+MuJoCo customer	Build realistic manipulation simulations with automated success evaluation	$550 per initial test task. 
+Moldovan metal manufacturer	Robotic welding equipment selection, integration, commissioning and training	Seeking international partners through Oct 2027. 
+AMALTEA	Automated robot calibration, drift detection and simulation for manufacturing	Up to €200K in grant funding. Jan 27, 2027. 
+Marketplace budgets are advertised amounts. I couldn't independently verify that those buyers have committed funding.
+
+4. The most interesting requests from a startup perspective
+A. Robotics failure and recovery datasets
+GRAIL's technical specification explicitly requests:
+
+40 hours of industrial tool manipulation.
+Two five-finger robotic hands with tactile sensors.
+Three synchronized cameras.
+Data recorded at 30 Hz.
+At least 10% of demonstrations containing failures or recoveries.
+Failure timestamps, object states and outcome labels. 
+China Unicom separately requested robot navigation datasets containing failed runs, human takeovers, difficult scenarios, independent evaluation sets and replay tools. 
+
+There's a potential business in systematically collecting, reproducing and evaluating robot failures.
+
+B. Independent robotics data quality verification
+Two additional companies reveal how they purchase data through their hiring requirements.
+
+Mind Robotics describes paid vendor pilots, sensor synchronization checks, calibration, annotation accuracy, cost per usable hour and cost per model improvement.
+Generalist describes vendor evaluations, structured collection trials, acceptance criteria and monitoring data quality across external suppliers. 
+These are procurement signals from hiring notices, so they don't establish that either company currently has an open vendor bid.
+
+Figure also publicly explained that it built its own collection infrastructure after external suppliers failed to meet its volume, diversity and quality requirements. 
+
+C. Automated robotics recommissioning
+The Louisiana and Austin requests demonstrate a recurring problem worth investigating. Existing robot equipment needs to be adapted when a production line, product or operating environment changes.
+
+A service could automate equipment discovery, simulation reconstruction, compatibility checks, robot reprogramming and acceptance testing.
+
+5. Where I would continuously look for these requests
+Platform	Search for
+SAM.gov	Robotics integration, autonomous systems, robotic inspection
+CanadaBuys	Robotic systems, automation, sensor integration
+Enterprise Europe Network	Technology requests, industrial automation partners
+yet2	Corporate technology scouting and unsolved industrial problems
+Upwork	FANUC, ROS, MuJoCo, Isaac Sim, robot programming
+Freelancer Robotics	Hardware integration, simulation, mechanical design
+LinkedIn	Egocentric data vendors, UMI datasets, teleoperation partners
+Chinese procurement portal	具身智能数据采集, 机器人数据标注, 遥操作数据
+My recommendation for your startup research: I'd prioritize independent robotics data verification, failure-and-recovery datasets, and automated recommissioning. All three have identifiable buyers with documented technical requirements, and each offers a path from an initial service business into a repeatable software product.
+
+
+Robotics_Service_Requests.xlsx
+Create spreadsheet and look for more requests. Spend at least 20 minutes diving into internet to find similar requests or services asked for
+
+Look for requests across anywhere in the entire robotics and/or physical ai lifecycle from financing to building to deployment to specific robots asked for to anything else you can think of
+I spent over 20 minutes researching and found 270 distinct robotics and physical AI requests, including 231 new additions to the previous spreadsheet.
+
+Requests by lifecycle stage
+Category	Requests
+Integration & deployment	50
+Data collection & licensing	38
+Components & manufacturing	28
+Perception & sensing	24
+Robot procurement	22
+Operations & maintenance	21
+Design & prototyping	18
+Financing & leasing	17
+Simulation & software	12
+Pilot partnerships	10
+Field services	10
+Testing & safety	7
+Reuse & disposal	6
+Training & support	4
+Data quality & evaluation	3
+Total	270
+Particularly interesting opportunities
+Organization	What they're requesting
+Firsthand	150-hour paid workplace video collection pilot, targeting up to 3,000 hours monthly across partners. 
+NYC MTA	AI-powered subway track intrusion detection. Estimated contract value of $5–10 million. 
+Lawrence Livermore	Independent assessment of aging autonomous vehicles, including retrofit versus replacement economics. 
+TriOrb	Manufacturing, component sourcing, assembly and quality control for autonomous mobile robots. 
+Canadian Food Innovation Network	Up to CAD 2 million per project for industrial automation, robotics and machine vision pilots. 
+Fractal Robotics	Regional installation and maintenance partners for commercial robots. 
+ABB and KUKA	Acquisition of used robots for refurbishment and resale. 
+Spreadsheet contents
+Overview — Breakdown by lifecycle, request type and deadline.
+Shortlist — 13 selected opportunities with proposed services you could offer.
+Requests — All 270 entries with source links, requirements, geography, budgets, deadlines, eligibility and next steps.
+As of December 18, 2026, 144 were listed as open, 31 accept rolling inquiries, 61 require confirmation, and 34 are closed or awarded examples retained for demand and pricing research.
+
+My strongest takeaway for startup discovery is to investigate robot deployment and commissioning, specialized training data collection, and independent robot lifecycle assessment. All three have identifiable organizations publicly requesting outside assistance.
+
+
+Robotics_Lifecycle_Requests.xlsx
+on new tab, create sources that you queried if they were generazlied sourcees
+Added a Sources tab containing 109 reusable sources covering 230 of the 270 requests.
+
+Each source includes a direct link, category, geographic coverage, suggested search terms, number of requests found, and linked examples. One-off buyer pages are excluded.
+
+
+Robotics_Lifecycle_Requests.xlsx
+For deployment and commissioning, is it about the process of doing it or is it about deploying for different robotic use-cases. 
+
+Since process of doing it can be abstracted to a startup idea but commissioning robotics for stuff like warehousing vs food vs others is different uses cases and can't be abstracted to early startup goals
+Most of the demand I found was for deploying robots for specific use cases. My earlier recommendation grouped that together with improving the deployment process itself, which overstates the evidence for a horizontal startup.
+
+I went back through all 50 integration and deployment requests in the 
+Robotics_Lifecycle_Requests.xlsx
+ spreadsheet.
+
+1. What companies are actually requesting
+Request	Nature of demand	Horizontal potential
+Automate picking 4,000 SKUs at 300 orders/day	Warehouse automation	Low
+Automatically dispense sauce on 250 pizzas/hour	Food automation	Low
+Install two robotic arms in a poultry plant	Food manufacturing	Low
+Integrate robotic welding into an existing factory	Metal manufacturing	Low
+Standardize hospital robot deployment procedures	Deployment process	High
+Provide nationwide robot mapping and workflow validation	Deployment process	High
+Develop reusable robotics integration and testing tools	Deployment infrastructure	High
+All 11 industrial budget quotation requests were for specific operational outcomes. None of the 50 explicitly requested a standalone, general-purpose commissioning software platform.
+
+However, there is some direct evidence of demand for improving the process.
+
+Quick Inc. — Requested engineers to conduct site surveys, integrate networks, collect logs, troubleshoot and establish repeatable deployment procedures across Japanese hospitals. 
+Mobotics USA — Seeking service partners to perform setup, mapping, workflow validation and maintenance across multiple customer locations. 
+European Commission — Explicitly requested a modular robotics integration framework, reusable configurations and testing tools demonstrated across at least three industrial pilots. This is R&D funding, though. 
+2. Which parts of commissioning can actually be abstracted?
+Process	Cross-industry repeatability	Startup potential
+Site readiness assessment	High	Very high
+Network and connectivity validation	High	Medium
+Facility mapping and spatial analysis	High within mobile robotics	High
+Hardware compatibility verification	Medium	High
+Robot trajectory programming	Low	Medium
+End-effector selection	Low	Medium
+Manufacturing process engineering	Low	Low
+Safety validation	Medium	High
+Automated acceptance testing	High within a robot category	Very high
+Deployment troubleshooting	High	Very high
+Performance benchmarking	High within a robot category	High
+Documentation and customer handover	High	Medium
+Post-deployment incident investigation	High	Very high
+These are my assessments of repeatability and commercial potential.
+
+3. How I would approach this as a startup
+I would narrow the initial market by robot architecture rather than customer industry.
+
+For example, autonomous mobile robots (AMRs) deployed in hospitals, warehouses, hotels and factories share many deployment requirements.
+
+Deployment check	Warehouse	Hospital	Hotel
+Wi-Fi coverage	✓	✓	✓
+Floor suitability	✓	✓	✓
+Navigation clearance	✓	✓	✓
+Charging station accessibility	✓	✓	✓
+Localization reliability	✓	✓	✓
+Obstacle avoidance	✓	✓	✓
+Elevator integration	Sometimes	✓	✓
+Warehouse management integration	✓	—	—
+Clinical workflow integration	—	✓	—
+That creates a common technical foundation while allowing industry-specific extensions.
+
+4. My revised top three startup opportunities
+Rank	Startup idea	Initial customer	Initial offering
+1	Automated robot site readiness	AMR manufacturers and distributors	Detect deployment blockers before technicians arrive
+2	Automated commissioning and acceptance testing	Mobile robot integrators	Execute repeatable tests and generate customer acceptance evidence
+3	Deployment failure investigation	Robotics field engineering teams	Analyze logs, configuration changes and environmental conditions to diagnose failures
+I'd initially target commercial cleaning robot distributors deploying the same robot models across numerous buildings.
+
+One important consideration is that manufacturers such as Brain Corp already provide coverage maps and operational reporting. Your differentiation would need to come from reducing installation time, repeat technician visits and failed customer acceptance tests. 
+
+The fundamental hypothesis to validate is whether robotics companies repeatedly spend money solving the same deployment problems across customer sites. The existing requests establish demand for deployment labor. Willingness to pay for software that automates that labor remains unproven.
+
+
+Robotics_Lifecycle_Requests.xlsx
+For site readiness, if end customer asks for it, then it isn't rly recusing revenue. If robotics distributor ask for it, then they prob don't want site readiness if we do multiple ppl in that domain since anti competitive? Confirm and/or validate it and see existing market
+I researched the existing market, and I would downgrade standalone robotics site readiness as a startup opportunity. Both of your concerns are legitimate, although the recurring revenue problem appears more significant than the competitive conflict.
+
+1. Who actually needs site readiness repeatedly?
+Customer	Frequency of need	Recurring revenue potential	Main obstacle
+Individual warehouse	Initial deployment, major layout changes	Low	Infrequent installations
+Individual restaurant or hotel	Initial deployment	Very low	Limited budget
+Hospital network	New facilities and robot deployments	Medium	Procurement cycles
+Multi-site retailer	Rollouts across hundreds of locations	High	Centralized internal teams
+Robotics distributor	Every prospective customer	High	Protecting customer relationships
+Robotics manufacturer	Every deployment	High	Building proprietary tools
+Robotics systems integrator	Every new project	High	Existing engineering capabilities
+Facility management contractor	Every new building contract	Very high	Price sensitivity
+The ratings are my assessment. The distinction is that the same customer can repeatedly need assessments without necessarily buying a subscription.
+
+There is real evidence of repeated demand:
+
+ISS is deploying over 800 cleaning robots across 21 countries. It has developed its own framework for determining whether each customer site is suitable and which robot should be deployed. 
+DHL deployed Locus robots across more than 35 facilities. Locus itself handles site readiness, mapping and implementation. 
+PHILON deployed more than 200 Gausium robots across ROSSMANN retail locations. 
+These examples also reveal a problem. Large customers and manufacturers already have incentives to develop the capability internally.
+
+2. Would distributors work with someone serving their competitors?
+Yes, some would. The commercial issue is generally called channel conflict.
+
+I found an existing Canadian company addressing exactly this concern.
+
+KeepRobots provides outsourced robotics deployment, site surveys, commissioning and maintenance to distributors.
+
+Its commercial arrangement includes the following protections.
+
+Concern	How KeepRobots addresses it
+Stealing customers	Dealer retains the customer relationship
+Selling competing robots	No pitching other brands to the dealer's customer
+Revealing its involvement	White-label service available
+Pricing visibility	Dealer controls customer pricing
+Proprietary information	NDAs available
+Exclusivity	Explicitly non-exclusive
+Financial commitment	No minimum volume or mandatory retainer
+It advertises Canadian field labor at CAD 150/hour, with deployments quoted separately. 
+
+There is also evidence that distributors value exclusivity. Kody Robots offers territorial exclusivity under certain partnerships, while Deus Robotics provides lead protection through deal registration. 
+
+So I would distinguish between three business models.
+
+Business model	Competitive conflict
+Independent consultant recommending competing robot brands	High
+White-label technician performing assessments for distributors	Medium
+Software licensed to distributors who perform their own assessments	Low
+Marketplace connecting prospective customers with competing distributors	Very high
+The software model is particularly attractive because distributors can retain their customer data, pricing, technical specifications and relationships.
+
+I couldn't independently confirm that directly competing distributors in the same territory routinely share an assessment provider.
+
+3. Existing market and competitors
+There are already companies working on almost every variation of this idea.
+
+Company	Existing offering	Business model
+XIO	Building assessment, route planning, simulation and deployment	Per assessment and recurring robot fees
+JG Robot Ready	360° facility capture and AI-powered robot readiness diagnostics	Assessment service
+RobotReady	Facility and robot readiness framework for care homes	Assessment and pilot programs
+Protocol Infrastructure	Building readiness, network coverage, physical access and robot infrastructure	Assessment and annual building software subscription
+Autonomy Field Services	Pre-deployment surveys, docking, connectivity and facility verification	Field services
+KeepRobots	White-label deployment and commissioning	Hourly and project-based
+EP Equipment	Online site surveys, 3D scanning and AI-generated warehouse layouts	Embedded in equipment sales
+Cleannova	Handheld LiDAR scanning and simulated cleaning routes before deployment	Manufacturer-provided technology
+FieldBots	Multi-brand robot management and distributor software	Per-robot subscription
+ToolSense	Multi-brand robot monitoring, maintenance and asset management	Enterprise software
+Sources include the vendors' published offerings and product documentation. Their commercial traction varies and remains unverified for several early-stage providers. 
+
+What customers are being charged
+I found useful publicly advertised pricing.
+
+Provider	Service	Price (USD)
+RobotLAB	Initial site survey	Free
+XIO	Initial assessment	Free
+XIO	Written site readiness plan	$499
+XIO	Simulation of one workflow	$1,500
+XIO	Building deployment	$4,900
+XIO	Recurring robot fee	$199/month
+MC Technologies	Site survey and deployment plan	$495
+MC Technologies	Remapping after layout changes	$295/visit
+MC Technologies	Monitoring and remote troubleshooting	$249/robot/month
+FieldBots	Fleet management	$12.50–25/robot/month
+These are advertised prices. Actual transaction volumes and renewal rates are undisclosed. 
+
+The biggest competitive threat is that distributors give site readiness away for free to sell robots. Canadian provider NorthRaaS also explicitly offers free site walks before quoting subscriptions. 
+
+4. The underlying unit economics problem
+Suppose you charge $500 per assessment.
+
+Assessments per month	Annual revenue per distributor	Distributors needed for $10M annual revenue
+2	$12,000	834
+5	$30,000	334
+10	$60,000	167
+25	$150,000	67
+50	$300,000	34
+These are illustrative scenarios assuming consistent demand throughout the year, before labor and travel costs.
+
+Even at 10 assessments per month, you would need 167 consistently active distributors to reach $10 million in annual revenue. Without contractual commitments, that revenue would remain variable.
+
+5. Where I think a better startup opportunity exists
+I'd expand the scope from site readiness into robot deployment and operational validation, while initially supporting one robot category.
+
+Capability	When used	Revenue potential
+Site readiness	Before purchase	One-time
+Deployment simulation	Before installation	Per project
+Automated commissioning	During installation	Per deployment
+Acceptance testing	Before customer sign-off	Per deployment
+Performance verification	During operation	Recurring
+Automated failure investigation	Whenever incidents occur	Recurring
+Environmental change detection	When facilities change	Recurring
+Regression testing	After software or hardware updates	Recurring
+SLA compliance reporting	Monthly	Recurring
+The opportunity I find particularly interesting is continuous verification that robots can still perform the tasks they were originally commissioned to perform.
+
+For example, a warehouse robot worked correctly during installation. Three months later:
+
+Shelving has moved.
+Wi-Fi coverage has deteriorated.
+An aisle has narrowed.
+A firmware update has changed navigation behavior.
+Docking failures have increased.
+Throughput has declined by 15%.
+The operator needs to determine what changed, why performance deteriorated, who is responsible and how to restore performance.
+
+That problem can recur throughout the robot's lifetime. Existing fleet management platforms are already competing in adjacent areas, so automated diagnosis and verification would need to demonstrate additional value.
+
+6. My revised startup assessment
+Opportunity	Recurring revenue	Defensibility	Competitive pressure	My rating
+Standalone site readiness consulting	Low	Low	High	4/10
+White-label site assessment service	Medium	Low	Medium	5/10
+Automated site readiness software	Medium	Medium	Medium	6/10
+Automated commissioning and acceptance testing	Medium-high	High	Medium	7/10
+Continuous deployment verification	High	High	Medium-high	8/10
+Automated robot failure investigation	High	High	High	8/10
+These are judgment-based startup attractiveness ratings.
+
+My recommendation: Keep site readiness as a possible initial product, but reconsider it as the entire company.
+
+The first customer segment I would investigate is regional robotics integrators and distributors with multiple deployments per month and small field engineering teams. A second, potentially overlooked segment is facility management contractors that regularly bid on new buildings.
+
+Before building anything, I would validate five questions with them:
+
+How many prospective sites did you evaluate in the past 90 days?
+How many engineering hours did each assessment consume?
+How many assessments were conducted for customers who never purchased?
+How many installations required unexpected return visits?
+Would you pay for software that your own employees could use to reduce those costs while retaining exclusive control of customer data?
+The third question is particularly important. If distributors spend substantial engineering resources evaluating unsuccessful sales opportunities, automating technical presales could have a stronger economic justification than site readiness alone.
+
+Can you explain these further 
+
+Perception & sensing
+24
+Robot procurement
+22
+Operations & maintenance
+21
+Design & prototyping
+18
+I went through the 85 individual requests in 
+Robotics_Lifecycle_Requests.xlsx
+.
+
+From a startup perspective, the important distinction is whether you can standardize the service across customers and whether the same customer needs it repeatedly.
+
+1. Perception & sensing — 24 requests
+Helping robots or physical AI systems understand their surroundings using cameras, LiDAR, thermal imaging, acoustic sensors and other inputs.
+
+What customers were actually asking for
+Customer	Request
+GWC Logistics	Automatically detect shipping container damage and estimate repair costs within three minutes
+CDTA	Detect broken glass, garbage and snow at bus shelters using cameras mounted on buses
+Metal processor	Track individual metal plates across multiple cameras throughout manufacturing
+Industrial manufacturer	Determine the appropriate cameras, lenses and lighting to detect manufacturing defects
+AMALTEA	Detect defects using thermal imagery
+Agricultural technology company	Automatically identify crop pests
+Subsea operator	Reconstruct underwater equipment deterioration using low-visibility imagery
+GWC's challenge is particularly interesting because trained surveyors currently perform the inspection and prepare repair estimates manually. 
+
+What could become a startup?
+Service	Standardization potential	Recurring potential
+Camera and sensor selection	High	Low
+Sensor calibration	High	Medium
+Computer vision data collection	Medium	High
+Perception model evaluation	High	High
+Monitoring model degradation	High	High
+Custom defect detection	Low–medium	Medium–high
+My preferred opportunity here is perception validation and monitoring.
+
+For example, a robotics manufacturer deploys a vision system across 100 warehouses. Different lighting, camera positions, environmental conditions and object types affect its accuracy.
+
+You could continuously identify missed detections, false positives, environmental changes and situations requiring retraining.
+
+The evaluation infrastructure could be generalized while individual acceptance criteria remain application-specific.
+
+2. Robot procurement — 22 requests
+Organizations looking to purchase existing robots, robotic components or complete robotic systems.
+
+Actual examples
+Customer	Requested equipment
+Johnson County Community College	17 collaborative robotic arms with different grippers
+Aalto University	Approximately 30 indoor autonomous mobile robots
+Dalian University of Technology	12 teaching humanoid robots
+Hennepin Technical College	Six Universal Robots UR3e arms
+University of Waterloo	ANYmal quadruped robot
+Hospital	Autonomous floor-cleaning robot
+Manufacturing institution	Robotic welding system
+Johnson County specified payload, reach, precision and compatible tooling. Aalto also requested information about software, commissioning, training and maintenance. 
+
+Importantly, at least 16 of the 22 requests came from educational institutions. There's considerable sampling bias toward publicly advertised procurement.
+
+What could become a startup?
+Robot sourcing and specification comparison.
+Independent verification of manufacturer performance claims.
+Robot financing and leasing.
+Used robot inspection and valuation.
+Automated proposal generation for robotics distributors.
+Spare parts sourcing and compatibility verification.
+I would be cautious about building a general robot procurement marketplace. Individual buyers purchase infrequently, and selecting a suitable robot often requires application engineering.
+
+The more interesting customer is the distributor or integrator who repeatedly receives specifications, compares components, prepares quotations and responds to tenders.
+
+3. Operations & maintenance — 21 requests
+Keeping deployed robots operational throughout their useful lives.
+
+This category has the strongest direct evidence of recurring expenditure.
+
+Breakdown of the 21 requests
+Request type	Count
+Companies recruiting service or distribution partners	9
+Maintenance programs and planned contracts	10
+Individual repair and restoration projects	2
+Actual examples
+Customer	Request
+Mobotics USA	Nationwide technicians for troubleshooting, maintenance and parts replacement
+RCMP	C$226,000 awarded for ICOR robot maintenance and repair
+Modern Coach Factory	Two-year maintenance of robotic manufacturing equipment
+Cambridge University Hospitals	Annual pharmacy robot maintenance
+Manufacturing facility	Restore a donated FANUC robot and conveyor
+Fractal Robotics	Installation and servicing partners for commercial cleaning robots
+Pipetronics	Service partners for sewer inspection robots
+Mobotics explicitly recruits external service partners. The RCMP awarded its maintenance contract directly to ICOR, demonstrating that manufacturers can also capture this revenue themselves. 
+
+What could become a startup?
+Opportunity	How it works
+Remote diagnostics	Analyze robot logs before dispatching technicians
+Predictive maintenance	Identify components likely to fail
+Repair intelligence	Recommend fixes using historical incidents
+Spare parts management	Forecast demand and source replacement components
+Maintenance verification	Verify that repairs resolved the underlying problem
+Independent service network	Provide regional technicians to multiple manufacturers
+My preferred opportunity is remote diagnostics and repair intelligence.
+
+Consider a commercial cleaning robot that repeatedly fails to return to its charging station.
+
+Your service could:
+
+Retrieve robot logs and operating history.
+Identify likely causes.
+Recommend remote troubleshooting.
+Determine whether a technician and replacement parts are required.
+Verify that the repair worked.
+Store the resolution for future incidents.
+You could initially specialize in commercial cleaning robots and charge manufacturers or distributors per deployed robot per month.
+
+The biggest obstacles are access to proprietary diagnostics, manufacturer authorization and existing internal support teams.
+
+4. Design & prototyping — 18 requests
+Companies or researchers that need engineering assistance establishing whether a robotic application is technically feasible.
+
+Actual examples
+Customer	Request
+Canadian robotics founder	Build an arm that loads a dishwasher using teleoperation
+Semiconductor project	Design a robotic gripper for 200 mm wafer handling
+Agricultural robotics project	Develop a harvesting gripper and measure fruit damage
+Food robotics startup	Prototype a cooking robot handling six refrigerated ingredients
+Industrial automation project	Automate wiring harness manipulation
+Robotics developer	Design a battery management system
+Inspection robotics project	Develop tethered power delivery
+The dishwasher project offered approximately C$3,000–5,000 for four to six weeks of prototype development, including demonstrations suitable for imitation learning. 
+
+What could become a startup?
+Rapid robotic feasibility testing.
+Robotic gripper testing and selection.
+Simulation and digital twin development.
+Hardware-in-the-loop testing.
+Component compatibility validation.
+Teleoperation infrastructure for prototype development.
+Automated hardware testing and benchmarking.
+The challenge is that custom prototyping tends to become an engineering consultancy.
+
+The more scalable opportunity is standardizing the experimentation process. For example, customers send you objects, and you test which combinations of grippers, cameras and robotic arms can manipulate them reliably.
+
+You deliver measurements of success rate, cycle time, damage rate and estimated equipment cost.
+
+How I would rank these for a startup
+These are my qualitative assessments of the business models, based on the requests reviewed.
+
+Opportunity	Recurring revenue	Ability to standardize	Initial customer accessibility
+Robot diagnostics and repair intelligence	High	High within a robot family	Medium
+Perception evaluation and monitoring	High	High	Medium
+Spare parts sourcing and management	High	Medium–high	Medium
+Robotics data collection and verification	High	Medium–high	Medium
+Distributor quotation automation	Medium–high	High	Medium
+Robotic feasibility testing	Medium	Medium	High
+Site readiness assessment	Low–medium	Medium	Medium
+Custom robot prototyping	Low	Low	High
+General robot procurement	Low	Medium	Medium
+What I would investigate first
+Given your concerns about recurring revenue and distributors protecting their competitive advantages, I would prioritize three hypotheses.
+
+Robotics aftermarket intelligence — help manufacturers and service providers reduce the cost of supporting every additional deployed robot.
+Physical AI evaluation infrastructure — help manufacturers continuously assess how their perception systems perform under changing real-world conditions.
+Robotics spare parts intelligence — help operators and distributors identify, source and forecast replacement components across installed equipment.
+All three have a potential advantage over standalone site readiness assessments. The customer's need continues after deployment and can grow with the installed fleet.
+
+The research establishes that these underlying activities exist. Willingness to pay an independent software provider for them still needs to be validated.

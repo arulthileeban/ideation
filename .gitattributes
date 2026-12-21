@@ -1,3 +1,5 @@
 # Preserve supplied research artifacts without text normalization.
 *.pdf binary
+*.xlsx binary
 spaces/physical-ai/sources/2026-12-21-robotics-assumption-maps/pasted-background.txt -text -whitespace
+spaces/physical-ai/sources/2026-12-21-robotics-lifecycle-requests/pasted-background.txt -text -whitespace
