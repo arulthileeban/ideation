@@ -1,0 +1,188 @@
+Most of the robotics financing companies I investigated use a hybrid approach. They retain financial underwriting and asset valuation decisions internally, while relying on manufacturers, independent equipment appraisers, inspection companies and third-party software for specific parts of the process.
+
+There are already startups attempting to build independent robotics valuation and monitoring infrastructure. However, I found limited evidence of widespread adoption by established robotics lenders.
+1. How existing companies do it
+Company	Asset valuation	Asset monitoring	Approach
+DLL	Internal asset management department uses historical sales, local market prices and expert judgment. Reassesses residual values at least annually.	Inspection software and early experimentation with telematics.	Hybrid
+NFS Leasing	Internal asset experts consult equipment manufacturers and existing customers when unfamiliar with robotic equipment.	Public details limited.	Primarily internal
+CHG-MERIDIAN	Estimates future resale value and assumes residual value risk. Handles equipment remarketing.	Proprietary tesma platform tracks equipment, contracts, deployments and costs.	Primarily internal
+Hefei Xingtai Leasing	Purchased 71 inspection robots for CNY 42.6 million. Valuation methodology undisclosed.	Direct access to manufacturer's device management system.	Manufacturer-dependent
+Richtech Robotics	Assumes five years of economic usability for most products and estimates end-of-lease market value.	Performs ongoing maintenance to protect residual value.	Internal
+Fox Robotics	Automates accounting depreciation using equipment costs.	Uses third-party software Hardfin to track deployed robots and asset exchanges.	Third-party software
+MB Equipment Finance	Contractually established future purchase prices, with independent appraisers available for disputes.	Physical inspections, maintenance records and equipment condition requirements.	Hybrid
+Sources include DLL's annual report and executive interviews, NFS's description of its underwriting process, manufacturer disclosures, customer case studies and SEC filings. dllgroup.com
+
+DLL and MB Equipment Finance's disclosures cover broader equipment financing activities as well as robotics. Fox and Richtech are robot providers offering leasing or subscription arrangements.
+2. How asset valuation actually works
+There are four different valuations a financing company might need.
+Valuation	Question
+Initial fair market value	What is the robot worth today?
+Residual value	What will it be worth when the lease expires?
+Orderly liquidation value	How much can we recover if we have sufficient time to sell it?
+Forced liquidation value	How much can we recover if we need to sell it immediately?
+These values can differ substantially, particularly when robots have been customized for individual customers.
+Method A — Historical transactions and comparable equipment
+Example — DLL
+
+DLL, which has partnered with Mobile Industrial Robots to offer robot leasing, publicly discloses its broader valuation methodology.
+
+Its internal Global Asset Management department uses:
+- Actual selling prices of previously financed equipment.
+- Local secondary market information.
+- Equipment categories.
+- Internal experts' judgment.
+- Annual or more frequent reassessments.
+This appears to be a combination of proprietary transaction data and human expertise. dllgroup.com
+
+You can find some of this transaction data publicly yourself.
+
+For example, the Canadian government completed these two actual robot sales:
+Robot	Sale date	Actual sale price
+KUKA KR 210-2, serial 920074	September 23, 2026	CAD 10,000
+KUKA KR 210-2, serial 920049	October 9, 2026	CAD 10,000
+Both were described as functional and used fewer than ten times, although potentially missing components. Item details
+
+These are examples of the comparable transaction data a valuation system could collect.
+Method B — Reproduction cost
+Example — MBody AI
+
+When specialized robots have no observable secondary market price, MBody's financial disclosures describe calculating initial fair value from:
+- Hardware and peripheral costs.
+- Embedded software and navigation technology.
+- Proprietary AI and analytics.
+- Integration and deployment.
+- Calibration and testing.
+- Developer profit assumptions.
+Interestingly, its 36-month leases assume zero unguaranteed residual value because customers are expected to exercise a nominal purchase option. sec.gov
+
+This is important for your startup hypothesis. Some financing structures largely eliminate the need to estimate future resale value.
+Method C — Independent equipment appraisers
+Example — MB Equipment Finance and Tower Automotive
+
+I found an SEC-filed financing proposal covering approximately $92.6 million of robotic welding and assembly equipment.
+
+The proposed terms included:
+- A 72-month lease.
+- An early purchase option after 60 months.
+- A purchase price of 29.18% of the original equipment cost.
+- A process for averaging three independent appraisals if the parties disagree over fair market value.
+That 29.18% was a contractual forecast for this particular transaction, rather than an observed resale price. sec.gov
+
+Independent appraisers also consider whether the robot can be economically redeployed.
+Factor	Why it affects valuation
+Operating hours	Mechanical wear
+Battery health	Future replacement costs
+Software transferability	Whether a new owner can operate the robot
+Manufacturer viability	Continued access to parts and technical support
+Customization	Number of potential secondary buyers
+Controller generation	Hardware and software obsolescence
+Maintenance history	Likelihood of expensive repairs
+Removal and installation costs	Net proceeds after recovering equipment
+These are factors explicitly discussed by equipment appraisal firm Lukes & Lukes in its warehouse automation valuation methodology. Lukes & Lukes M&E Appraisals
+3. How asset monitoring actually works
+I found four distinct approaches.
+A. Physical inspections and maintenance records
+The MB Equipment Finance agreement gives the lessor access to inspect equipment and maintenance records with 48 hours' notice under normal circumstances.
+
+Its accompanying robot return requirements include:
+- Position accuracy and repeatability testing.
+- Cable damage inspection.
+- Controller condition.
+- Abnormal vibrations.
+- Software functionality.
+- Maintenance intervals and remaining component life.
+- Safety circuit functionality.
+The agreement also allows the lessor to designate someone else to conduct inspections. sec.gov
+
+This is a particularly interesting example of a manual workflow that could potentially be automated.
+B. Manufacturer-provided monitoring
+Example — Hefei Xingtai Leasing and Sevnce Robotics
+
+The financing company purchased 71 robots and received access to the manufacturer's device management platform to monitor its leased assets throughout their lifecycle. xtkg.com
+
+This is probably the biggest competitive threat to an independent monitoring startup.
+
+Manufacturers already collect much of the necessary operational data and can provide access directly to financing partners.
+C. Internal monitoring infrastructure
+Example — DLL
+
+In May 2026, DLL's US commercial finance sales manager described the company as being in the early stages of testing telematics on a limited number of assets.
+
+The company was interested in:
+- Machine operating hours.
+- Equipment efficiency.
+- Physical location.
+- Reducing the need for manual inspections.
+This concerned its broader equipment finance operations. Equipment Finance News
+
+I also found a robotics leasing risk management job posting from Shenzhen Zhongyi that specifically requests experience with:
+- Robot residual value curves.
+- GPS and operating hours.
+- Offline equipment detection.
+- Unauthorized equipment relocation.
+- Frequent equipment failures.
+- Manufacturer buyback capabilities.
+- Repossession and secondary market disposal.
+This is evidence that companies are recruiting people to build these capabilities internally. 智联招聘
+D. Third-party software
+Fox Robotics previously relied on spreadsheets to track autonomous forklifts.
+
+It adopted Hardfin to automate serial number tracking, deployment events, equipment exchanges, depreciation schedules and billing.
+
+Its finance director described significant accounting problems whenever robots were exchanged without the finance team being informed. Fox Robotics
+
+This is a verified example of a robotics company purchasing external financial asset management software.
+4. Existing third-party solutions and competitors
+There are more direct competitors to the proposed startup than I initially expected.
+Robotics-specific financial infrastructure
+Company	What it offers	Competitive overlap
+Ferra	Used robot pricing, auction comparisons, collateral valuation and financing risk	Very high
+Asariri	Equipment valuation, residual value forecasts, continuous portfolio repricing and obsolescence monitoring	Very high
+RoboRun	Robot fleet underwriting using telemetry, utilization, failures and contract information	Very high
+Deployment Grade Credit	Converts robotics deployment data into lender underwriting materials and risk assessments	Very high
+Hardfin	Asset tracking, contract management, billing and depreciation for hardware subscriptions	High
+Ferra explicitly combines used robot listings with auction prices. Asariri advertises forward valuations at 12, 24 and 36 months. RoboRun describes continuously checking robot performance against financing requirements. Ferra
+
+Important distinction: I verified a named robotics customer for Hardfin. For the other four, I could verify their published offerings, but I could not independently establish meaningful adoption by established financing institutions.
+Traditional appraisal and inspection companies
+Company	Service	Evidence
+Micor Analytics	Industrial automation equipment appraisal	Completed an appraisal of a 300,000-square-foot automated warehouse containing industrial robots
+Lukes & Lukes	AMR, AGV and automated warehouse valuations	Explicitly offers lending and lease-return appraisals
+Truepic	Authenticated remote equipment inspections	Stearns Bank deployed its technology for equipment lending
+Intrador	Digital equipment inspections and audits	Publishes DLL's asset inspection application
+These are established alternatives for individual parts of the workflow. Truepic and Intrador's examples are broader equipment financing applications, with specific robotics usage unconfirmed. Micor Analytics
+5. Where I think the startup opportunity still exists
+I would separate the opportunity into five products.
+Product	Existing competition	Recurring revenue potential	Biggest barrier
+Robot valuation database	Emerging	High	Obtaining actual transaction prices
+Independent robot condition assessment	Traditional appraisers	Medium	Physical access and technical expertise
+Cross-manufacturer financed fleet monitoring	Manufacturers and emerging startups	High	Manufacturer data access
+Automated residual value forecasting	Emerging startups and internal teams	High	Historical resale and failure data
+Robot recovery, refurbishment and resale	Equipment dealers and auction houses	Transaction-based	Distribution and operational complexity
+My preferred initial product
+Independent collateral assessment and monitoring for financing companies that finance multiple robot manufacturers.
+
+I would initially target autonomous forklifts and warehouse mobile robots.
+
+The service would provide a financing company with a report like this, using illustrative data.
+Metric	At financing	After 18 months
+Original equipment price	$80,000	$80,000
+Estimated market value	$80,000	$49,000
+Estimated liquidation value	$55,000	$34,000
+Outstanding financing	$60,000	$41,000
+Battery health	100%	82%
+Operating hours	0	5,400
+Availability	—	94%
+Estimated liquidation shortfall	$5,000	$7,000
+The financing company could receive alerts when the equipment's recoverable value deteriorates faster than expected.
+
+The real defensibility would come from accumulating proprietary information about:
+- Actual resale transactions.
+- Recovery costs following defaults.
+- Component degradation.
+- Maintenance and repair expenses.
+- Manufacturer-specific failure rates.
+- Relationships between operating conditions and eventual resale outcomes.
+The hypothesis I would validate first is whether financing companies have enough exposure to robot resale risk to justify paying for this service.
+
+Some lenders may instead underwrite the customer's creditworthiness, require manufacturer buyback guarantees, or structure leases that fully recover equipment costs. Those customers would have considerably less incentive to purchase independent residual valuation software.

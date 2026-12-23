@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-22 — Loss evidence layer (idea 1): deep dive](spaces/physical-ai/reports/2026-12-22-loss-evidence-deep-dive.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | 2026-12-22 — [Finance, lending and insurance](spaces/physical-ai/reports/finance/README.md): [opportunities](spaces/physical-ai/reports/finance/2026-12-22-robotics-finance-opportunity-summary.md), [collateral valuation and monitoring](spaces/physical-ai/reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md); [loss evidence deep dive](spaces/physical-ai/reports/2026-12-22-loss-evidence-deep-dive.md) |
 
 ### Archived
 
