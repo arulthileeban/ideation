@@ -13,6 +13,7 @@ Additional Physical AI and robotics material is being consolidated here:
 - [Robotics data folder and primer](reports/robotics-data/README.md): quality assurance, labeling and targeted collection, with a [current assumption map](assumptions/robotics-data.md); test planning deferred.
 - [Robotics services and lifecycle demand](reports/services/README.md): summary of supplied service requests, with the [original spreadsheet](sources/2026-12-21-robotics-lifecycle-requests/Robotics_Lifecycle_Requests.xlsx), including its reusable Sources directory; historical opportunity statuses, unvalidated startup hypotheses.
 - [Perception and sensing](reports/perception-sensing/README.md): proposed physical outcome verification, MVP and buyer criteria; supplied [60-organization market map](sources/2026-12-22-perception-sensing/market-map.md), preserved originals and selected primary-source checks; differentiation and demand unvalidated.
+- [Robotics finance, lending and insurance](reports/finance/README.md): lending/leasing opportunities, underwriting and insurance requirements, performance guarantees, plus [collateral valuation and monitoring](reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md), checked competitors and [preserved supplied research](sources/2026-12-22-robotics-finance-collateral/README.md); all offers unvalidated.
 
 ## Assessments
 
@@ -74,12 +75,14 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 
 ## Reports
 
-Finance research is grouped in [reports/finance/](reports/finance/README.md).
+Finance, lending and insurance research is grouped in [reports/finance/](reports/finance/README.md).
 Robotics data research is grouped in [reports/robotics-data/](reports/robotics-data/README.md).
 Robotics services and lifecycle demand are grouped in [reports/services/](reports/services/README.md).
 Perception and sensing research is grouped in [reports/perception-sensing/](reports/perception-sensing/README.md).
 
 - [2026-12-22 — Perception and sensing: opportunities, MVP and ideal customers](reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md) (draft; imported request context and 60-organization market map, selected primary-source checks, proposed outcome-verification wedge and buyer criteria; no customer validation; [originals and provenance](sources/2026-12-22-perception-sensing/README.md))
+- [2026-12-22 — Robotics collateral valuation and monitoring](reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md) (draft; coverage audit, lender methods, specialist competitors and appraisal/inspection alternatives; recurring AMR/forklift monitoring is a separate unvalidated candidate; [original and verification limits](sources/2026-12-22-robotics-finance-collateral/README.md))
+- [2026-12-22 — Robotics finance: opportunities, MVP and ideal customers](reports/finance/2026-12-22-robotics-finance-opportunity-summary.md) (draft; under-600-word synthesis, proposed MVP iterations, ICP qualities, discovery channels and checked references; offers remain unvalidated)
 - [2026-12-22 — Loss evidence layer (idea 1): deep dive](reports/2026-12-22-loss-evidence-deep-dive.md) (draft; change and test before building. Existing sensors cover few water claims; slip-and-fall has better evidence of need but a crowded field; sell a preserved record, not a verdict, to operators that carry their own losses. Includes a 12-call plan with go/stop rules. [Notes](sources/2026-12-22-loss-evidence-deep-dive-notes/))
 - [2026-12-21 — Robotics lifecycle service requests](reports/services/2026-12-21-robotics-lifecycle-service-requests.md) (draft; imported 270-record, 15-stage demand map and 109-source directory; separates application projects, repeatable services and software hypotheses; preserves the revised site-readiness assessment; [spreadsheet and discussion](sources/2026-12-21-robotics-lifecycle-requests/README.md); December 18 statuses not revalidated)
 - [2026-12-21 — Robotics data primer](reports/robotics-data/2026-12-21-robotics-data-primer.md) (draft; vocabulary, buyer workflows, quality dimensions, alternatives and contribution economics; [living map](assumptions/robotics-data.md) separates 30 imported hypothesis families into 32 claims plus an expansion hypothesis; nine context cards kept separate; [supplied originals](sources/2026-12-21-robotics-data-assumption-maps/README.md))
