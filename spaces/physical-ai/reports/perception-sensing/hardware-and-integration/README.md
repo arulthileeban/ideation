@@ -6,6 +6,7 @@ Research on whether a sensing setup can observe the required physical condition,
 
 | Document | Purpose |
 | --- | --- |
+| [2026-12-22 - Machine vision engineering and revalidation](2026-12-22-machine-vision-engineering-and-revalidation.md) | Additional supplied research: six business formats, feasibility-to-revalidation workflow, checked competitors, partner responsibilities and illustrative margins |
 | [2026-12-22 - Hardware requirements and delivery models](2026-12-22-hardware-requirements-and-delivery.md) | Separates analysis of existing recordings, integration of available sensing hardware and development of new hardware; defines qualification and cost questions |
 | [Request-workbook comparison](../2026-12-22-perception-request-comparison.md) | Hardware-related scopes, original request IDs, commercial terms and evidence limits |
 

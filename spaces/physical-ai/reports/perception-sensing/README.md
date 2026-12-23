@@ -10,6 +10,7 @@ Research on interpreting physical sensor data and checking whether perception-de
 | --- | --- |
 | [2026-12-22 - Request-workbook comparison](2026-12-22-perception-request-comparison.md) | All 24 perception records, cross-category screening, exact row locators, commercial distinctions and selected source checks |
 | [Hardware and integration](hardware-and-integration/README.md) | Focused hardware research: observability, equipment, installation, calibration, ownership and delivery economics |
+| [2026-12-22 - Machine vision engineering and revalidation](hardware-and-integration/2026-12-22-machine-vision-engineering-and-revalidation.md) | Follow-up on engineering automation, feasibility labs, verification kits and repeat revalidation; selected competitor checks and evidence limits |
 | [Original six-page market map](../../sources/2026-12-22-perception-sensing/Perception_Market_Map.pdf) | Selective map of 60 organizations across 12 segments, competitive comparison and company profiles with clickable sources |
 | [Searchable market map](../../sources/2026-12-22-perception-sensing/market-map.md) | Imported organization/product descriptions and exact source links; not a blanket revalidation |
 | [Original discussion and provenance](../../sources/2026-12-22-perception-sensing/README.md) | Supplied request examples, hypotheses, pricing illustrations, integrity checks and instruction boundary |
@@ -47,7 +48,7 @@ Keep reference measurement, deployment acceptance, release regression and contin
 
 ## Working interpretation
 
-The [request-workbook comparison](2026-12-22-perception-request-comparison.md) shifts the proposed initial emphasis toward industrial optics qualification, inspection evidence connected to maintenance/repair, and task-specific validation/data services. Picking audits and continuous monitoring remain discovery hypotheses. Explore whether independent evidence of what physically happened changes a costly release, acceptance or remediation decision. Generic drift alerts, failure summaries and incident-to-regression tooling already face substantial documented competition; the synthesis does not establish a missing feature or market gap.
+The [request-workbook comparison](2026-12-22-perception-request-comparison.md) shifts the proposed initial emphasis toward industrial optics qualification, inspection evidence connected to maintenance/repair, and task-specific validation/data services. The [hardware-opportunity follow-up](hardware-and-integration/2026-12-22-machine-vision-engineering-and-revalidation.md) develops engineering automation for vision integrators and change-triggered inspection revalidation, with partner-operated testing and verification kits as additional formats. Picking audits and continuous monitoring remain discovery hypotheses. Explore whether independent evidence of what physically happened changes a costly release, acceptance or remediation decision. Generic drift alerts, failure summaries and incident-to-regression tooling already face substantial documented competition; the synthesis does not establish a missing feature or market gap.
 
 | Related area | Decision and boundary |
 | --- | --- |
