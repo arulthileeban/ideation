@@ -1,6 +1,6 @@
 # Robotics services: current assumption register
 
-- **Updated:** 2026-12-21
+- **Updated:** 2026-12-22
 - **Research stage:** unvetted; experiment designs only, no tests run
 - **Scope:** Three related maps containing separate offers. These are working hypotheses, not additions to the potential-ideas list or portfolio decisions.
 - **Source:** [Supplied PDF and background](../sources/2026-12-21-robotics-assumption-maps/README.md).
@@ -57,7 +57,9 @@ Every row is `critical` unless marked `later`. The conclusion for every row is `
 
 ## B. Funding evidence and residual valuation
 
-Every row is `critical` unless marked `later`; every conclusion is `untested` as of 2026-12-21. Approval, draw release and monitoring need separate rows once the actual finance workflow is chosen. A faster submission alone does not establish earlier cash receipt.
+Every row is `critical` unless marked `later`; every conclusion is `untested` as of 2026-12-22. Approval, draw release and monitoring need separate rows once the actual finance workflow is chosen. A faster submission alone does not establish earlier cash receipt.
+
+The [2026-12-22 collateral supplement](../reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md) adds checked lender practices, specialist competitors and appraisal/inspection alternatives. It also records recurring cross-OEM AMR/autonomous-forklift monitoring as a separate unvetted candidate. B-V still means a one-off industrial-arm net-recovery file; the new context does not validate B-V1–V4 or establish monitoring demand/data access. Select a monitoring segment and decision before defining its own test claims.
 
 | ID / offer | Claim to test in the initial segment | Evidence strength / source | Next test or dependency |
 | --- | --- | --- | --- |
@@ -112,5 +114,6 @@ All context cards were inspected in the supplied PDF on 2026-12-21; linked prima
 | Date | Assumption / previous state | New state / evidence | Effect on offer / next action |
 | --- | --- | --- | --- |
 | 2026-12-21 | No repository register for the supplied maps | Imported 30 hypotheses; all untested; context separated | Draft A-T1, B-T1 and C-T1 before choosing paid pilots; no portfolio decision |
+| 2026-12-22 | B-V1–V4: indirect/none, untested; monitoring not a defined offer | Added [collateral research context](../reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md); evidence strengths/conclusions unchanged | Compare specialist/internal/OEM alternatives and qualify retained recovery risk; recurring AMR/forklift monitoring remains a separate candidate |
 
 For each completed test, add a dated report and a new log row. Record raw counts, independent firms, contrary observations and the limits of the result. Revise the live row and quadrant view together; preserve older reports and old wording when splitting or reformulating claims.
