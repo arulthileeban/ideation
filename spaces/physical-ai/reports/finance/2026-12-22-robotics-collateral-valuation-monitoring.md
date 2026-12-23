@@ -23,7 +23,7 @@ What does the supplied collateral research add to the existing finance work, and
 | Topic | Previous coverage / addition |
 | --- | --- |
 | Leasing, RaaS funding and risk allocation | Covered in the [value chain](2026-12-18-robotics-financing-value-chain.md). |
-| Contract → asset → acceptance → invoice → cash; Hardfin/Fox | Covered in [information requirements](2026-12-18-financing-information-requirements.md) and the [opportunity summary](2026-12-22-robotics-finance-opportunity-summary.md). |
+| Contract → asset → acceptance → invoice → cash; Hardfin/Fox | Covered in [information requirements](2026-12-18-financing-information-requirements.md). |
 | Removal, repairs, transferable software, OEM continuity and net recovery | Covered; the new appraisal material adds valuation premises and battery/condition detail. |
 | Internal valuation processes and monitoring alternatives | Partial: existing lease inspection rights; missing comparative operating-practice map. |
 | Four specialist competitors; independent appraisal/inspection alternatives | Missing from the finance reports and source notes. |
@@ -62,7 +62,7 @@ All external checks: **2026-12-22**. Undated pages unless specified. Provider de
 
 | ID / claim | Source | Source date / limitation |
 | --- | --- | --- |
-| E0: supplied claims, coverage comparison and proposals | [Original and provenance](../../sources/2026-12-22-robotics-finance-collateral/README.md); the three existing finance reports linked above; [portfolio-servicing hypothesis](../../sources/2026-12-18-robotics-financing-notes/production-and-risk.md#opportunity-hypotheses-analysis-unvalidated); [Map B](../../assumptions/robotics-services.md#b-funding-evidence-and-residual-valuation) | Imported/compared 2026-12-22; source text is not independent verification. Unchecked anecdotes listed in provenance. |
+| E0: supplied claims, coverage comparison and proposals | [Original and provenance](../../sources/2026-12-22-robotics-finance-collateral/README.md); the existing finance reports linked above; [portfolio-servicing hypothesis](../../sources/2026-12-18-robotics-financing-notes/production-and-risk.md#opportunity-hypotheses-analysis-unvalidated); [Map B](../../assumptions/robotics-services.md#b-funding-evidence-and-residual-valuation) | Imported/compared 2026-12-22; source text is not independent verification. Unchecked anecdotes listed in provenance. |
 | E1: internal residual valuation | [DLL Annual Report 2024, p.62](https://www.dllgroup.com/en/-/media/Project/Dll/Global/Documents/Annual-Reports/2024/DLL-Annual-Report-2024.pdf#page=62) | FY2024; historical disclosure, not the latest report or robot-only practice. |
 | E2: expert/vendor/customer inputs | [NFS-hosted NEFA article, p.19](https://www.nfscapital.com/wp-content/uploads/2019/11/Robotics-article-NEFA-Final.pdf) | May/June 2019; historical practitioner interview. |
 | E3: financed robots and OEM monitoring | [Xingtai announcement](https://www.xtkg.com/col255/3064.html) | 2026-09-22; financing group's transaction account, not independent performance evidence. |
