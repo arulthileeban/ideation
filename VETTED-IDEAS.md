@@ -9,6 +9,7 @@ Ideas that have been through a desk-research deep dive. Each is either queued fo
 | 1 | [Incident evidence record](#1-incident-evidence-record) | [Physical AI](spaces/physical-ai/) | 2026-12-22 | Not started | [Potential idea 1](POTENTIAL-IDEAS.md#1-loss-evidence-layer-for-commercial-insurers) |
 | 2 | [Visit a live place](#2-visit-a-live-place) | None yet; outside the active spaces | 2026-12-22 | On hold until the open problems below are worked through | Direct proposal |
 | 3 | [Evening promises list](#3-evening-promises-list) | None yet; outside the active spaces | 2026-12-22 | On hold until the two-week self-test is done | Direct proposal |
+| 4 | [Drone position checker](#4-drone-position-checker) | [Physical AI](spaces/physical-ai/) | 2026-12-22 | Not started | Direct proposal, combined with [potential idea 3](POTENTIAL-IDEAS.md#3-position-trust-layer-for-drones-and-robots) |
 
 ## 1. Incident evidence record
 
@@ -95,3 +96,27 @@ Started as "a phone app that captures your day in the background and keeps only 
 - **Confidence:** medium that the problem is real; low that people will pay (opinion).
 - **Next step:** the [two-week self-test](research/2026-12-22-evening-promises-self-test.md). Drop the idea if captured facts do not beat a ten-minute typed page.
 - **Evidence:** R-numbers refer to the [phone-context deep dive](research/2026-12-22-phone-context-deep-dive.md).
+
+## 4. Drone position checker
+
+Proposed as "a non-GPS image-processing positioning system" for drones flying where GPS is jammed or faked.
+
+**Scope chosen on 2026-12-22: the checker, not another positioning system.** The need is real, but positioning itself is crowded and partly free. The checker proves when a position can be trusted, which is the core of potential idea 3. Navigation only; targeting and weapon guidance are out of scope.
+
+- **One line:** when a drone flies without GPS, tell it whether the position it is being given can be trusted, whichever vendor's system supplies it.
+- **Problem:** without GPS, drones drift, crash or get grounded. Camera systems help, but some are confidently wrong by kilometres (G03).
+- **Product (hypothesis):** a checker that works with any vendor's positioning system and answers trusted, degraded or unknown, with evidence. Free positioning code is the first system to check.
+- **First buyer (hypothesis):** a smaller maker of fixed-wing survey, mapping or cargo drones that has no camera positioning of its own.
+- **Price to test:** a paid test at US$15,000–25,000, then US$1,500–5,000 per aircraft.
+- **Best evidence for it:**
+  - Drone crashes and a port flight ban were reported in Lithuania in 2025 (G05).
+  - ESA is funding camera guidance for inspection drones under jamming (G06).
+  - No independent comparison of commercial systems was found (G07).
+- **Biggest risks:**
+  - No buyer was found who pays for checking separately from positioning.
+  - Vydar, Palantir, Vermeer and others could add a trust signal. A basic one is already free (G08).
+  - Ownership, citizenship and export rules may close some funding and customers (G04).
+  - No map licence was found that clearly allows storing images on customers' drones (G03).
+- **Confidence:** high that the need exists in defence; low that a small team can sell a separate checker (opinion).
+- **Outreach test:** 15 interviews, then a recordings-only test, using the [test plan and stop rules](spaces/physical-ai/reports/2026-12-22-camera-positioning-deep-dive.md#the-next-test). Stop if two or fewer of 15 can show a GPS failure or lost sale in the past year, or if nobody pays a deposit.
+- **Evidence:** G-numbers refer to the [camera positioning deep dive](spaces/physical-ai/reports/2026-12-22-camera-positioning-deep-dive.md).

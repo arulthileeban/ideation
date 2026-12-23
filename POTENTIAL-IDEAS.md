@@ -87,6 +87,7 @@ Being on this list is not a portfolio status. Shortlisting, parking and rejectin
 ## 3. Position trust layer for drones and robots
 
 - **Added:** 2026-12-19
+- **Status:** its position-checking part is desk-vetted and listed as [vetted idea 4](VETTED-IDEAS.md#4-drone-position-checker) (2026-12-22). The [deep dive](spaces/physical-ai/reports/2026-12-22-camera-positioning-deep-dive.md#7-corrections-to-earlier-notes) corrects two claims below, on vendor security and the 252 m error.
 - **Space:** [Physical AI](spaces/physical-ai/)
 - **Pitch:** One vendor-neutral software layer between a vehicle's position sources and its autopilot. It answers two questions: can this position be trusted right now, and can we prove later what happened? It folds five jobs that nobody was found selling into one product:
   - cross-check GPS, camera and inertial outputs from different vendors and say which to trust;
