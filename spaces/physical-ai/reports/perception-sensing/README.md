@@ -40,6 +40,23 @@ Choose one buyer, asset class and action when assessing an offer. See the [reque
 
 Keep reference measurement, deployment acceptance, release regression and continuous monitoring distinct. Start with the [request comparison](2026-12-22-perception-request-comparison.md) for scoped validation/data work, the [regression-acceptance record](../../ideas/manipulation-regression-acceptance.md) for release decisions, and the [original synthesis](2026-12-22-perception-sensing-opportunity-summary.md) for checked competitive overlap and outcome-evidence limits. Physical trial access and suitable sensing belong in the [hardware assessment](hardware-and-integration/2026-12-22-hardware-requirements-and-delivery.md).
 
+## Buyer qualification and discovery
+
+Consolidated on **2026-12-22**. These profiles are discovery hypotheses, not purchasing evidence or an adopted ranking. The request comparison gives greater current emphasis to industrial optics/inspection work; OEM/RaaS and warehouse profiles preserve the earlier outcome-verification hypothesis.
+
+| Proposed ICP / roles | Qualifying qualities | Discovery channels |
+| --- | --- | --- |
+| **Industrial vision integrators/consultancies.** Delivery, service or engineering director/owner. | Repeated inspection setups or similar cells; optics expertise; acceptance/retesting and maintenance obligations; own troubleshooting/rework costs; customer data permission and an external-work budget. | [A3 company directory](https://www.automate.org/companies), Robotics/Vision and integrator filters; installed-base cases, support offerings and specialist contract listings. Verify repeat volume and viable delivery rates. |
+| **Asset inspection/maintenance operators.** Inspection, maintenance or quality lead with procurement authority. | Repeated surveys; owned repair/work-order process; human review capacity; measurable errors; site/data access and a responsible acceptance owner. | Transit/utility procurement portals, condition-assessment notices and inspection-provider customer cases linked in the request comparison. |
+| **Robotics OEMs/RaaS and perception teams.** Perception/robotics engineering with field operations. | Repeated deployments or a funded validation/reference-data gap; bear intervention/warranty costs; synchronized logs and observable outcomes; explicit acceptance criteria, trial/data access, release deadline and budget owner. | [YC robotics directory](https://www.ycombinator.com/companies/industry/robotics); company perception, reliability and deployment vacancies; workbook Sources directory; simulation/evaluation contracts and procurement notices. |
+| **Conditional: multi-site warehouse/3PL operators.** Automation or fulfillment-quality lead. | Mixed automation; costly shipping errors or rework; downstream scans, weights or inspections; a central team with authority to reconcile vendor records and obtain access. | Operator deployment announcements and automation-vendor customer cases; trace the central automation function. The [DHL/SVT account](https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-accelerates-automation-deployments-with-svt-robotics-softbot-platform.html) illustrates an operator-owned deployment account, not demand for an outside audit. |
+
+Require a costly decision, budget ownership and an unmet need beyond configured current tools. Listings, hiring, certifications, deployments, pilot duration and repeated tasks do not establish repeat purchasing. Discovery reference checks were recorded on 2026-12-22; DHL's source is dated 2026-03-16 and is company-reported deployment evidence. Reusing these channels is not a new live availability check.
+
+### Proposed pilot measurements
+
+For a proposed paid pilot, use representative operating conditions and independently reviewed reference samples, including reported successes. Compare with the best applicable configured alternative. Record false alarms and missed errors on that reviewed sample, review/engineering time, full delivery cost, integration effort and repeat payment. Retain uncertainty and unresolved cases; these are proposed measurements, not results or universal pass thresholds.
+
 ## Earlier assessments
 
 | Document | Historical context |
