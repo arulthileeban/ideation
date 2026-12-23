@@ -29,6 +29,7 @@ These are research interpretations, not validated opportunities or portfolio dec
 - [Site readiness and ROI](../2026-12-18-site-readiness-and-roi.md)
 - [Robotics services assumption-map review](../2026-12-21-robotics-assumption-map-review.md)
 - [Robotics data](../robotics-data/README.md): collection, labeling and quality assurance
+- [Perception and sensing](../perception-sensing/README.md): expands the perception request category into outcome-verification hypotheses and a supplied competitor map; monitoring demand remains unvalidated
 - [Finance](../finance/README.md): financing, funding evidence and valuation
 - [Physical AI overview](../../README.md)
 

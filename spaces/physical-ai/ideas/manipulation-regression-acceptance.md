@@ -1,6 +1,6 @@
 # Manipulation regression acceptance — scorecard
 
-- **Updated:** 2026-12-15
+- **Updated:** 2026-12-22
 - **Research stage:** unvetted
 - **Portfolio status:** exploring
 - **Domain assessment:** [2026-12-15 — Physical AI](../reports/2026-12-15-domain-evaluation.md)
@@ -15,6 +15,8 @@ Current alternatives to investigate are scripts, manual physical trials and exis
 **Competitive update:** The [deeper comparison](../reports/2026-12-15-competitive-landscape.md) identifies direct overlap from Foxglove's documented grasp-regression workflow, SignalFlag's evaluation orchestration and Roboto's failure-analysis workflows. The generic incident-to-regression product is insufficiently differentiated on current evidence. A task-specific physical acceptance requirement could change the assessment, but its existence, procurement path and advantage over existing tools are unknown. Keep this record for traceability, not as a selected product.
 
 ## Assessment
+
+**Related research, 2026-12-22:** The [perception and sensing synthesis](../reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md) adds a supplied market map and selected primary-source checks of model monitoring, grasp investigation, outcome measurement and release evaluation. It refines the discovery question toward independently observed outcomes tied to a costly decision; it supplies no customer validation and does not change this record's scores, stage or competitive gate.
 
 `U` means unknown. All available evidence is desk research; no interview, data trial or sale has been completed. Each row links the dated assessment and its evidence register.
 

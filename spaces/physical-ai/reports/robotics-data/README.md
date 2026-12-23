@@ -24,6 +24,8 @@ These USD prices and margin assumptions come from the supplied material and rema
 
 ## Current scope
 
+The [perception and sensing track](../perception-sensing/README.md) examines operational task outcomes and verification of fixes. It overlaps outcome labels and targeted collection, while the data offers here focus on recording acceptance, labeling and filling evidence gaps.
+
 The working documents cover the primer, assumptions and evidence gaps. Test planning is deferred at the user's request. The original source material is preserved, including its proposed experiments.
 
 The source's code and interactive board were not supplied; its synthetic results were not reproduced. No outreach, hardware collection or purchasing was performed. Dated reports preserve the research context; the living map records current assumptions and their evidence.

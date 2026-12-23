@@ -12,6 +12,7 @@ Additional Physical AI and robotics material is being consolidated here:
 - [Physical AI + robotics spreadsheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1HFNSJhTYCVmszfInZIzX1CcxlUzVP6ErLp8_U4Kq8mo/edit?gid=0#gid=0)
 - [Robotics data folder and primer](reports/robotics-data/README.md): quality assurance, labeling and targeted collection, with a [current assumption map](assumptions/robotics-data.md); test planning deferred.
 - [Robotics services and lifecycle demand](reports/services/README.md): summary of supplied service requests, with the [original spreadsheet](sources/2026-12-21-robotics-lifecycle-requests/Robotics_Lifecycle_Requests.xlsx), including its reusable Sources directory; historical opportunity statuses, unvalidated startup hypotheses.
+- [Perception and sensing](reports/perception-sensing/README.md): proposed physical outcome verification, MVP and buyer criteria; supplied [60-organization market map](sources/2026-12-22-perception-sensing/market-map.md), preserved originals and selected primary-source checks; differentiation and demand unvalidated.
 - [Robotics finance, lending and insurance](reports/finance/README.md): lending/leasing opportunities, underwriting and insurance requirements, performance guarantees, plus [collateral valuation and monitoring](reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md), checked competitors and [preserved supplied research](sources/2026-12-22-robotics-finance-collateral/README.md); all offers unvalidated.
 
 ## Assessments
@@ -64,6 +65,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 | Idea / angle | Proposed buyer and workflow | Record / research stage |
 | --- | --- | --- |
 | Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, generic product insufficiently differentiated |
+| Independent perception outcome verification | OEM/RaaS engineering and operations leads; reconciling physical outcomes with robot reports before a release or remediation decision | [Perception and sensing synthesis](reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md); overlaps regression acceptance and data labels; unvetted, no missing requirement or budget established |
 | Material-handling exception diagnosis | OEM support/operations lead; investigating recurring stops | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Repeated-cell commissioning evidence | Integrator delivery director; preparing comparable cell acceptance and sign-off | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Independent robot-data QA | Data operations / batch-acceptance lead; reviewing a delivery or supplier decision beyond existing checks | [Primer and assumption map](reports/robotics-data/README.md); unvetted, access and incremental value unknown |
@@ -76,7 +78,9 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 Finance, lending and insurance research is grouped in [reports/finance/](reports/finance/README.md).
 Robotics data research is grouped in [reports/robotics-data/](reports/robotics-data/README.md).
 Robotics services and lifecycle demand are grouped in [reports/services/](reports/services/README.md).
+Perception and sensing research is grouped in [reports/perception-sensing/](reports/perception-sensing/README.md).
 
+- [2026-12-22 — Perception and sensing: opportunities, MVP and ideal customers](reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md) (draft; imported request context and 60-organization market map, selected primary-source checks, proposed outcome-verification wedge and buyer criteria; no customer validation; [originals and provenance](sources/2026-12-22-perception-sensing/README.md))
 - [2026-12-22 — Robotics collateral valuation and monitoring](reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md) (draft; coverage audit, lender methods, specialist competitors and appraisal/inspection alternatives; recurring AMR/forklift monitoring is a separate unvalidated candidate; [original and verification limits](sources/2026-12-22-robotics-finance-collateral/README.md))
 - [2026-12-22 — Robotics finance: opportunities, MVP and ideal customers](reports/finance/2026-12-22-robotics-finance-opportunity-summary.md) (draft; under-600-word synthesis, proposed MVP iterations, ICP qualities, discovery channels and checked references; offers remain unvalidated)
 - [2026-12-22 — Loss evidence layer (idea 1): deep dive](reports/2026-12-22-loss-evidence-deep-dive.md) (draft; change and test before building. Existing sensors cover few water claims; slip-and-fall has better evidence of need but a crowded field; sell a preserved record, not a verdict, to operators that carry their own losses. Includes a 12-call plan with go/stop rules. [Notes](sources/2026-12-22-loss-evidence-deep-dive-notes/))

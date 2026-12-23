@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | 2026-12-22 — [Finance, lending and insurance](spaces/physical-ai/reports/finance/README.md): [opportunities](spaces/physical-ai/reports/finance/2026-12-22-robotics-finance-opportunity-summary.md), [collateral valuation and monitoring](spaces/physical-ai/reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md); [loss evidence deep dive](spaces/physical-ai/reports/2026-12-22-loss-evidence-deep-dive.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | 2026-12-22 — [Perception and sensing](spaces/physical-ai/reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md); [Finance, lending and insurance](spaces/physical-ai/reports/finance/README.md): [opportunities](spaces/physical-ai/reports/finance/2026-12-22-robotics-finance-opportunity-summary.md), [collateral valuation and monitoring](spaces/physical-ai/reports/finance/2026-12-22-robotics-collateral-valuation-monitoring.md); [loss evidence deep dive](spaces/physical-ai/reports/2026-12-22-loss-evidence-deep-dive.md) |
 
 ### Archived
 
@@ -34,6 +34,8 @@ IoT + smart homes and Physical AI have separate desk-research domain assessments
 The upstream [2026-12-16 smart-home assessment](archive/iot-smart-homes/reports/2026-12-16-smart-home-domain-evaluation-validated.md), authored under the former combined scope, is preserved in the IoT space alongside the separate analyses. The other software and Audio AI spaces also include the new 2026-12-16 assessments shown above.
 
 The newer problem reports draw on a [shared 100-source evidence corpus](research/README.md): 50 sources and 13 reported-problem groups per space. References include consulting/research guidance, named case accounts, forums, issue trackers and support/lifecycle notices. Resolved examples, vendor claims, source-access limits and independent-evidence limits are explicit; public problem evidence does not validate demand for a new product.
+
+The [perception and sensing folder](spaces/physical-ai/reports/perception-sensing/README.md) adds a supplied 60-organization market map and a dated opportunity synthesis. It connects physical outcome verification with the existing data, maintenance and regression-acceptance research; differentiation, buyer demand and pricing remain unvalidated.
 
 ### Boundary between the two physical-world spaces
 
