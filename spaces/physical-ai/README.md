@@ -12,6 +12,7 @@ Additional Physical AI and robotics material is being consolidated here:
 - [Physical AI + robotics spreadsheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1HFNSJhTYCVmszfInZIzX1CcxlUzVP6ErLp8_U4Kq8mo/edit?gid=0#gid=0)
 - [Robotics data folder and primer](reports/robotics-data/README.md): quality assurance, labeling and targeted collection, with a [current assumption map](assumptions/robotics-data.md); test planning deferred.
 - [Robotics services and lifecycle demand](reports/services/README.md): summary of supplied service requests, with the [original spreadsheet](sources/2026-12-21-robotics-lifecycle-requests/Robotics_Lifecycle_Requests.xlsx), including its reusable Sources directory; historical opportunity statuses, unvalidated startup hypotheses.
+- [Perception and sensing](reports/perception-sensing/README.md): proposed physical outcome verification, MVP and buyer criteria; supplied [60-organization market map](sources/2026-12-22-perception-sensing/market-map.md), preserved originals and selected primary-source checks; differentiation and demand unvalidated.
 
 ## Assessments
 
@@ -63,6 +64,7 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 | Idea / angle | Proposed buyer and workflow | Record / research stage |
 | --- | --- | --- |
 | Manipulation regression acceptance | Head of autonomy/engineering; evaluating whether a policy update regresses known items or configurations | [Living scorecard](ideas/manipulation-regression-acceptance.md); unvetted, generic product insufficiently differentiated |
+| Independent perception outcome verification | OEM/RaaS engineering and operations leads; reconciling physical outcomes with robot reports before a release or remediation decision | [Perception and sensing synthesis](reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md); overlaps regression acceptance and data labels; unvetted, no missing requirement or budget established |
 | Material-handling exception diagnosis | OEM support/operations lead; investigating recurring stops | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Repeated-cell commissioning evidence | Integrator delivery director; preparing comparable cell acceptance and sign-off | [Domain assessment](reports/2026-12-15-domain-evaluation.md#buyerproblem-opportunities); unvetted |
 | Independent robot-data QA | Data operations / batch-acceptance lead; reviewing a delivery or supplier decision beyond existing checks | [Primer and assumption map](reports/robotics-data/README.md); unvetted, access and incremental value unknown |
@@ -75,7 +77,9 @@ All candidates remain hypotheses. The dated assessment compares buyer workflows,
 Finance research is grouped in [reports/finance/](reports/finance/README.md).
 Robotics data research is grouped in [reports/robotics-data/](reports/robotics-data/README.md).
 Robotics services and lifecycle demand are grouped in [reports/services/](reports/services/README.md).
+Perception and sensing research is grouped in [reports/perception-sensing/](reports/perception-sensing/README.md).
 
+- [2026-12-22 — Perception and sensing: opportunities, MVP and ideal customers](reports/perception-sensing/2026-12-22-perception-sensing-opportunity-summary.md) (draft; imported request context and 60-organization market map, selected primary-source checks, proposed outcome-verification wedge and buyer criteria; no customer validation; [originals and provenance](sources/2026-12-22-perception-sensing/README.md))
 - [2026-12-22 — Loss evidence layer (idea 1): deep dive](reports/2026-12-22-loss-evidence-deep-dive.md) (draft; change and test before building. Existing sensors cover few water claims; slip-and-fall has better evidence of need but a crowded field; sell a preserved record, not a verdict, to operators that carry their own losses. Includes a 12-call plan with go/stop rules. [Notes](sources/2026-12-22-loss-evidence-deep-dive-notes/))
 - [2026-12-21 — Robotics lifecycle service requests](reports/services/2026-12-21-robotics-lifecycle-service-requests.md) (draft; imported 270-record, 15-stage demand map and 109-source directory; separates application projects, repeatable services and software hypotheses; preserves the revised site-readiness assessment; [spreadsheet and discussion](sources/2026-12-21-robotics-lifecycle-requests/README.md); December 18 statuses not revalidated)
 - [2026-12-21 — Robotics data primer](reports/robotics-data/2026-12-21-robotics-data-primer.md) (draft; vocabulary, buyer workflows, quality dimensions, alternatives and contribution economics; [living map](assumptions/robotics-data.md) separates 30 imported hypothesis families into 32 claims plus an expansion hypothesis; nine context cards kept separate; [supplied originals](sources/2026-12-21-robotics-data-assumption-maps/README.md))
