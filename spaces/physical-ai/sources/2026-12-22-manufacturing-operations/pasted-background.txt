@@ -1,0 +1,153 @@
+I broke these four categories down into 24 distinct problems that could become startup opportunities, based on 178 job descriptions across 102 robotics company profiles.
+
+The spreadsheet includes individual job descriptions, potential services, target buyers, monetization models, success metrics, barriers to entry and four proposed customer pilots.
+
+One important distinction is that the original 49, 42, 38 and 36 represent companies hiring within each broad category. They indicate where companies spend resources, but willingness to outsource still needs validation.
+1. Field service & support
+The fundamental problem is keeping robots operational after customers purchase or lease them.
+
+Imagine a company with 500 warehouse robots across 30 warehouses. Robots experience mechanical failures, software errors, sensor degradation and environmental changes. Each incident potentially requires engineering time, technician travel and replacement parts.
+
+Formic explicitly hires engineers to investigate recurring failures across its fleet, reduce repeat technician visits and identify permanent product fixes. job-boards.greenhouse.io
+Specific problem	Roles*	Potential startup or service
+Remote troubleshooting	10	Analyze logs, error codes, video and maintenance history to diagnose failures remotely.
+Recurring failures	7	Identify common failure patterns across customers and determine which repairs actually worked.
+Preventive maintenance	10	Determine when components need servicing based on usage and operating conditions.
+On-site repairs	14	Recommend replacement parts, tools and repair procedures before technicians travel.
+Service coordination	7	Automate technician dispatch, escalation and repair documentation.
+Returned equipment inspection	2	Diagnose returned robots and determine repair, refurbishment or replacement requirements.
+Particularly interesting opportunity — recurring failure investigation
+Consider the following hypothetical service history.
+Robot	Incident	Action taken
+R101	Stops while docking	Restarted
+R204	Charging failure	Battery replaced
+R305	Cannot align with charger	Sensor recalibrated
+R101	Stops while docking again	Technician dispatched
+These could all originate from the same underlying issue, such as a particular docking station component.
+
+A service could consolidate these incidents, identify common conditions, investigate potential causes and verify which repairs prevent recurrence.
+- Buyer: Head of Field Service or Customer Operations.
+- Revenue: Monthly fee per deployed fleet.
+- Value: Fewer technician visits, less downtime and lower warranty expenses.
+- Main challenge: Access to sufficiently detailed maintenance and robot operating data.
+2. Deployment & integration
+The fundamental problem is getting a robot from a successful demonstration to a functioning customer installation.
+
+A robot that works perfectly in the manufacturer's facility may struggle at a customer facility because of physical infrastructure, network configuration, workflow differences or existing machinery.
+
+Mytra's deployment engineering responsibilities include infrastructure checks, construction quality, integration verification and customer acceptance testing. ats.rippling.com
+Specific problem	Roles*	Potential startup or service
+Application feasibility	7	Assess whether a customer's workflow can actually be automated.
+Site readiness	8	Verify dimensions, infrastructure, connectivity and physical constraints before installation.
+Deployment scheduling	8	Coordinate construction, equipment delivery, contractors and customer prerequisites.
+Installation and configuration	12	Automate repeatable configuration, mapping, calibration and interface checks.
+Acceptance testing	5	Verify that installed robots meet contractual performance requirements and generate evidence.
+Post-installation performance	8	Investigate why deployed robots fail to achieve promised productivity.
+Particularly interesting opportunity — automated acceptance testing
+Suppose a warehouse purchases a robotic picking system with the following hypothetical requirements.
+Requirement	Expected	Actual
+Picks per hour	500	420
+Successful picks	99%	96%
+Operational availability	98%	94%
+Human interventions per shift	≤5	17
+Your service could collect operational evidence, identify failed requirements, investigate performance gaps and generate an acceptance report.
+
+This could expand into continuous performance monitoring after installation.
+
+Why I find this more interesting than standalone site readiness: readiness happens before installation, whereas performance verification can recur after software updates, equipment changes, facility expansions and performance disputes.
+
+The best initial customer would likely be an integrator deploying the same category of robot repeatedly across multiple facilities.
+3. Testing & reliability
+The fundamental problem is discovering whether robots will fail before customers experience those failures.
+
+Robotics testing is particularly difficult because software interacts with unpredictable physical environments.
+
+Pickle Robot reports that physically preparing a trailer for testing can take up to two hours, while a simulated test takes approximately 30 minutes and can run in parallel with others. Pickle Robot
+Specific problem	Roles*	Potential startup or service
+Failure reproduction	3	Reconstruct real-world failures from recorded operating data.
+Regression testing	8	Automatically test whether software updates break existing functionality.
+Hardware durability	9	Evaluate component wear, degradation and expected operating life.
+Test equipment reliability	9	Detect faulty test fixtures, inaccurate measurements and incorrect test failures.
+Validation coverage	8	Identify scenarios, environments and operating conditions that remain untested.
+Subsystem fault isolation	5	Determine whether failures originate in hardware, firmware, perception or controls.
+Particularly interesting opportunity — converting real-world failures into automated tests
+Imagine a delivery robot repeatedly fails when encountering a reflective glass door under certain lighting conditions.
+
+A potential service would perform the following work.
+1. Collect sensor recordings and robot logs.
+2. Reconstruct the operating conditions.
+3. Reproduce the failure in simulation or a controlled physical environment.
+4. Verify that an engineering fix resolves it.
+5. Add the scenario to a permanent automated testing suite.
+6. Run that test against every subsequent software release.
+The accumulation of validated failure scenarios could become a valuable proprietary dataset, subject to customer data rights.
+
+The biggest limitation is that certain mechanical, friction-related, sensor and environmental interactions require physical testing. Simulation cannot reliably reproduce every failure.
+4. Manufacturing & assembly
+The fundamental problem is producing large quantities of consistent, functional robots economically.
+
+A company capable of building ten working prototypes may encounter entirely different problems when manufacturing 1,000 units.
+
+Figure reports more than 50 in-process inspection points and over 80 functional verification tests per robot. It reported an end-of-line first-pass yield above 80%, compared with 99.3% for its battery line. figure.ai
+Specific problem	Roles*	Potential startup or service
+Prototype-to-production transfer	5	Identify inconsistencies between engineering designs and manufacturing instructions.
+Assembly bottlenecks	7	Analyze production steps and identify labor-intensive or slow operations.
+Production yield and rework	7	Determine why robots fail manufacturing tests and require additional work.
+Production stoppages	5	Investigate recurring manufacturing equipment interruptions.
+Manufacturing costs and capacity	8	Identify production constraints, expensive processes and tooling improvements.
+Component traceability	6	Track which components, suppliers and revisions contributed to defective units.
+Particularly interesting opportunity — automated production defect investigation
+Imagine a manufacturer produces 1,000 robots monthly.
+Production metric	Hypothetical result
+Robots manufactured	1,000
+Passed on first attempt	850
+Required rework or retesting	150
+Average additional cost per affected robot	$400
+Monthly additional cost	$60,000
+Annual additional cost	$720,000
+Your service could join manufacturing records, inspection results, supplier batches, assembly stations and component serial numbers.
+
+It might discover that a disproportionate number of failures involve actuators from one supplier batch or one assembly station.
+
+Reducing those additional costs by 30% would represent $216,000 in annual savings in this illustrative example.
+
+This also connects directly to the robotics supply chain opportunity you've been exploring.
+5. Which opportunities would I prioritize?
+My preliminary ranking assumes a small startup seeking a service-first business that can gradually become software, with limited upfront hardware investment.
+Rank	Opportunity	Recurring revenue potential	Hardware dependency	Initial attractiveness
+1	Recurring field failure investigation	High	Low	Very high
+2	Production defect and rework investigation	High	Low–medium	Very high
+3	Production line stoppage investigation	High	Low–medium	High
+4	Automated acceptance testing	Medium–high	Medium	High
+5	Component and supplier defect traceability	High	Low	High
+6	Real-world failure reproduction	High	Medium–high	High
+7	Site readiness verification	Medium	Medium	Medium–high
+8	Predictive maintenance	High	Medium–high	Medium
+9	Hardware durability testing	Medium	High	Medium
+10	Physical installation and commissioning	Medium	High	Medium
+These are strategic judgments based on delivery complexity, repeatability and measurable customer value. They still require customer validation.
+6. The common startup opportunity across these categories
+I think there's a particularly interesting horizontal opportunity connecting three of these areas — automated failure investigation for physical systems.
+Customer	Question your product answers
+Robotics manufacturer	Why are these robots failing final inspection?
+Field service team	Why does this failure keep recurring after repairs?
+Reliability engineering team	Under what conditions does this component fail?
+Deployment team	Why does this installation underperform?
+Supply chain team	Which supplier batch is contributing to defects?
+The underlying product would connect operating logs, maintenance records, component histories, test results and engineering documentation to help engineers investigate failures.
+How I would start this business
+I'd start with recurring field service failures for warehouse robotics companies.
+
+Offer a paid investigation using historical service records from one robot model.
+- Analyze 50–100 completed service tickets.
+- Match incidents to individual robots and previous repairs.
+- Identify repeat failures within 30 days.
+- Quantify technician visits, downtime and associated costs.
+- Deliver an engineering investigation report with supporting evidence.
+- Offer ongoing monthly monitoring if the investigation identifies meaningful savings.
+You can test this initially using exported spreadsheets, service tickets and existing logs, without manufacturing hardware or developing a comprehensive robotics simulation platform.
+
+The critical customer discovery question is how much engineering and technician time is currently spent investigating problems that have already happened before?
+
+That determines whether there's a meaningful business here.
+* The role counts in the breakdown represent my classification of 178 employer job descriptions into one primary responsibility each. Nine title-only listings were excluded. The spreadsheet contains the underlying evidence and source links for reviewing those classifications.
