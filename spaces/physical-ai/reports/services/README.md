@@ -1,13 +1,17 @@
 # Robotics services and lifecycle demand
 
-Public requests across the robotics lifecycle, organized to distinguish **specific customer projects, repeatable services and possible software products**.
+Research on services across the robotics lifecycle, using public requests and a supplied hiring-based problem map to distinguish **specific customer projects, repeatable services and possible software products**.
 
 **Status:** exploring within Physical AI. **Research stage:** imported desk research; buyer demand for the proposed startup offers remains unvalidated.
+
+The [manufacturing and operations gap audit and plan](2026-12-22-manufacturing-operations-gaps-and-plan.md) adds a supplied 24-problem hiring-based breakdown, missing workflow coverage, selected checks of existing alternatives and a proposed research/validation sequence. Its referenced job-description workbook has not been inspected and is separate from the requests spreadsheet below.
 
 ## Start here
 
 | Document | Purpose |
 | --- | --- |
+| [2026-12-22 — Manufacturing and operations: gaps and plan](2026-12-22-manufacturing-operations-gaps-and-plan.md) | Priority information gaps, coverage checklist for all 24 problems, existing alternatives, proposed research sequence and conditional manual-pilot gates |
+| [Manufacturing/operations source and provenance](../../sources/2026-12-22-manufacturing-operations/README.md) | Preserved supplied breakdown, role-count checks, unavailable job-workbook dependency and verification limits |
 | [Original spreadsheet](../../sources/2026-12-21-robotics-lifecycle-requests/Robotics_Lifecycle_Requests.xlsx) | Full December 18, 2026 snapshot: 270 request records, a 13-entry source-authored Shortlist and a Sources tab with 109 reusable sources covering 230 records |
 | [2026-12-21 — Robotics lifecycle service requests](2026-12-21-robotics-lifecycle-service-requests.md) | Lifecycle breakdown, representative requests, recurring-service hypotheses and limits of the evidence |
 | [Original discussion and provenance](../../sources/2026-12-21-robotics-lifecycle-requests/README.md) | Preserved files, integrity checks and the discussion's revisions to its initial recommendations |
