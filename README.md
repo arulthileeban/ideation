@@ -9,7 +9,7 @@ The shared process is **domain → buyer/problem → specific idea → experimen
 | # | Space | Status | Latest report |
 |---|-------|--------|---------------|
 | 1 | [AI-based security for applications](spaces/ai-appsec/) | exploring | [2026-12-20 — Vet: PSIRT security-report intake gate](spaces/ai-appsec/reports/2026-12-20-vet-psirt-intake-gate.md) |
-| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-21 — Robotics lifecycle service requests](spaces/physical-ai/reports/services/2026-12-21-robotics-lifecycle-service-requests.md) |
+| 2 | [Physical AI](spaces/physical-ai/) | exploring | [2026-12-22 — Loss evidence layer (idea 1): deep dive](spaces/physical-ai/reports/2026-12-22-loss-evidence-deep-dive.md) |
 
 ### Archived
 
@@ -64,9 +64,10 @@ templates/
   assumption-map.md                 current claims, importance, evidence, conclusions and history
 FRAMEWORK.md                         shared evaluation method and primary references
 POTENTIAL-IDEAS.md                   running list of ideas the team thinks have real potential
+VETTED-IDEAS.md                      desk-vetted ideas: queued for outreach or being reworked
 DISCARDED-IDEAS.md                   catalogue of every idea considered and set aside, with stage and reason
 DECISIONS.md                         approved decisions with evidence and revisit triggers
-research/                            shared source registers and search provenance for cross-space studies
+research/                            shared source registers and search provenance for cross-space studies, plus ideas outside the active spaces
 ```
 
 ## Workflow

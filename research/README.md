@@ -2,6 +2,28 @@
 
 Cross-space studies keep their source register and search provenance here. Findings and current interpretations belong in the dated reports under each space.
 
+## 2026-12-22 — Phone context for your AI (idea outside the active spaces)
+
+- [Deep dive](2026-12-22-phone-context-deep-dive.md) (draft): stop the all-day listening version. TwinMind and Mikii already sell it, and no study found shows it improves AI answers. The smaller version is an evening list of promises, to be tested on ourselves first.
+- Kept as [vetted idea 3](../VETTED-IDEAS.md#3-evening-promises-list). Next: the [two-week self-test](2026-12-22-evening-promises-self-test.md) (not started).
+- Notes: [demand and usefulness](2026-12-22-phone-context-notes/demand-and-usefulness.md), [rivals and platforms](2026-12-22-phone-context-notes/rivals-and-platforms.md), [capture and filter](2026-12-22-phone-context-notes/capture-and-filter.md).
+
+## 2026-12-22 — Job record app for tradespeople (idea outside the active spaces)
+
+- [Deep dive](2026-12-22-job-record-deep-dive.md) (draft): change it. Whole-visit listening is crowded, noisy and awkward for consent. The narrower moment is a price change the client signs before the extra work starts.
+- Notes: [demand and buyers](2026-12-22-job-record-notes/demand-and-buyers.md), [rivals and gap](2026-12-22-job-record-notes/rivals-and-gap.md), [iPhone feasibility](2026-12-22-job-record-notes/iphone-feasibility.md), [consent and record value](2026-12-22-job-record-notes/consent-and-record-value.md).
+
+## 2026-12-22 — Visit a live place (idea outside the active spaces)
+
+- [Deep dive](2026-12-22-live-place-deep-dive.md) (draft): stop the family and events version. Easy to build and copy, and no evidence found that people pay extra to look around. Best remaining test is prepaid customer visits to factories, where Avatour already sells.
+- Kept as [vetted idea 2](../VETTED-IDEAS.md#2-visit-a-live-place) to work out what must change.
+- Notes: [occasions and money](2026-12-22-live-place-notes/occasions-and-money.md), [camera and delivery](2026-12-22-live-place-notes/camera-and-delivery.md), [rivals and failures](2026-12-22-live-place-notes/rivals-and-failures.md).
+
+## 2026-12-22 — Immersive calls (idea outside the active spaces)
+
+- [Deep dive](2026-12-22-immersive-calls-deep-dive.md) (draft): do not build the phone-only version as designed. The live view of home is what people valued, and a one-time room scan removes it. No strong buyer found.
+- Notes: [technical feasibility](2026-12-22-immersive-calls-notes/technical-feasibility.md), [competitors and platforms](2026-12-22-immersive-calls-notes/competitors-and-platforms.md), [institutional buyers](2026-12-22-immersive-calls-notes/institutional-buyers.md), [consumer demand](2026-12-22-immersive-calls-notes/consumer-demand.md).
+
 ## 2026-12-15 — Existing problems in IoT + smart homes and Physical AI
 
 - [IoT + smart homes problem report](../archive/iot-smart-homes/reports/2026-12-15-existing-problems-and-evidence.md)
