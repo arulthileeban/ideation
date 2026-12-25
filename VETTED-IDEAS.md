@@ -11,6 +11,20 @@ Ideas that have been through a desk-research deep dive. Each is either queued fo
 | 3 | [Evening promises list](#3-evening-promises-list) | None yet; outside the active spaces | 2026-12-22 | On hold until the two-week self-test is done | Direct proposal |
 | 4 | [Drone position checker](#4-drone-position-checker) | [Physical AI](spaces/physical-ai/) | 2026-12-22 | Not started | Direct proposal, combined with [potential idea 3](POTENTIAL-IDEAS.md#3-position-trust-layer-for-drones-and-robots) |
 
+## Broad areas behind these ideas
+
+Each vetted idea is one use of a broader capability. The areas are named after how we got to each idea (agreed 2026-12-25). They organise the ideas for ranking; they are not vetted themselves and do not change the active spaces in [DECISIONS.md](DECISIONS.md).
+
+| # | Broad area | The capability | How we got there | Directed ideas (vetted one in bold) |
+|---|---|---|---|---|
+| 1 | **Local sensor data processing** | Turn raw sensor data into a judgment on site | Old gadgets that AI could now make work, then sensing gadgets, then small AI models that run locally | **[Incident evidence record](#1-incident-evidence-record)**; walk-in cooler failure warnings; night-check monitor for home care; alarm watcher for ships and remote equipment |
+| 2 | **Live 360° capture** | Capture a real place, and the people in it, so someone elsewhere can look around as if they were there | Immersive video calls, then simpler hardware, then places instead of calls because Meta is close on calls | **[Visit a live place](#2-visit-a-live-place)**; immersive video calls; a phone-scanned room with the live person placed inside it; saving a family home before it is sold; remote expert visits |
+| 3 | **Real-world context capture for AI** | Capture daily life without a new device, and keep only what is useful | AI pendants, then a phone instead, then a short evening recap because all-day listening is crowded | **[Evening promises list](#3-evening-promises-list)**; job records for tradespeople; personal memory that works with any AI |
+| 4 | **Positioning without GPS** | Work out where a machine is from cameras and other sensors, and know when that answer is wrong | Sovereign drone report, then a trust layer because navigation is crowded, then camera positioning, then the checker | **[Drone position checker](#4-drone-position-checker)**; camera positioning for drones; positioning for robots indoors or underground (new, not researched); independent testing of these systems; signed maps |
+
+- **Ideas not in bold are not equally alive.** Some were stopped, folded into a vetted idea or only lightly screened. Check [DISCARDED-IDEAS.md](DISCARDED-IDEAS.md) and the deep dives before reviving one.
+- **Idea 1 has drifted from its area.** Its current version mostly joins records from systems a site already has, and nothing in it has to run locally.
+
 ## 1. Incident evidence record
 
 Formerly "Loss evidence layer for commercial insurers".
