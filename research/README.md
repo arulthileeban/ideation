@@ -2,6 +2,10 @@
 
 Cross-space studies keep their source register and search provenance here. Findings and current interpretations belong in the dated reports under each space.
 
+## 2026-12-26 — Scoring all eight ideas (cross-space)
+
+- [Scoring report](2026-12-26-eight-idea-scoring.md) (draft): the four vetted ideas and four robotics areas on seven criteria. Proposed top three for buyer calls: robot data, drone position checker, incident evidence record. Desk research only.
+
 ## 2026-12-22 — Phone context for your AI (idea outside the active spaces)
 
 - [Deep dive](2026-12-22-phone-context-deep-dive.md) (draft): stop the all-day listening version. TwinMind and Mikii already sell it, and no study found shows it improves AI answers. The smaller version is an evening list of promises, to be tested on ourselves first.

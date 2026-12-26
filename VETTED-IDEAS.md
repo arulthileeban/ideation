@@ -11,6 +11,8 @@ Ideas that have been through a desk-research deep dive. Each is either queued fo
 | 3 | [Evening promises list](#3-evening-promises-list) | None yet; outside the active spaces | 2026-12-22 | On hold until the two-week self-test is done | Direct proposal |
 | 4 | [Drone position checker](#4-drone-position-checker) | [Physical AI](spaces/physical-ai/) | 2026-12-22 | Not started | Direct proposal, combined with [potential idea 3](POTENTIAL-IDEAS.md#3-position-trust-layer-for-drones-and-robots) |
 
+**Scored 2026-12-26:** all four, plus the four robotics areas, are compared in the [eight-idea scoring report](research/2026-12-26-eight-idea-scoring.md). Its top three is a proposal, not a decision.
+
 ## Broad areas behind these ideas
 
 Each vetted idea is one use of a broader capability. The areas are named after how we got to each idea (agreed 2026-12-25). They organise the ideas for ranking; they are not vetted themselves and do not change the active spaces in [DECISIONS.md](DECISIONS.md).
